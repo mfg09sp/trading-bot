@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 820.8955223880597,
+  "cash_usdc": 0.0,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -325,6 +325,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-11-25T09:48:16.734929+00:00"
+    },
+    "7433721": {
+      "market_id": "7433721",
+      "question": "Exact Score: Any Other Score?",
+      "event_title": "SSC Napoli vs. Club Brugge KV - Exact Score",
+      "slug": "ucl-nap-bru-2026-12-08-exact-score-any-other",
+      "url": "https://polymarket.com/market/ucl-nap-bru-2026-12-08-exact-score-any-other",
+      "outcome": "No",
+      "entry_price": 0.75,
+      "current_price": 0.75,
+      "shares": 1094.5273631840796,
+      "invested_usd": 820.8955223880597,
+      "current_value": 820.8955223880597,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
+        "headline": "The market for 'Any Other Score' in a standard 90-minute football match is structurally mispriced. In professional football, the most common scores (1-0, 1-1, 2-0, 2-1, 0-0) cover ",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-11-30T01:41:20.981758+00:00"
     }
   },
   "closed_trades": [
