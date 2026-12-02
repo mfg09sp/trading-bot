@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 1508.6580086580086,
+  "cash_usdc": 0.0,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -325,6 +325,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-11-30T01:41:20.981758+00:00"
+    },
+    "4061152": {
+      "market_id": "4061152",
+      "question": "Will USC Make the 2026-27 CFB Playoffs?",
+      "event_title": "NCAA Football: Team to make College Football Playoffs",
+      "slug": "will-usc-make-the-2026-27-cfb-playoffs-20260803190340045",
+      "url": "https://polymarket.com/market/will-usc-make-the-2026-27-cfb-playoffs-20260803190340045",
+      "outcome": "No",
+      "entry_price": 0.9265,
+      "current_price": 0.9265,
+      "shares": 1628.3410778823622,
+      "invested_usd": 1508.6580086580086,
+      "current_value": 1508.6580086580086,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Information Lag",
+        "headline": "USC is currently ranked No. 12, placing them outside the immediate projected bracket for the 12-team playoff format. With the penultimate rankings released and USC needing 'help' (",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-02T09:07:04.480483+00:00"
     }
   },
   "closed_trades": [
