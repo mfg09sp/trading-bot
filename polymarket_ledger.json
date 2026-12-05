@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 0.0,
+  "cash_usdc": 602.4428718478623,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -134,12 +134,12 @@
       "url": "https://polymarket.com/market/will-minnesota-timberwolves-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.9295,
-      "current_price": 0.9115,
+      "current_price": 0.9105,
       "shares": 2151.694459386767,
       "invested_usd": 2000.0,
-      "current_value": 1961.269499731038,
-      "unrealized_pnl": -38.73050026896203,
-      "unrealized_pnl_pct": -1.936525013448092,
+      "current_value": 1959.1178052716514,
+      "unrealized_pnl": -40.88219472834862,
+      "unrealized_pnl_pct": -2.0441097364174308,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is pricing the Timberwolves at a 7.05% probability to win the 2027 NBA Finals. Historically, even elite NBA contenders rarely exceed a 5-6% true win probability in the p",
@@ -276,31 +276,6 @@
       "target_exit_date": null,
       "opened_at": "2026-11-23T19:10:11.697463+00:00"
     },
-    "6684989": {
-      "market_id": "6684989",
-      "question": "Will Falcons Win the PGL Major Singapore 2026?",
-      "event_title": "PGL Major Singapore 2026: Winner",
-      "slug": "will-falcons-win-the-pgl-major-singapore-2026-1793811600000",
-      "url": "https://polymarket.com/market/will-falcons-win-the-pgl-major-singapore-2026-1793811600000",
-      "outcome": "No",
-      "entry_price": 0.925,
-      "current_price": 0.961,
-      "shares": 602.7442439698472,
-      "invested_usd": 557.5384256721087,
-      "current_value": 579.2372184550231,
-      "unrealized_pnl": 21.69879278291444,
-      "unrealized_pnl_pct": 3.8918918918918832,
-      "catalyst": {
-        "category": "Anomalía: Longshot Bias",
-        "headline": "The market exhibits a classic longshot bias. In a high-variance, multi-team tournament format like a CS2 Major, the probability of a single specific team winning is statistically l",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 9
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-11-25T09:48:16.734929+00:00"
-    },
     "4061152": {
       "market_id": "4061152",
       "question": "Will USC Make the 2026-27 CFB Playoffs?",
@@ -334,12 +309,12 @@
       "url": "https://polymarket.com/market/will-fut-win-the-pgl-major-singapore-2026-1793811600000",
       "outcome": "No",
       "entry_price": 0.8755,
-      "current_price": 0.8485,
+      "current_price": 0.8505,
       "shares": 1125.1566269168152,
       "invested_usd": 985.0746268656717,
-      "current_value": 954.6953979389177,
-      "unrealized_pnl": -30.379228926753967,
-      "unrealized_pnl_pct": -3.0839520274128973,
+      "current_value": 956.9457111927513,
+      "unrealized_pnl": -28.128915672920357,
+      "unrealized_pnl_pct": -2.8555111364934223,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "El mercado muestra una sobrerreacción de disponibilidad y reciente atención ante el triunfo de FUT sobre MOUZ en la Stage 3 del PGL Major Singapore. Aunque FUT está cerca de clasif",
@@ -2718,10 +2693,41 @@
       "realized_pnl_pct": 20.000000000000004,
       "close_reason": "🎯 TAKE PROFIT (+20.0%)",
       "closed_at": "2026-12-04T08:45:40.806606+00:00"
+    },
+    {
+      "market_id": "6684989",
+      "question": "Will Falcons Win the PGL Major Singapore 2026?",
+      "event_title": "PGL Major Singapore 2026: Winner",
+      "slug": "will-falcons-win-the-pgl-major-singapore-2026-1793811600000",
+      "url": "https://polymarket.com/market/will-falcons-win-the-pgl-major-singapore-2026-1793811600000",
+      "outcome": "No",
+      "entry_price": 0.925,
+      "current_price": 0.9995,
+      "shares": 602.7442439698472,
+      "invested_usd": 557.5384256721087,
+      "current_value": 602.4428718478623,
+      "unrealized_pnl": 44.904446175753606,
+      "unrealized_pnl_pct": 8.054054054054054,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "The market exhibits a classic longshot bias. In a high-variance, multi-team tournament format like a CS2 Major, the probability of a single specific team winning is statistically l",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 9
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-11-25T09:48:16.734929+00:00",
+      "exit_price": 0.9995,
+      "final_value": 602.4428718478623,
+      "realized_pnl": 44.904446175753606,
+      "realized_pnl_pct": 8.054054054054054,
+      "close_reason": "🏁 RESOLUCIÓN GANADA ($1.00)",
+      "closed_at": "2026-12-05T14:53:40.124199+00:00"
     }
   ],
-  "total_realized_pnl": -6566.09165880875,
-  "win_count": 37,
+  "total_realized_pnl": -6521.187212632996,
+  "win_count": 38,
   "loss_count": 41,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
