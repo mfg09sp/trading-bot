@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 0.0,
+  "cash_usdc": 661.6941213318005,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -284,12 +284,12 @@
       "url": "https://polymarket.com/market/will-usc-make-the-2026-27-cfb-playoffs-20260803190340045",
       "outcome": "No",
       "entry_price": 0.9265,
-      "current_price": 0.98,
+      "current_price": 0.981,
       "shares": 1628.3410778823622,
       "invested_usd": 1508.6580086580086,
-      "current_value": 1595.774256324715,
-      "unrealized_pnl": 87.11624766670639,
-      "unrealized_pnl_pct": 5.774419859686994,
+      "current_value": 1597.4025974025974,
+      "unrealized_pnl": 88.74458874458878,
+      "unrealized_pnl_pct": 5.88235294117647,
       "catalyst": {
         "category": "Anomalía: Information Lag",
         "headline": "USC is currently ranked No. 12, placing them outside the immediate projected bracket for the 12-team playoff format. With the penultimate rankings released and USC needing 'help' (",
@@ -325,31 +325,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-04T08:46:38.240872+00:00"
-    },
-    "7482695": {
-      "market_id": "7482695",
-      "question": "Will Yaroslav Amosov win by KO or TKO?",
-      "event_title": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
-      "slug": "ufc-yar-ian1-2026-12-05-amosov-win-by-ko-tko",
-      "url": "https://polymarket.com/market/ufc-yar-ian1-2026-12-05-amosov-win-by-ko-tko",
-      "outcome": "No",
-      "entry_price": 0.91,
-      "current_price": 0.9745,
-      "shares": 662.0251338987498,
-      "invested_usd": 602.4428718478623,
-      "current_value": 645.1434929843317,
-      "unrealized_pnl": 42.70062113646941,
-      "unrealized_pnl_pct": 7.087912087912088,
-      "catalyst": {
-        "category": "Anomalía: Longshot Bias",
-        "headline": "Yaroslav Amosov is a grappling-heavy fighter with a low finish rate (KO/TKO) against elite UFC-level competition. Ian Machado Garry is a highly technical striker with excellent def",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 9
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-05T18:50:40.144354+00:00"
     }
   },
   "closed_trades": [
@@ -2749,10 +2724,41 @@
       "realized_pnl_pct": 8.054054054054054,
       "close_reason": "🏁 RESOLUCIÓN GANADA ($1.00)",
       "closed_at": "2026-12-05T14:53:40.124199+00:00"
+    },
+    {
+      "market_id": "7482695",
+      "question": "Will Yaroslav Amosov win by KO or TKO?",
+      "event_title": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
+      "slug": "ufc-yar-ian1-2026-12-05-amosov-win-by-ko-tko",
+      "url": "https://polymarket.com/market/ufc-yar-ian1-2026-12-05-amosov-win-by-ko-tko",
+      "outcome": "No",
+      "entry_price": 0.91,
+      "current_price": 0.9995,
+      "shares": 662.0251338987498,
+      "invested_usd": 602.4428718478623,
+      "current_value": 661.6941213318005,
+      "unrealized_pnl": 59.25124948393818,
+      "unrealized_pnl_pct": 9.835164835164838,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "Yaroslav Amosov is a grappling-heavy fighter with a low finish rate (KO/TKO) against elite UFC-level competition. Ian Machado Garry is a highly technical striker with excellent def",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 9
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-05T18:50:40.144354+00:00",
+      "exit_price": 0.9995,
+      "final_value": 661.6941213318005,
+      "realized_pnl": 59.25124948393818,
+      "realized_pnl_pct": 9.835164835164838,
+      "close_reason": "🏁 RESOLUCIÓN GANADA ($1.00)",
+      "closed_at": "2026-12-05T21:08:47.543780+00:00"
     }
   ],
-  "total_realized_pnl": -6521.187212632996,
-  "win_count": 38,
+  "total_realized_pnl": -6461.935963149058,
+  "win_count": 39,
   "loss_count": 41,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
