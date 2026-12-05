@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 602.4428718478623,
+  "cash_usdc": 0.0,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -325,6 +325,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-04T08:46:38.240872+00:00"
+    },
+    "7482695": {
+      "market_id": "7482695",
+      "question": "Will Yaroslav Amosov win by KO or TKO?",
+      "event_title": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
+      "slug": "ufc-yar-ian1-2026-12-05-amosov-win-by-ko-tko",
+      "url": "https://polymarket.com/market/ufc-yar-ian1-2026-12-05-amosov-win-by-ko-tko",
+      "outcome": "No",
+      "entry_price": 0.91,
+      "current_price": 0.91,
+      "shares": 662.0251338987498,
+      "invested_usd": 602.4428718478623,
+      "current_value": 602.4428718478623,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "Yaroslav Amosov is a grappling-heavy fighter with a low finish rate (KO/TKO) against elite UFC-level competition. Ian Machado Garry is a highly technical striker with excellent def",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 9
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-05T18:50:40.144354+00:00"
     }
   },
   "closed_trades": [
