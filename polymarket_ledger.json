@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 661.6941213318005,
+  "cash_usdc": 0.0,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -325,6 +325,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-04T08:46:38.240872+00:00"
+    },
+    "7567688": {
+      "market_id": "7567688",
+      "question": "Fight to Go the Distance?",
+      "event_title": "UFC Fight Night: Israel Adesanya vs. Roman Kopylov (Middleweight, Main Card)",
+      "slug": "ufc-isr-rom-2026-12-05-go-the-distance",
+      "url": "https://polymarket.com/market/ufc-isr-rom-2026-12-05-go-the-distance",
+      "outcome": "No",
+      "entry_price": 0.175,
+      "current_price": 0.175,
+      "shares": 3781.109264753146,
+      "invested_usd": 661.6941213318005,
+      "current_value": 661.6941213318005,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Base Rate Mispricing",
+        "headline": "The market is significantly overestimating the probability of a decision (YES) in an Israel Adesanya fight. Historically, Adesanya's fights have a high finish rate, and the 'Go the",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-05T21:31:00.484740+00:00"
     }
   },
   "closed_trades": [
