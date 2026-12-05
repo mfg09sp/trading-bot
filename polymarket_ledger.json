@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 94.52773161882865,
+  "cash_usdc": 0.0,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -309,12 +309,12 @@
       "url": "https://polymarket.com/market/will-fut-win-the-pgl-major-singapore-2026-1793811600000",
       "outcome": "No",
       "entry_price": 0.8755,
-      "current_price": 0.853,
+      "current_price": 0.8495,
       "shares": 1125.1566269168152,
       "invested_usd": 985.0746268656717,
-      "current_value": 959.7586027600433,
-      "unrealized_pnl": -25.316024105628344,
-      "unrealized_pnl_pct": -2.5699600228440853,
+      "current_value": 955.8205545658345,
+      "unrealized_pnl": -29.254072299837162,
+      "unrealized_pnl_pct": -2.96973158195316,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "El mercado muestra una sobrerreacción de disponibilidad y reciente atención ante el triunfo de FUT sobre MOUZ en la Stage 3 del PGL Major Singapore. Aunque FUT está cerca de clasif",
@@ -325,6 +325,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-04T08:46:38.240872+00:00"
+    },
+    "6684994": {
+      "market_id": "6684994",
+      "question": "Will Natus Vincere Win the PGL Major Singapore 2026?",
+      "event_title": "PGL Major Singapore 2026: Winner",
+      "slug": "will-natus-vincere-win-the-pgl-major-singapore-2026-1793811600000",
+      "url": "https://polymarket.com/market/will-natus-vincere-win-the-pgl-major-singapore-2026-1793811600000",
+      "outcome": "No",
+      "entry_price": 0.919,
+      "current_price": 0.919,
+      "shares": 102.85933799654913,
+      "invested_usd": 94.52773161882865,
+      "current_value": 94.52773161882865,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Information Lag",
+        "headline": "The market is currently pricing NAVI at 8.1% probability, but recent HLTV data confirms NAVI was eliminated from the PGL Major Singapore 2026 contention after losing to Vitality in",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 9
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-05T22:04:04.356898+00:00"
     }
   },
   "closed_trades": [
