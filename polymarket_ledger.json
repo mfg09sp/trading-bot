@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 0.0,
+  "cash_usdc": 918.1183930931595,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -259,12 +259,12 @@
       "url": "https://polymarket.com/market/will-spirit-win-the-pgl-major-singapore-2026-1793811600000",
       "outcome": "No",
       "entry_price": 0.855,
-      "current_price": 0.91,
+      "current_price": 0.945,
       "shares": 1977.1962494691104,
       "invested_usd": 1690.5027932960893,
-      "current_value": 1799.2485870168905,
-      "unrealized_pnl": 108.7457937208012,
-      "unrealized_pnl_pct": 6.432748538011701,
+      "current_value": 1868.4504557483092,
+      "unrealized_pnl": 177.9476624522199,
+      "unrealized_pnl_pct": 10.526315789473681,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is pricing Spirit at 14.5% probability. In a high-variance, 24-team CS2 Major format, the historical win rate for any single top-tier team rarely exceeds 8-10% due to th",
@@ -284,12 +284,12 @@
       "url": "https://polymarket.com/market/will-fut-win-the-pgl-major-singapore-2026-1793811600000",
       "outcome": "No",
       "entry_price": 0.8755,
-      "current_price": 0.85,
+      "current_price": 0.8515,
       "shares": 1125.1566269168152,
       "invested_usd": 985.0746268656717,
-      "current_value": 956.3831328792929,
-      "unrealized_pnl": -28.69149398637876,
-      "unrealized_pnl_pct": -2.9126213592232975,
+      "current_value": 958.0708678196681,
+      "unrealized_pnl": -27.00375904600355,
+      "unrealized_pnl_pct": -2.7412906910336847,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "El mercado muestra una sobrerreacción de disponibilidad y reciente atención ante el triunfo de FUT sobre MOUZ en la Stage 3 del PGL Major Singapore. Aunque FUT está cerca de clasif",
@@ -325,31 +325,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-05T22:04:04.356898+00:00"
-    },
-    "6782289": {
-      "market_id": "6782289",
-      "question": "Will Oscar Piastri win the 2026 F1 Abu Dhabi Grand Prix?",
-      "event_title": "Abu Dhabi Grand Prix: Driver Winner",
-      "slug": "f1-abu-dhabi-grand-prix-winner-piastri-2026-12-06",
-      "url": "https://polymarket.com/market/f1-abu-dhabi-grand-prix-winner-piastri-2026-12-06",
-      "outcome": "No",
-      "entry_price": 0.3155,
-      "current_price": 0.3155,
-      "shares": 919.4976395524882,
-      "invested_usd": 290.10150527881,
-      "current_value": 290.10150527881,
-      "unrealized_pnl": 0.0,
-      "unrealized_pnl_pct": 0.0,
-      "catalyst": {
-        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
-        "headline": "The market is pricing Oscar Piastri at 68.45% to win, which is statistically irrational for a Formula 1 race where the winner is one of 20 drivers. Even for a top-tier driver, a wi",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 9
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-06T14:28:37.079342+00:00"
     }
   },
   "closed_trades": [
@@ -2966,10 +2941,41 @@
       "realized_pnl_pct": -18.44951923076923,
       "close_reason": "🛑 STOP LOSS (-18.4%)",
       "closed_at": "2026-12-06T14:27:52.176671+00:00"
+    },
+    {
+      "market_id": "6782289",
+      "question": "Will Oscar Piastri win the 2026 F1 Abu Dhabi Grand Prix?",
+      "event_title": "Abu Dhabi Grand Prix: Driver Winner",
+      "slug": "f1-abu-dhabi-grand-prix-winner-piastri-2026-12-06",
+      "url": "https://polymarket.com/market/f1-abu-dhabi-grand-prix-winner-piastri-2026-12-06",
+      "outcome": "No",
+      "entry_price": 0.3155,
+      "current_price": 0.9985,
+      "shares": 919.4976395524882,
+      "invested_usd": 290.10150527881,
+      "current_value": 918.1183930931595,
+      "unrealized_pnl": 628.0168878143495,
+      "unrealized_pnl_pct": 216.48177496038036,
+      "catalyst": {
+        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
+        "headline": "The market is pricing Oscar Piastri at 68.45% to win, which is statistically irrational for a Formula 1 race where the winner is one of 20 drivers. Even for a top-tier driver, a wi",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 9
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-06T14:28:37.079342+00:00",
+      "exit_price": 0.9985,
+      "final_value": 918.1183930931595,
+      "realized_pnl": 628.0168878143495,
+      "realized_pnl_pct": 216.48177496038036,
+      "close_reason": "🏁 RESOLUCIÓN GANADA ($1.00)",
+      "closed_at": "2026-12-06T14:39:07.336695+00:00"
     }
   ],
-  "total_realized_pnl": -8247.658856241229,
-  "win_count": 40,
+  "total_realized_pnl": -7619.641968426879,
+  "win_count": 41,
   "loss_count": 46,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
