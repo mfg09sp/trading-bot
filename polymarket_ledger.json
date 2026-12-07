@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 918.1183930931595,
+  "cash_usdc": 0.0,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -325,6 +325,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-05T22:04:04.356898+00:00"
+    },
+    "7537824": {
+      "market_id": "7537824",
+      "question": "Exact Score: ADO Den Haag 2 - 2 SBV Excelsior?",
+      "event_title": "ADO Den Haag vs. SBV Excelsior - Exact Score",
+      "slug": "ere-ado-exc-2026-12-06-exact-score-2-2",
+      "url": "https://polymarket.com/market/ere-ado-exc-2026-12-06-exact-score-2-2",
+      "outcome": "No",
+      "entry_price": 0.902,
+      "current_price": 0.902,
+      "shares": 1017.8696154026159,
+      "invested_usd": 918.1183930931595,
+      "current_value": 918.1183930931595,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Time Expiration Impossibility",
+        "headline": "The match was officially called off due to a virus outbreak on December 6, 2026. According to the market rules, if the match is canceled or not played by Tuesday, December 8, 2026,",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 10
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-07T10:44:53.227952+00:00"
     }
   },
   "closed_trades": [
