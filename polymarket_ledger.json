@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 650.8580751632062,
+  "cash_usdc": 0.0,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -325,6 +325,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-05T22:04:04.356898+00:00"
+    },
+    "7647610": {
+      "market_id": "7647610",
+      "question": "Ty Jerome: 3-Pointers Made O/U 1.5",
+      "event_title": "Spurs vs. Grizzlies",
+      "slug": "nba-sas-mem-2026-12-08-threes-ty-jerome-1pt5",
+      "url": "https://polymarket.com/market/nba-sas-mem-2026-12-08-threes-ty-jerome-1pt5",
+      "outcome": "Yes",
+      "entry_price": 0.0995,
+      "current_price": 0.0995,
+      "shares": 6541.287187569911,
+      "invested_usd": 650.8580751632062,
+      "current_value": 650.8580751632062,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Information Lag",
+        "headline": "The market is severely mispricing Ty Jerome's current offensive output. Jerome recently recorded a 45-point performance and has demonstrated high-volume shooting consistency (e.g.,",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-09T05:55:22.942935+00:00"
     }
   },
   "closed_trades": [
