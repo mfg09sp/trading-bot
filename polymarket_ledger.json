@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 0.0,
+  "cash_usdc": 650.8580751632062,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -325,31 +325,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-05T22:04:04.356898+00:00"
-    },
-    "7673531": {
-      "market_id": "7673531",
-      "question": "Isaiah Stewart: 3-Pointers Made O/U 1.5",
-      "event_title": "Spurs vs. Grizzlies",
-      "slug": "nba-sas-mem-2026-12-08-threes-isaiah-stewart-1pt5",
-      "url": "https://polymarket.com/market/nba-sas-mem-2026-12-08-threes-isaiah-stewart-1pt5",
-      "outcome": "No",
-      "entry_price": 0.805,
-      "current_price": 0.805,
-      "shares": 1263.8020876955459,
-      "invested_usd": 1017.3606805949146,
-      "current_value": 1017.3606805949146,
-      "unrealized_pnl": 0.0,
-      "unrealized_pnl_pct": 0.0,
-      "catalyst": {
-        "category": "Anomalía: Base Rate Mispricing",
-        "headline": "Isaiah Stewart is a traditional interior-focused big man with a career 3-point attempt rate that does not support a high-volume output. Requiring 2+ made 3-pointers is a high-varia",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 9
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-09T05:08:58.114449+00:00"
     }
   },
   "closed_trades": [
@@ -3028,10 +3003,41 @@
       "realized_pnl_pct": 10.809312638580934,
       "close_reason": "🏁 RESOLUCIÓN GANADA ($1.00)",
       "closed_at": "2026-12-09T05:08:41.433569+00:00"
+    },
+    {
+      "market_id": "7673531",
+      "question": "Isaiah Stewart: 3-Pointers Made O/U 1.5",
+      "event_title": "Spurs vs. Grizzlies",
+      "slug": "nba-sas-mem-2026-12-08-threes-isaiah-stewart-1pt5",
+      "url": "https://polymarket.com/market/nba-sas-mem-2026-12-08-threes-isaiah-stewart-1pt5",
+      "outcome": "No",
+      "entry_price": 0.805,
+      "current_price": 0.515,
+      "shares": 1263.8020876955459,
+      "invested_usd": 1017.3606805949146,
+      "current_value": 650.8580751632062,
+      "unrealized_pnl": -366.5026054317084,
+      "unrealized_pnl_pct": -36.024844720496894,
+      "catalyst": {
+        "category": "Anomalía: Base Rate Mispricing",
+        "headline": "Isaiah Stewart is a traditional interior-focused big man with a career 3-point attempt rate that does not support a high-volume output. Requiring 2+ made 3-pointers is a high-varia",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 9
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-09T05:08:58.114449+00:00",
+      "exit_price": 0.515,
+      "final_value": 650.8580751632062,
+      "realized_pnl": -366.5026054317084,
+      "realized_pnl_pct": -36.024844720496894,
+      "close_reason": "🛑 STOP LOSS (-36.0%)",
+      "closed_at": "2026-12-09T05:19:33.883047+00:00"
     }
   ],
-  "total_realized_pnl": -7520.399680925124,
+  "total_realized_pnl": -7886.9022863568325,
   "win_count": 42,
-  "loss_count": 46,
+  "loss_count": 47,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
