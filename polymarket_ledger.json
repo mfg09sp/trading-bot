@@ -325,31 +325,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-05T22:04:04.356898+00:00"
-    },
-    "7647610": {
-      "market_id": "7647610",
-      "question": "Ty Jerome: 3-Pointers Made O/U 1.5",
-      "event_title": "Spurs vs. Grizzlies",
-      "slug": "nba-sas-mem-2026-12-08-threes-ty-jerome-1pt5",
-      "url": "https://polymarket.com/market/nba-sas-mem-2026-12-08-threes-ty-jerome-1pt5",
-      "outcome": "Yes",
-      "entry_price": 0.0995,
-      "current_price": 0.0995,
-      "shares": 6541.287187569911,
-      "invested_usd": 650.8580751632062,
-      "current_value": 650.8580751632062,
-      "unrealized_pnl": 0.0,
-      "unrealized_pnl_pct": 0.0,
-      "catalyst": {
-        "category": "Anomalía: Information Lag",
-        "headline": "The market is severely mispricing Ty Jerome's current offensive output. Jerome recently recorded a 45-point performance and has demonstrated high-volume shooting consistency (e.g.,",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 8
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-09T05:55:22.942935+00:00"
     }
   },
   "closed_trades": [
@@ -3059,10 +3034,41 @@
       "realized_pnl_pct": -36.024844720496894,
       "close_reason": "🛑 STOP LOSS (-36.0%)",
       "closed_at": "2026-12-09T05:19:33.883047+00:00"
+    },
+    {
+      "market_id": "7647610",
+      "question": "Ty Jerome: 3-Pointers Made O/U 1.5",
+      "event_title": "Spurs vs. Grizzlies",
+      "slug": "nba-sas-mem-2026-12-08-threes-ty-jerome-1pt5",
+      "url": "https://polymarket.com/market/nba-sas-mem-2026-12-08-threes-ty-jerome-1pt5",
+      "outcome": "Yes",
+      "entry_price": 0.0995,
+      "current_price": 0.0,
+      "shares": 6541.287187569911,
+      "invested_usd": 650.8580751632062,
+      "current_value": 0.0,
+      "unrealized_pnl": -650.8580751632062,
+      "unrealized_pnl_pct": -100.0,
+      "catalyst": {
+        "category": "Anomalía: Information Lag",
+        "headline": "The market is severely mispricing Ty Jerome's current offensive output. Jerome recently recorded a 45-point performance and has demonstrated high-volume shooting consistency (e.g.,",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-09T05:55:22.942935+00:00",
+      "exit_price": 0.0,
+      "final_value": 0.0,
+      "realized_pnl": -650.8580751632062,
+      "realized_pnl_pct": -100.0,
+      "close_reason": "❌ RESOLUCIÓN PERDIDA ($0.00)",
+      "closed_at": "2026-12-09T06:27:32.396265+00:00"
     }
   ],
-  "total_realized_pnl": -7886.9022863568325,
+  "total_realized_pnl": -8537.760361520039,
   "win_count": 42,
-  "loss_count": 47,
+  "loss_count": 48,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
