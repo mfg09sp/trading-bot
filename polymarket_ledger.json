@@ -326,30 +326,30 @@
       "target_exit_date": null,
       "opened_at": "2026-12-05T22:04:04.356898+00:00"
     },
-    "7537824": {
-      "market_id": "7537824",
-      "question": "Exact Score: ADO Den Haag 2 - 2 SBV Excelsior?",
-      "event_title": "ADO Den Haag vs. SBV Excelsior - Exact Score",
-      "slug": "ere-ado-exc-2026-12-06-exact-score-2-2",
-      "url": "https://polymarket.com/market/ere-ado-exc-2026-12-06-exact-score-2-2",
+    "7673531": {
+      "market_id": "7673531",
+      "question": "Isaiah Stewart: 3-Pointers Made O/U 1.5",
+      "event_title": "Spurs vs. Grizzlies",
+      "slug": "nba-sas-mem-2026-12-08-threes-isaiah-stewart-1pt5",
+      "url": "https://polymarket.com/market/nba-sas-mem-2026-12-08-threes-isaiah-stewart-1pt5",
       "outcome": "No",
-      "entry_price": 0.902,
-      "current_price": 0.981,
-      "shares": 1017.8696154026159,
-      "invested_usd": 918.1183930931595,
-      "current_value": 998.5300927099662,
-      "unrealized_pnl": 80.41169961680669,
-      "unrealized_pnl_pct": 8.758314855875826,
+      "entry_price": 0.805,
+      "current_price": 0.805,
+      "shares": 1263.8020876955459,
+      "invested_usd": 1017.3606805949146,
+      "current_value": 1017.3606805949146,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
       "catalyst": {
-        "category": "Anomalía: Time Expiration Impossibility",
-        "headline": "The match was officially called off due to a virus outbreak on December 6, 2026. According to the market rules, if the match is canceled or not played by Tuesday, December 8, 2026,",
+        "category": "Anomalía: Base Rate Mispricing",
+        "headline": "Isaiah Stewart is a traditional interior-focused big man with a career 3-point attempt rate that does not support a high-volume output. Requiring 2+ made 3-pointers is a high-varia",
         "source": "Google gemini-3.1-flash-lite",
-        "score": 10
+        "score": 9
       },
       "no_stop_loss": false,
       "hold_until_resolution": false,
       "target_exit_date": null,
-      "opened_at": "2026-12-07T10:44:53.227952+00:00"
+      "opened_at": "2026-12-09T05:08:58.114449+00:00"
     }
   },
   "closed_trades": [
@@ -2997,10 +2997,41 @@
       "realized_pnl_pct": 216.48177496038036,
       "close_reason": "🏁 RESOLUCIÓN GANADA ($1.00)",
       "closed_at": "2026-12-06T14:39:07.336695+00:00"
+    },
+    {
+      "market_id": "7537824",
+      "question": "Exact Score: ADO Den Haag 2 - 2 SBV Excelsior?",
+      "event_title": "ADO Den Haag vs. SBV Excelsior - Exact Score",
+      "slug": "ere-ado-exc-2026-12-06-exact-score-2-2",
+      "url": "https://polymarket.com/market/ere-ado-exc-2026-12-06-exact-score-2-2",
+      "outcome": "No",
+      "entry_price": 0.902,
+      "current_price": 0.9995,
+      "shares": 1017.8696154026159,
+      "invested_usd": 918.1183930931595,
+      "current_value": 1017.3606805949146,
+      "unrealized_pnl": 99.24228750175507,
+      "unrealized_pnl_pct": 10.809312638580934,
+      "catalyst": {
+        "category": "Anomalía: Time Expiration Impossibility",
+        "headline": "The match was officially called off due to a virus outbreak on December 6, 2026. According to the market rules, if the match is canceled or not played by Tuesday, December 8, 2026,",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 10
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-07T10:44:53.227952+00:00",
+      "exit_price": 0.9995,
+      "final_value": 1017.3606805949146,
+      "realized_pnl": 99.24228750175507,
+      "realized_pnl_pct": 10.809312638580934,
+      "close_reason": "🏁 RESOLUCIÓN GANADA ($1.00)",
+      "closed_at": "2026-12-09T05:08:41.433569+00:00"
     }
   ],
-  "total_realized_pnl": -7619.641968426879,
-  "win_count": 41,
+  "total_realized_pnl": -7520.399680925124,
+  "win_count": 42,
   "loss_count": 46,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
