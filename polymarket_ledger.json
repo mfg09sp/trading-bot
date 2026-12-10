@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 78.63596389836181,
+  "cash_usdc": 1203.2300125017186,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -159,12 +159,12 @@
       "url": "https://polymarket.com/market/will-houston-rockets-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.9275,
-      "current_price": 0.935,
+      "current_price": 0.9245,
       "shares": 2156.33423180593,
       "invested_usd": 2000.0,
-      "current_value": 2016.1725067385446,
-      "unrealized_pnl": 16.172506738544598,
-      "unrealized_pnl_pct": 0.8086253369272304,
+      "current_value": 1993.5309973045821,
+      "unrealized_pnl": -6.469002695417885,
+      "unrealized_pnl_pct": -0.32345013477088974,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is pricing the Houston Rockets at a 7.25% implied probability to win the 2027 NBA Finals. Historically, non-contender teams in the NBA have a base rate of winning the ch",
@@ -234,12 +234,12 @@
       "url": "https://polymarket.com/market/will-furia-win-the-pgl-major-singapore-2026-1793811600000",
       "outcome": "No",
       "entry_price": 0.835,
-      "current_price": 0.82,
+      "current_price": 0.825,
       "shares": 1528.7232863793406,
       "invested_usd": 1276.4839441267493,
-      "current_value": 1253.5530948310593,
-      "unrealized_pnl": -22.930849295689995,
-      "unrealized_pnl_pct": -1.7964071856287442,
+      "current_value": 1261.196711262956,
+      "unrealized_pnl": -15.287232863793406,
+      "unrealized_pnl_pct": -1.1976047904191627,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "FURIA is currently overvalued at 16.5% probability. While they won the BLAST Rivals tournament, historical data for CS2 Majors shows that even top-tier teams face a high variance f",
@@ -275,31 +275,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-11-23T19:10:11.697463+00:00"
-    },
-    "6684992": {
-      "market_id": "6684992",
-      "question": "Will FUT Win the PGL Major Singapore 2026?",
-      "event_title": "PGL Major Singapore 2026: Winner",
-      "slug": "will-fut-win-the-pgl-major-singapore-2026-1793811600000",
-      "url": "https://polymarket.com/market/will-fut-win-the-pgl-major-singapore-2026-1793811600000",
-      "outcome": "No",
-      "entry_price": 0.8755,
-      "current_price": 0.9185,
-      "shares": 1125.1566269168152,
-      "invested_usd": 985.0746268656717,
-      "current_value": 1033.4563618230948,
-      "unrealized_pnl": 48.38173495742308,
-      "unrealized_pnl_pct": 4.911479154768708,
-      "catalyst": {
-        "category": "Anomalía: Longshot Bias",
-        "headline": "El mercado muestra una sobrerreacción de disponibilidad y reciente atención ante el triunfo de FUT sobre MOUZ en la Stage 3 del PGL Major Singapore. Aunque FUT está cerca de clasif",
-        "source": "Google gemini-3.5-flash",
-        "score": 7
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-04T08:46:38.240872+00:00"
     }
   },
   "closed_trades": [
@@ -3071,10 +3046,41 @@
       "realized_pnl_pct": -16.811751904243753,
       "close_reason": "🛑 STOP LOSS (-16.8%)",
       "closed_at": "2026-12-10T14:35:34.436221+00:00"
+    },
+    {
+      "market_id": "6684992",
+      "question": "Will FUT Win the PGL Major Singapore 2026?",
+      "event_title": "PGL Major Singapore 2026: Winner",
+      "slug": "will-fut-win-the-pgl-major-singapore-2026-1793811600000",
+      "url": "https://polymarket.com/market/will-fut-win-the-pgl-major-singapore-2026-1793811600000",
+      "outcome": "No",
+      "entry_price": 0.8755,
+      "current_price": 0.9995,
+      "shares": 1125.1566269168152,
+      "invested_usd": 985.0746268656717,
+      "current_value": 1124.594048603357,
+      "unrealized_pnl": 139.5194217376852,
+      "unrealized_pnl_pct": 14.163335237007438,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "El mercado muestra una sobrerreacción de disponibilidad y reciente atención ante el triunfo de FUT sobre MOUZ en la Stage 3 del PGL Major Singapore. Aunque FUT está cerca de clasif",
+        "source": "Google gemini-3.5-flash",
+        "score": 7
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-04T08:46:38.240872+00:00",
+      "exit_price": 0.9995,
+      "final_value": 1124.594048603357,
+      "realized_pnl": 139.5194217376852,
+      "realized_pnl_pct": 14.163335237007438,
+      "close_reason": "🏁 RESOLUCIÓN GANADA ($1.00)",
+      "closed_at": "2026-12-10T14:46:44.981544+00:00"
     }
   ],
-  "total_realized_pnl": -8553.652129240505,
-  "win_count": 42,
+  "total_realized_pnl": -8414.13270750282,
+  "win_count": 43,
   "loss_count": 49,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
