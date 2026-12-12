@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 1320.8439291548248,
+  "cash_usdc": 2446.181926096344,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -225,31 +225,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-11-15T05:15:25.922736+00:00"
-    },
-    "6684998": {
-      "market_id": "6684998",
-      "question": "Will THE ONE (1win) Win the PGL Major Singapore 2026?",
-      "event_title": "PGL Major Singapore 2026: Winner",
-      "slug": "will-1win-win-the-pgl-major-singapore-2026-1793811600000",
-      "url": "https://polymarket.com/market/will-1win-win-the-pgl-major-singapore-2026-1793811600000",
-      "outcome": "No",
-      "entry_price": 0.9165,
-      "current_price": 0.985,
-      "shares": 1125.9009474152265,
-      "invested_usd": 1031.888218306055,
-      "current_value": 1109.0124332039982,
-      "unrealized_pnl": 77.12421489794315,
-      "unrealized_pnl_pct": 7.474086197490454,
-      "catalyst": {
-        "category": "Anomalía: Longshot Bias",
-        "headline": "The market is pricing 1win at 8.35% probability to win the PGL Major. Historically, in CS:GO/CS2 Majors, the probability of a non-tier-1 team winning a tournament with 24+ elite te",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 8
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-11T13:06:24.430139+00:00"
     },
     "7644626": {
       "market_id": "7644626",
@@ -3170,10 +3145,41 @@
       "realized_pnl_pct": 9.774848984074694,
       "close_reason": "🏁 RESOLUCIÓN GANADA ($1.00)",
       "closed_at": "2026-12-12T10:57:58.970554+00:00"
+    },
+    {
+      "market_id": "6684998",
+      "question": "Will THE ONE (1win) Win the PGL Major Singapore 2026?",
+      "event_title": "PGL Major Singapore 2026: Winner",
+      "slug": "will-1win-win-the-pgl-major-singapore-2026-1793811600000",
+      "url": "https://polymarket.com/market/will-1win-win-the-pgl-major-singapore-2026-1793811600000",
+      "outcome": "No",
+      "entry_price": 0.9165,
+      "current_price": 0.9995,
+      "shares": 1125.9009474152265,
+      "invested_usd": 1031.888218306055,
+      "current_value": 1125.337996941519,
+      "unrealized_pnl": 93.44977863546387,
+      "unrealized_pnl_pct": 9.056192034915448,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "The market is pricing 1win at 8.35% probability to win the PGL Major. Historically, in CS:GO/CS2 Majors, the probability of a non-tier-1 team winning a tournament with 24+ elite te",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-11T13:06:24.430139+00:00",
+      "exit_price": 0.9995,
+      "final_value": 1125.337996941519,
+      "realized_pnl": 93.44977863546387,
+      "realized_pnl_pct": 9.056192034915448,
+      "close_reason": "🏁 RESOLUCIÓN GANADA ($1.00)",
+      "closed_at": "2026-12-12T14:14:21.224979+00:00"
     }
   ],
-  "total_realized_pnl": -8906.895822822193,
-  "win_count": 44,
+  "total_realized_pnl": -8813.446044186729,
+  "win_count": 45,
   "loss_count": 51,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
