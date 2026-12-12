@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 2446.181926096344,
+  "cash_usdc": 446.1819260963439,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -234,12 +234,12 @@
       "url": "https://polymarket.com/market/por-ben-scb-2026-12-14-exact-score-3-4",
       "outcome": "No",
       "entry_price": 0.898,
-      "current_price": 0.9135,
+      "current_price": 0.915,
       "shares": 1475.190965639537,
       "invested_usd": 1324.721487144304,
-      "current_value": 1347.5869471117169,
-      "unrealized_pnl": 22.86545996741279,
-      "unrealized_pnl_pct": 1.7260579064587926,
+      "current_value": 1349.7997335601763,
+      "unrealized_pnl": 25.078246415872172,
+      "unrealized_pnl_pct": 1.8930957683741665,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "El resultado exacto 3-4 en un partido de fútbol profesional de élite entre Benfica y SC Braga es un evento atípico extremo, con una tasa base histórica inferior al 0.2% en ligas de",
@@ -250,6 +250,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-12T08:11:53.735109+00:00"
+    },
+    "7762655": {
+      "market_id": "7762655",
+      "question": "Terrence Shannon Jr.: Points O/U 14.5",
+      "event_title": "Timberwolves vs. Suns",
+      "slug": "nba-min-phx-2026-12-12-points-terrence-shannon-jr-14pt5",
+      "url": "https://polymarket.com/market/nba-min-phx-2026-12-12-points-terrence-shannon-jr-14pt5",
+      "outcome": "No",
+      "entry_price": 0.89,
+      "current_price": 0.89,
+      "shares": 2247.191011235955,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Base Rate Mispricing",
+        "headline": "The market is pricing the 'YES' outcome at 11% (implied probability), which is significantly misaligned with the player's recent performance volatility and the 14.5 point threshold",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-12T22:24:03.860529+00:00"
     }
   },
   "closed_trades": [
