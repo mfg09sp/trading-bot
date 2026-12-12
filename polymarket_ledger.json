@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 446.1819260963439,
+  "cash_usdc": 0.0,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -234,12 +234,12 @@
       "url": "https://polymarket.com/market/por-ben-scb-2026-12-14-exact-score-3-4",
       "outcome": "No",
       "entry_price": 0.898,
-      "current_price": 0.915,
+      "current_price": 0.9165,
       "shares": 1475.190965639537,
       "invested_usd": 1324.721487144304,
-      "current_value": 1349.7997335601763,
-      "unrealized_pnl": 25.078246415872172,
-      "unrealized_pnl_pct": 1.8930957683741665,
+      "current_value": 1352.0125200086356,
+      "unrealized_pnl": 27.291032864331555,
+      "unrealized_pnl_pct": 2.060133630289528,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "El resultado exacto 3-4 en un partido de fútbol profesional de élite entre Benfica y SC Braga es un evento atípico extremo, con una tasa base histórica inferior al 0.2% en ligas de",
@@ -259,12 +259,12 @@
       "url": "https://polymarket.com/market/nba-min-phx-2026-12-12-points-terrence-shannon-jr-14pt5",
       "outcome": "No",
       "entry_price": 0.89,
-      "current_price": 0.89,
+      "current_price": 0.83,
       "shares": 2247.191011235955,
       "invested_usd": 2000.0,
-      "current_value": 2000.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pnl_pct": 0.0,
+      "current_value": 1865.1685393258426,
+      "unrealized_pnl": -134.83146067415737,
+      "unrealized_pnl_pct": -6.741573033707871,
       "catalyst": {
         "category": "Anomalía: Base Rate Mispricing",
         "headline": "The market is pricing the 'YES' outcome at 11% (implied probability), which is significantly misaligned with the player's recent performance volatility and the 14.5 point threshold",
@@ -275,6 +275,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-12T22:24:03.860529+00:00"
+    },
+    "7763037": {
+      "market_id": "7763037",
+      "question": "Terrence Shannon Jr.: Assists O/U 3.5",
+      "event_title": "Timberwolves vs. Suns",
+      "slug": "nba-min-phx-2026-12-12-assists-terrence-shannon-jr-3pt5",
+      "url": "https://polymarket.com/market/nba-min-phx-2026-12-12-assists-terrence-shannon-jr-3pt5",
+      "outcome": "No",
+      "entry_price": 0.815,
+      "current_price": 0.815,
+      "shares": 547.4624860077839,
+      "invested_usd": 446.1819260963439,
+      "current_value": 446.1819260963439,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Information Lag",
+        "headline": "Terrence Shannon Jr. is listed as questionable due to a knee injury. In the NBA, players with lower-body injuries often see restricted minutes or are ruled out entirely. Given the ",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-12T22:34:56.108842+00:00"
     }
   },
   "closed_trades": [
