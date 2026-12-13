@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 127.34689642418698,
+  "cash_usdc": 0.0,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -109,12 +109,12 @@
       "url": "https://polymarket.com/market/will-philadelphia-76ers-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.8895,
-      "current_price": 0.9055,
+      "current_price": 0.905,
       "shares": 599.5877833989134,
       "invested_usd": 533.3333333333335,
-      "current_value": 542.926737867716,
-      "unrealized_pnl": 9.593404534382557,
-      "unrealized_pnl_pct": 1.7987633501967415,
+      "current_value": 542.6269439760166,
+      "unrealized_pnl": 9.29361064268312,
+      "unrealized_pnl_pct": 1.7425519955030995,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is overvaluing the Philadelphia 76ers due to the 'LeBron effect' news cycle. Historically, NBA championship odds for teams with new high-profile acquisitions often suffe",
@@ -234,12 +234,12 @@
       "url": "https://polymarket.com/market/por-ben-scb-2026-12-14-exact-score-3-4",
       "outcome": "No",
       "entry_price": 0.898,
-      "current_price": 0.943,
+      "current_price": 0.945,
       "shares": 1475.190965639537,
       "invested_usd": 1324.721487144304,
-      "current_value": 1391.1050805980833,
-      "unrealized_pnl": 66.38359345377921,
-      "unrealized_pnl_pct": 5.011135857461016,
+      "current_value": 1394.0554625293623,
+      "unrealized_pnl": 69.33397538505824,
+      "unrealized_pnl_pct": 5.233853006681507,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "El resultado exacto 3-4 en un partido de fútbol profesional de élite entre Benfica y SC Braga es un evento atípico extremo, con una tasa base histórica inferior al 0.2% en ligas de",
@@ -251,30 +251,30 @@
       "target_exit_date": null,
       "opened_at": "2026-12-12T08:11:53.735109+00:00"
     },
-    "7483060": {
-      "market_id": "7483060",
-      "question": "Will the fight be won by submission?",
+    "7483057": {
+      "market_id": "7483057",
+      "question": "Will the fight be won by KO or TKO?",
       "event_title": "UFC 335: Jacqueline Cavalcanti vs. Michelle Montague (Women's Bantamweight, Early Prelims)",
-      "slug": "ufc-jac17-mic36-2026-12-12-win-by-submission",
-      "url": "https://polymarket.com/market/ufc-jac17-mic36-2026-12-12-win-by-submission",
+      "slug": "ufc-jac17-mic36-2026-12-12-win-by-ko-tko",
+      "url": "https://polymarket.com/market/ufc-jac17-mic36-2026-12-12-win-by-ko-tko",
       "outcome": "No",
-      "entry_price": 0.335,
-      "current_price": 0.3,
-      "shares": 5970.149253731343,
-      "invested_usd": 2000.0,
-      "current_value": 1791.044776119403,
-      "unrealized_pnl": -208.95522388059703,
-      "unrealized_pnl_pct": -10.44776119402986,
+      "entry_price": 0.79,
+      "current_price": 0.79,
+      "shares": 1785.9860581980072,
+      "invested_usd": 1410.9289859764258,
+      "current_value": 1410.9289859764258,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
       "catalyst": {
-        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
-        "headline": "The market is significantly overvaluing the 'YES' outcome (66.5%) for a submission finish. Historically, UFC women's bouts have a submission rate closer to 25-35%. The market fails",
+        "category": "Anomalía: Base Rate Mispricing",
+        "headline": "The market implies a 21% probability for a KO/TKO finish. Historical UFC data for female bouts in this weight class shows a finish rate (KO/TKO) significantly lower than the 20-25%",
         "source": "Google gemini-3.1-flash-lite",
         "score": 8
       },
       "no_stop_loss": false,
       "hold_until_resolution": false,
       "target_exit_date": null,
-      "opened_at": "2026-12-13T00:24:32.715317+00:00"
+      "opened_at": "2026-12-13T01:24:40.371711+00:00"
     }
   },
   "closed_trades": [
@@ -3294,10 +3294,41 @@
       "realized_pnl_pct": -32.666666666666664,
       "close_reason": "🛑 STOP LOSS (-32.7%)",
       "closed_at": "2026-12-13T00:24:16.482108+00:00"
+    },
+    {
+      "market_id": "7483060",
+      "question": "Will the fight be won by submission?",
+      "event_title": "UFC 335: Jacqueline Cavalcanti vs. Michelle Montague (Women's Bantamweight, Early Prelims)",
+      "slug": "ufc-jac17-mic36-2026-12-12-win-by-submission",
+      "url": "https://polymarket.com/market/ufc-jac17-mic36-2026-12-12-win-by-submission",
+      "outcome": "No",
+      "entry_price": 0.335,
+      "current_price": 0.215,
+      "shares": 5970.149253731343,
+      "invested_usd": 2000.0,
+      "current_value": 1283.5820895522388,
+      "unrealized_pnl": -716.4179104477612,
+      "unrealized_pnl_pct": -35.820895522388064,
+      "catalyst": {
+        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
+        "headline": "The market is significantly overvaluing the 'YES' outcome (66.5%) for a submission finish. Historically, UFC women's bouts have a submission rate closer to 25-35%. The market fails",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-13T00:24:32.715317+00:00",
+      "exit_price": 0.215,
+      "final_value": 1283.5820895522388,
+      "realized_pnl": -716.4179104477612,
+      "realized_pnl_pct": -35.820895522388064,
+      "close_reason": "🛑 STOP LOSS (-35.8%)",
+      "closed_at": "2026-12-13T01:23:24.086563+00:00"
     }
   ],
-  "total_realized_pnl": -9132.281073858887,
+  "total_realized_pnl": -9848.698984306648,
   "win_count": 47,
-  "loss_count": 52,
+  "loss_count": 53,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
