@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 0.0,
+  "cash_usdc": 1471.5029882254382,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -225,31 +225,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-11-15T05:15:25.922736+00:00"
-    },
-    "7644626": {
-      "market_id": "7644626",
-      "question": "Exact Score: Sport Lisboa e Benfica 3 - 4 SC Braga?",
-      "event_title": "Sport Lisboa e Benfica vs. SC Braga - Exact Score",
-      "slug": "por-ben-scb-2026-12-14-exact-score-3-4",
-      "url": "https://polymarket.com/market/por-ben-scb-2026-12-14-exact-score-3-4",
-      "outcome": "No",
-      "entry_price": 0.898,
-      "current_price": 0.945,
-      "shares": 1475.190965639537,
-      "invested_usd": 1324.721487144304,
-      "current_value": 1394.0554625293623,
-      "unrealized_pnl": 69.33397538505824,
-      "unrealized_pnl_pct": 5.233853006681507,
-      "catalyst": {
-        "category": "Anomalía: Longshot Bias",
-        "headline": "El resultado exacto 3-4 en un partido de fútbol profesional de élite entre Benfica y SC Braga es un evento atípico extremo, con una tasa base histórica inferior al 0.2% en ligas de",
-        "source": "Google gemini-3.5-flash",
-        "score": 9
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-12T08:11:53.735109+00:00"
     },
     "7483057": {
       "market_id": "7483057",
@@ -3325,10 +3300,41 @@
       "realized_pnl_pct": -35.820895522388064,
       "close_reason": "🛑 STOP LOSS (-35.8%)",
       "closed_at": "2026-12-13T01:23:24.086563+00:00"
+    },
+    {
+      "market_id": "7644626",
+      "question": "Exact Score: Sport Lisboa e Benfica 3 - 4 SC Braga?",
+      "event_title": "Sport Lisboa e Benfica vs. SC Braga - Exact Score",
+      "slug": "por-ben-scb-2026-12-14-exact-score-3-4",
+      "url": "https://polymarket.com/market/por-ben-scb-2026-12-14-exact-score-3-4",
+      "outcome": "No",
+      "entry_price": 0.898,
+      "current_price": 0.9975,
+      "shares": 1475.190965639537,
+      "invested_usd": 1324.721487144304,
+      "current_value": 1471.5029882254382,
+      "unrealized_pnl": 146.78150108113414,
+      "unrealized_pnl_pct": 11.080178173719379,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "El resultado exacto 3-4 en un partido de fútbol profesional de élite entre Benfica y SC Braga es un evento atípico extremo, con una tasa base histórica inferior al 0.2% en ligas de",
+        "source": "Google gemini-3.5-flash",
+        "score": 9
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-12T08:11:53.735109+00:00",
+      "exit_price": 0.9975,
+      "final_value": 1471.5029882254382,
+      "realized_pnl": 146.78150108113414,
+      "realized_pnl_pct": 11.080178173719379,
+      "close_reason": "🏁 RESOLUCIÓN GANADA ($1.00)",
+      "closed_at": "2026-12-13T01:35:22.313508+00:00"
     }
   ],
-  "total_realized_pnl": -9848.698984306648,
-  "win_count": 47,
+  "total_realized_pnl": -9701.917483225514,
+  "win_count": 48,
   "loss_count": 53,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
