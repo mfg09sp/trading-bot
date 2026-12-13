@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 0.0,
+  "cash_usdc": 1827.8203264764684,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -225,31 +225,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-11-15T05:15:25.922736+00:00"
-    },
-    "7784524": {
-      "market_id": "7784524",
-      "question": "Collin Murray-Boyles: Assists O/U 1.5",
-      "event_title": "Raptors vs. Thunder",
-      "slug": "nba-tor-okc-2026-12-13-assists-collin-murray-boyles-1pt5",
-      "url": "https://polymarket.com/market/nba-tor-okc-2026-12-13-assists-collin-murray-boyles-1pt5",
-      "outcome": "No",
-      "entry_price": 0.765,
-      "current_price": 0.765,
-      "shares": 1924.0213962910195,
-      "invested_usd": 1471.87636816263,
-      "current_value": 1471.87636816263,
-      "unrealized_pnl": 0.0,
-      "unrealized_pnl_pct": 0.0,
-      "catalyst": {
-        "category": "Anomalía: Base Rate Mispricing",
-        "headline": "Collin Murray-Boyles is a forward/wing player whose primary value is scoring and defense, not playmaking. Historical data for players with his usage profile suggests an assist aver",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 8
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-13T18:58:41.485893+00:00"
     }
   },
   "closed_trades": [
@@ -3424,10 +3399,41 @@
       "realized_pnl_pct": 16.220930232558146,
       "close_reason": "🏁 RESOLUCIÓN GANADA ($1.00)",
       "closed_at": "2026-12-13T13:17:43.858865+00:00"
+    },
+    {
+      "market_id": "7784524",
+      "question": "Collin Murray-Boyles: Assists O/U 1.5",
+      "event_title": "Raptors vs. Thunder",
+      "slug": "nba-tor-okc-2026-12-13-assists-collin-murray-boyles-1pt5",
+      "url": "https://polymarket.com/market/nba-tor-okc-2026-12-13-assists-collin-murray-boyles-1pt5",
+      "outcome": "No",
+      "entry_price": 0.765,
+      "current_price": 0.95,
+      "shares": 1924.0213962910195,
+      "invested_usd": 1471.87636816263,
+      "current_value": 1827.8203264764684,
+      "unrealized_pnl": 355.9439583138385,
+      "unrealized_pnl_pct": 24.183006535947705,
+      "catalyst": {
+        "category": "Anomalía: Base Rate Mispricing",
+        "headline": "Collin Murray-Boyles is a forward/wing player whose primary value is scoring and defense, not playmaking. Historical data for players with his usage profile suggests an assist aver",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-13T18:58:41.485893+00:00",
+      "exit_price": 0.95,
+      "final_value": 1827.8203264764684,
+      "realized_pnl": 355.9439583138385,
+      "realized_pnl_pct": 24.183006535947705,
+      "close_reason": "🎯 TAKE PROFIT (+24.2%)",
+      "closed_at": "2026-12-13T19:09:07.233794+00:00"
     }
   ],
-  "total_realized_pnl": -11112.473089264746,
-  "win_count": 50,
+  "total_realized_pnl": -10756.529130950907,
+  "win_count": 51,
   "loss_count": 54,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
