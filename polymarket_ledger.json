@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 3253.0240812779502,
+  "cash_usdc": 1253.0240812779502,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -225,6 +225,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-11-15T05:15:25.922736+00:00"
+    },
+    "7762905": {
+      "market_id": "7762905",
+      "question": "Terrence Shannon Jr.: Rebounds O/U 3.5",
+      "event_title": "Timberwolves vs. Suns",
+      "slug": "nba-min-phx-2026-12-12-rebounds-terrence-shannon-jr-3pt5",
+      "url": "https://polymarket.com/market/nba-min-phx-2026-12-12-rebounds-terrence-shannon-jr-3pt5",
+      "outcome": "Yes",
+      "entry_price": 0.0745,
+      "current_price": 0.0745,
+      "shares": 26845.637583892618,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Base Rate Mispricing",
+        "headline": "El mercado cotiza la probabilidad de que Terrence Shannon Jr. consiga más de 3.5 rebotes a un irrisorio 7.45% (NO a 92.55%). Con Anthony Edwards fuera y Shannon Jr. asumiendo un ro",
+        "source": "Google gemini-flash-latest",
+        "score": 7
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-13T03:42:43.945518+00:00"
     }
   },
   "closed_trades": [
