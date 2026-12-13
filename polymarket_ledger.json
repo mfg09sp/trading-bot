@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 1266.4469000698966,
+  "cash_usdc": 0.0,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -225,6 +225,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-11-15T05:15:25.922736+00:00"
+    },
+    "7601573": {
+      "market_id": "7601573",
+      "question": "Exact Score: SS Lazio 1 - 1 AS Roma?",
+      "event_title": "SS Lazio vs. AS Roma - Exact Score",
+      "slug": "sea-laz-rom-2026-12-13-exact-score-1-1",
+      "url": "https://polymarket.com/market/sea-laz-rom-2026-12-13-exact-score-1-1",
+      "outcome": "No",
+      "entry_price": 0.86,
+      "current_price": 0.86,
+      "shares": 1472.6126744998799,
+      "invested_usd": 1266.4469000698966,
+      "current_value": 1266.4469000698966,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
+        "headline": "The market price of 0.14 for a specific 1-1 scoreline implies a probability of 14%. In Serie A, the frequency of a 1-1 draw is historically between 9% and 11%. The market is slight",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-13T12:03:14.668911+00:00"
     }
   },
   "closed_trades": [
