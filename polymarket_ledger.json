@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 1471.87636816263,
+  "cash_usdc": 0.0,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -225,6 +225,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-11-15T05:15:25.922736+00:00"
+    },
+    "7784524": {
+      "market_id": "7784524",
+      "question": "Collin Murray-Boyles: Assists O/U 1.5",
+      "event_title": "Raptors vs. Thunder",
+      "slug": "nba-tor-okc-2026-12-13-assists-collin-murray-boyles-1pt5",
+      "url": "https://polymarket.com/market/nba-tor-okc-2026-12-13-assists-collin-murray-boyles-1pt5",
+      "outcome": "No",
+      "entry_price": 0.765,
+      "current_price": 0.765,
+      "shares": 1924.0213962910195,
+      "invested_usd": 1471.87636816263,
+      "current_value": 1471.87636816263,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Base Rate Mispricing",
+        "headline": "Collin Murray-Boyles is a forward/wing player whose primary value is scoring and defense, not playmaking. Historical data for players with his usage profile suggests an assist aver",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-13T18:58:41.485893+00:00"
     }
   },
   "closed_trades": [
