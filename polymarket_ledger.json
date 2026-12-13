@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 0.0,
+  "cash_usdc": 1471.87636816263,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -109,12 +109,12 @@
       "url": "https://polymarket.com/market/will-philadelphia-76ers-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.8895,
-      "current_price": 0.908,
+      "current_price": 0.9075,
       "shares": 599.5877833989134,
       "invested_usd": 533.3333333333335,
-      "current_value": 544.4257073262135,
-      "unrealized_pnl": 11.09237399287997,
-      "unrealized_pnl_pct": 2.0798201236649887,
+      "current_value": 544.1259134345139,
+      "unrealized_pnl": 10.79258010118042,
+      "unrealized_pnl_pct": 2.023608768971334,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is overvaluing the Philadelphia 76ers due to the 'LeBron effect' news cycle. Historically, NBA championship odds for teams with new high-profile acquisitions often suffe",
@@ -159,12 +159,12 @@
       "url": "https://polymarket.com/market/will-houston-rockets-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.9275,
-      "current_price": 0.9305,
+      "current_price": 0.933,
       "shares": 2156.33423180593,
       "invested_usd": 2000.0,
-      "current_value": 2006.4690026954177,
-      "unrealized_pnl": 6.469002695417657,
-      "unrealized_pnl_pct": 0.32345013477088974,
+      "current_value": 2011.8598382749326,
+      "unrealized_pnl": 11.8598382749326,
+      "unrealized_pnl_pct": 0.5929919137466372,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is pricing the Houston Rockets at a 7.25% implied probability to win the 2027 NBA Finals. Historically, non-contender teams in the NBA have a base rate of winning the ch",
@@ -225,31 +225,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-11-15T05:15:25.922736+00:00"
-    },
-    "7601573": {
-      "market_id": "7601573",
-      "question": "Exact Score: SS Lazio 1 - 1 AS Roma?",
-      "event_title": "SS Lazio vs. AS Roma - Exact Score",
-      "slug": "sea-laz-rom-2026-12-13-exact-score-1-1",
-      "url": "https://polymarket.com/market/sea-laz-rom-2026-12-13-exact-score-1-1",
-      "outcome": "No",
-      "entry_price": 0.86,
-      "current_price": 0.734,
-      "shares": 1472.6126744998799,
-      "invested_usd": 1266.4469000698966,
-      "current_value": 1080.897703082912,
-      "unrealized_pnl": -185.54919698698473,
-      "unrealized_pnl_pct": -14.651162790697676,
-      "catalyst": {
-        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
-        "headline": "The market price of 0.14 for a specific 1-1 scoreline implies a probability of 14%. In Serie A, the frequency of a 1-1 draw is historically between 9% and 11%. The market is slight",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 8
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-13T12:03:14.668911+00:00"
     }
   },
   "closed_trades": [
@@ -3393,10 +3368,41 @@
       "realized_pnl_pct": -99.32885906040269,
       "close_reason": "❌ RESOLUCIÓN PERDIDA ($0.00)",
       "closed_at": "2026-12-13T04:47:16.095522+00:00"
+    },
+    {
+      "market_id": "7601573",
+      "question": "Exact Score: SS Lazio 1 - 1 AS Roma?",
+      "event_title": "SS Lazio vs. AS Roma - Exact Score",
+      "slug": "sea-laz-rom-2026-12-13-exact-score-1-1",
+      "url": "https://polymarket.com/market/sea-laz-rom-2026-12-13-exact-score-1-1",
+      "outcome": "No",
+      "entry_price": 0.86,
+      "current_price": 0.9995,
+      "shares": 1472.6126744998799,
+      "invested_usd": 1266.4469000698966,
+      "current_value": 1471.87636816263,
+      "unrealized_pnl": 205.42946809273326,
+      "unrealized_pnl_pct": 16.220930232558146,
+      "catalyst": {
+        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
+        "headline": "The market price of 0.14 for a specific 1-1 scoreline implies a probability of 14%. In Serie A, the frequency of a 1-1 draw is historically between 9% and 11%. The market is slight",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-13T12:03:14.668911+00:00",
+      "exit_price": 0.9995,
+      "final_value": 1471.87636816263,
+      "realized_pnl": 205.42946809273326,
+      "realized_pnl_pct": 16.220930232558146,
+      "close_reason": "🏁 RESOLUCIÓN GANADA ($1.00)",
+      "closed_at": "2026-12-13T13:17:43.858865+00:00"
     }
   ],
-  "total_realized_pnl": -11317.90255735748,
-  "win_count": 49,
+  "total_realized_pnl": -11112.473089264746,
+  "win_count": 50,
   "loss_count": 54,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
