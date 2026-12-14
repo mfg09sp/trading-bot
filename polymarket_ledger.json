@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 462.10650478556886,
+  "cash_usdc": 0.0,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -250,6 +250,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-14T02:53:19.683625+00:00"
+    },
+    "7805578": {
+      "market_id": "7805578",
+      "question": "Anthony Black: Rebounds O/U 5.5",
+      "event_title": "76ers vs. Magic",
+      "slug": "nba-phi-orl-2026-12-14-rebounds-anthony-black-5pt5",
+      "url": "https://polymarket.com/market/nba-phi-orl-2026-12-14-rebounds-anthony-black-5pt5",
+      "outcome": "No",
+      "entry_price": 0.81,
+      "current_price": 0.81,
+      "shares": 570.5018577599615,
+      "invested_usd": 462.10650478556886,
+      "current_value": 462.10650478556886,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Base Rate Mispricing",
+        "headline": "Anthony Black's historical rebounding average is consistently in the 4-5 range. The market's implied probability of 19% for 'YES' (over 5.5) assumes a high-variance outlier perform",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-14T22:32:11.314211+00:00"
     }
   },
   "closed_trades": [
