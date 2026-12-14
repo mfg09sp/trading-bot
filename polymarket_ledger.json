@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 2383.4395516154345,
+  "cash_usdc": 383.43955161543454,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -159,12 +159,12 @@
       "url": "https://polymarket.com/market/will-houston-rockets-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.9275,
-      "current_price": 0.9335,
+      "current_price": 0.934,
       "shares": 2156.33423180593,
       "invested_usd": 2000.0,
-      "current_value": 2012.9380053908355,
-      "unrealized_pnl": 12.938005390835542,
-      "unrealized_pnl_pct": 0.6469002695417795,
+      "current_value": 2014.0161725067387,
+      "unrealized_pnl": 14.016172506738712,
+      "unrealized_pnl_pct": 0.7008086253369339,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is pricing the Houston Rockets at a 7.25% implied probability to win the 2027 NBA Finals. Historically, non-contender teams in the NBA have a base rate of winning the ch",
@@ -225,6 +225,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-11-15T05:15:25.922736+00:00"
+    },
+    "7774082": {
+      "market_id": "7774082",
+      "question": "Exact Score: Al Shabab Saudi Club 4 - 3 NEOM SC?",
+      "event_title": "Al Shabab Saudi Club vs. NEOM SC - Exact Score",
+      "slug": "spl-sha-neo-2026-12-16-exact-score-4-3",
+      "url": "https://polymarket.com/market/spl-sha-neo-2026-12-16-exact-score-4-3",
+      "outcome": "No",
+      "entry_price": 0.885,
+      "current_price": 0.885,
+      "shares": 2259.8870056497176,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "The market is pricing a specific exact score (4-3) at 11.5%. In professional football, the probability of any single specific high-scoring outcome like 4-3 is statistically negligi",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 10
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-14T02:53:19.683625+00:00"
     }
   },
   "closed_trades": [
