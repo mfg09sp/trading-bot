@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 0.0,
+  "cash_usdc": 380.52587936944747,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -250,31 +250,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-14T02:53:19.683625+00:00"
-    },
-    "7798999": {
-      "market_id": "7798999",
-      "question": "Exact Score: Al Riyadh Saudi Club 4 - 1 Al Ittihad Saudi Club?",
-      "event_title": "Al Riyadh Saudi Club vs. Al Ittihad Saudi Club - Exact Score",
-      "slug": "spl-riy-ith-2026-12-17-exact-score-4-1",
-      "url": "https://polymarket.com/market/spl-riy-ith-2026-12-17-exact-score-4-1",
-      "outcome": "No",
-      "entry_price": 0.7505,
-      "current_price": 0.8885,
-      "shares": 402.88605544674164,
-      "invested_usd": 302.3659846127796,
-      "current_value": 357.9642602644299,
-      "unrealized_pnl": 55.59827565165034,
-      "unrealized_pnl_pct": 18.387741505662895,
-      "catalyst": {
-        "category": "Anomalía: Longshot Bias",
-        "headline": "The market is pricing a specific exact score (4-1) at 24.95%. Statistically, in the Saudi Professional League, the probability of any single specific score occurring is typically b",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 9
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-15T02:48:02.331844+00:00"
     }
   },
   "closed_trades": [
@@ -3573,10 +3548,41 @@
       "realized_pnl_pct": -34.567901234567906,
       "close_reason": "🛑 STOP LOSS (-34.6%)",
       "closed_at": "2026-12-15T00:10:40.159627+00:00"
+    },
+    {
+      "market_id": "7798999",
+      "question": "Exact Score: Al Riyadh Saudi Club 4 - 1 Al Ittihad Saudi Club?",
+      "event_title": "Al Riyadh Saudi Club vs. Al Ittihad Saudi Club - Exact Score",
+      "slug": "spl-riy-ith-2026-12-17-exact-score-4-1",
+      "url": "https://polymarket.com/market/spl-riy-ith-2026-12-17-exact-score-4-1",
+      "outcome": "No",
+      "entry_price": 0.7505,
+      "current_price": 0.9445,
+      "shares": 402.88605544674164,
+      "invested_usd": 302.3659846127796,
+      "current_value": 380.52587936944747,
+      "unrealized_pnl": 78.15989475666788,
+      "unrealized_pnl_pct": 25.849433710859437,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "The market is pricing a specific exact score (4-1) at 24.95%. Statistically, in the Saudi Professional League, the probability of any single specific score occurring is typically b",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 9
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-15T02:48:02.331844+00:00",
+      "exit_price": 0.9445,
+      "final_value": 380.52587936944747,
+      "realized_pnl": 78.15989475666788,
+      "realized_pnl_pct": 25.849433710859437,
+      "close_reason": "🎯 TAKE PROFIT (+25.8%)",
+      "closed_at": "2026-12-15T07:12:54.712038+00:00"
     }
   ],
-  "total_realized_pnl": -10281.983472814596,
-  "win_count": 53,
+  "total_realized_pnl": -10203.823578057929,
+  "win_count": 54,
   "loss_count": 55,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
