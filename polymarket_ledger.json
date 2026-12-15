@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 302.3659846127796,
+  "cash_usdc": 0.0,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -250,6 +250,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-14T02:53:19.683625+00:00"
+    },
+    "7798999": {
+      "market_id": "7798999",
+      "question": "Exact Score: Al Riyadh Saudi Club 4 - 1 Al Ittihad Saudi Club?",
+      "event_title": "Al Riyadh Saudi Club vs. Al Ittihad Saudi Club - Exact Score",
+      "slug": "spl-riy-ith-2026-12-17-exact-score-4-1",
+      "url": "https://polymarket.com/market/spl-riy-ith-2026-12-17-exact-score-4-1",
+      "outcome": "No",
+      "entry_price": 0.7505,
+      "current_price": 0.7505,
+      "shares": 402.88605544674164,
+      "invested_usd": 302.3659846127796,
+      "current_value": 302.3659846127796,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "The market is pricing a specific exact score (4-1) at 24.95%. Statistically, in the Saudi Professional League, the probability of any single specific score occurring is typically b",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 9
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-15T02:48:02.331844+00:00"
     }
   },
   "closed_trades": [
