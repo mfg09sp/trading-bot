@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 3140.866290018833,
+  "cash_usdc": 1140.8662900188328,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -250,6 +250,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-15T08:08:05.776486+00:00"
+    },
+    "7852360": {
+      "market_id": "7852360",
+      "question": "Brandon Miller: Points O/U 19.5",
+      "event_title": "Clippers vs. Hornets",
+      "slug": "nba-lac-cha-2026-12-16-points-brandon-miller-19pt5",
+      "url": "https://polymarket.com/market/nba-lac-cha-2026-12-16-points-brandon-miller-19pt5",
+      "outcome": "Yes",
+      "entry_price": 0.25,
+      "current_price": 0.25,
+      "shares": 8000.0,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Information Lag",
+        "headline": "The market is currently pricing Brandon Miller at a 25% probability to score over 19.5 points, which is a significant mispricing. Recent data shows Miller has scored 23 points in h",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 9
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-16T23:32:12.462757+00:00"
     }
   },
   "closed_trades": [
