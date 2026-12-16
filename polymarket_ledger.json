@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 2251.9774011299437,
+  "cash_usdc": 251.9774011299437,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -250,6 +250,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-15T08:08:05.776486+00:00"
+    },
+    "7857537": {
+      "market_id": "7857537",
+      "question": "Tyrese Haliburton: Assists O/U 6.5",
+      "event_title": "Warriors vs. Pacers",
+      "slug": "nba-gsw-ind-2026-12-16-assists-tyrese-haliburton-6pt5",
+      "url": "https://polymarket.com/market/nba-gsw-ind-2026-12-16-assists-tyrese-haliburton-6pt5",
+      "outcome": "Yes",
+      "entry_price": 0.225,
+      "current_price": 0.225,
+      "shares": 8888.888888888889,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Information Lag",
+        "headline": "The market is significantly mispricing the 'YES' outcome at 0.225. Tyrese Haliburton has consistently recorded 8 assists in his recent outings (Dec 11), demonstrating a high floor ",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-16T16:19:43.201986+00:00"
     }
   },
   "closed_trades": [
