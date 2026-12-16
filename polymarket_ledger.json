@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 0.0,
+  "cash_usdc": 2251.9774011299437,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -225,31 +225,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-11-15T05:15:25.922736+00:00"
-    },
-    "7774082": {
-      "market_id": "7774082",
-      "question": "Exact Score: Al Shabab Saudi Club 4 - 3 NEOM SC?",
-      "event_title": "Al Shabab Saudi Club vs. NEOM SC - Exact Score",
-      "slug": "spl-sha-neo-2026-12-16-exact-score-4-3",
-      "url": "https://polymarket.com/market/spl-sha-neo-2026-12-16-exact-score-4-3",
-      "outcome": "No",
-      "entry_price": 0.885,
-      "current_price": 0.9825,
-      "shares": 2259.8870056497176,
-      "invested_usd": 2000.0,
-      "current_value": 2220.3389830508477,
-      "unrealized_pnl": 220.33898305084767,
-      "unrealized_pnl_pct": 11.016949152542377,
-      "catalyst": {
-        "category": "Anomalía: Longshot Bias",
-        "headline": "The market is pricing a specific exact score (4-3) at 11.5%. In professional football, the probability of any single specific high-scoring outcome like 4-3 is statistically negligi",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 10
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-14T02:53:19.683625+00:00"
     },
     "7822100": {
       "market_id": "7822100",
@@ -3604,10 +3579,41 @@
       "realized_pnl_pct": 25.849433710859437,
       "close_reason": "🎯 TAKE PROFIT (+25.8%)",
       "closed_at": "2026-12-15T07:12:54.712038+00:00"
+    },
+    {
+      "market_id": "7774082",
+      "question": "Exact Score: Al Shabab Saudi Club 4 - 3 NEOM SC?",
+      "event_title": "Al Shabab Saudi Club vs. NEOM SC - Exact Score",
+      "slug": "spl-sha-neo-2026-12-16-exact-score-4-3",
+      "url": "https://polymarket.com/market/spl-sha-neo-2026-12-16-exact-score-4-3",
+      "outcome": "No",
+      "entry_price": 0.885,
+      "current_price": 0.9965,
+      "shares": 2259.8870056497176,
+      "invested_usd": 2000.0,
+      "current_value": 2251.9774011299437,
+      "unrealized_pnl": 251.9774011299437,
+      "unrealized_pnl_pct": 12.59887005649718,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "The market is pricing a specific exact score (4-3) at 11.5%. In professional football, the probability of any single specific high-scoring outcome like 4-3 is statistically negligi",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 10
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-14T02:53:19.683625+00:00",
+      "exit_price": 0.9965,
+      "final_value": 2251.9774011299437,
+      "realized_pnl": 251.9774011299437,
+      "realized_pnl_pct": 12.59887005649718,
+      "close_reason": "🏁 RESOLUCIÓN GANADA ($1.00)",
+      "closed_at": "2026-12-16T14:51:30.883500+00:00"
     }
   ],
-  "total_realized_pnl": -10203.823578057929,
-  "win_count": 54,
+  "total_realized_pnl": -9951.846176927986,
+  "win_count": 55,
   "loss_count": 55,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
