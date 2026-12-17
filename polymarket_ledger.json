@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 7502.911385121415,
+  "cash_usdc": 5502.911385121415,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -9,12 +9,12 @@
       "url": "https://polymarket.com/market/will-manchester-city-win-the-2026-27-uefa-champions-league-championship-20260701202025553",
       "outcome": "No",
       "entry_price": 0.945,
-      "current_price": 0.945,
+      "current_price": 0.9445,
       "shares": 1717.0388665223154,
       "invested_usd": 1622.601728863588,
-      "current_value": 1622.601728863588,
-      "unrealized_pnl": 0.0,
-      "unrealized_pnl_pct": 0.0,
+      "current_value": 1621.743209430327,
+      "unrealized_pnl": -0.8585194332611081,
+      "unrealized_pnl_pct": -0.05291005291004708,
       "catalyst": {
         "category": "Análisis Gemini",
         "headline": "The market is currently pricing Manchester City at 5.5% probability. However, the confluence of severe financial breach findings by the Premier League and subsequent 'fresh blows' ",
@@ -250,6 +250,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-15T08:08:05.776486+00:00"
+    },
+    "7805923": {
+      "market_id": "7805923",
+      "question": "Will New Zealand win?",
+      "event_title": "Test Match: Australia vs New Zealand",
+      "slug": "crint-aus-nzl-2026-12-16-nzl",
+      "url": "https://polymarket.com/market/crint-aus-nzl-2026-12-16-nzl",
+      "outcome": "No",
+      "entry_price": 0.76,
+      "current_price": 0.76,
+      "shares": 2631.578947368421,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
+        "headline": "The market is suffering from a classic 1X2 sports trap. In Test Cricket, the draw is a statistically significant outcome (often 20-30% in drawn-out matches). By pricing 'YES' at 0.",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 9
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-17T08:08:22.968870+00:00"
     }
   },
   "closed_trades": [
