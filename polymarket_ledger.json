@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 8071.065846559853,
+  "cash_usdc": 4071.0658465598526,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -159,12 +159,12 @@
       "url": "https://polymarket.com/market/will-houston-rockets-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.9275,
-      "current_price": 0.9395,
+      "current_price": 0.94,
       "shares": 2156.33423180593,
       "invested_usd": 2000.0,
-      "current_value": 2025.876010781671,
-      "unrealized_pnl": 25.876010781671084,
-      "unrealized_pnl_pct": 1.293800539083559,
+      "current_value": 2026.954177897574,
+      "unrealized_pnl": 26.954177897574027,
+      "unrealized_pnl_pct": 1.3477088948787015,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is pricing the Houston Rockets at a 7.25% implied probability to win the 2027 NBA Finals. Historically, non-contender teams in the NBA have a base rate of winning the ch",
@@ -250,6 +250,56 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-15T08:08:05.776486+00:00"
+    },
+    "7853451": {
+      "market_id": "7853451",
+      "question": "Cedric Coward: Points O/U 29.5",
+      "event_title": "Heat vs. Grizzlies",
+      "slug": "nba-mia-mem-2026-12-16-points-cedric-coward-29pt5",
+      "url": "https://polymarket.com/market/nba-mia-mem-2026-12-16-points-cedric-coward-29pt5",
+      "outcome": "Yes",
+      "entry_price": 0.155,
+      "current_price": 0.155,
+      "shares": 12903.225806451614,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Information Lag",
+        "headline": "The market is severely mispricing Cedric Coward's current offensive output. Following a career-high 44-point performance, the player is in a 'hot hand' cycle with high usage rates.",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 9
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-17T01:00:50.674354+00:00"
+    },
+    "7857958": {
+      "market_id": "7857958",
+      "question": "Anthony Black: Assists O/U 5.5",
+      "event_title": "Cavaliers vs. Magic",
+      "slug": "nba-cle-orl-2026-12-16-assists-anthony-black-5pt5",
+      "url": "https://polymarket.com/market/nba-cle-orl-2026-12-16-assists-anthony-black-5pt5",
+      "outcome": "No",
+      "entry_price": 0.825,
+      "current_price": 0.825,
+      "shares": 2424.2424242424245,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "The market is pricing Anthony Black's assist over/under at 5.5 with a 17.5% implied probability for 'YES'. Historical data for Anthony Black shows he is a secondary playmaker with ",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-17T01:01:20.914089+00:00"
     }
   },
   "closed_trades": [
