@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 5140.866290018833,
+  "cash_usdc": 1140.8662900188328,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -9,12 +9,12 @@
       "url": "https://polymarket.com/market/will-manchester-city-win-the-2026-27-uefa-champions-league-championship-20260701202025553",
       "outcome": "No",
       "entry_price": 0.945,
-      "current_price": 0.9445,
+      "current_price": 0.945,
       "shares": 1717.0388665223154,
       "invested_usd": 1622.601728863588,
-      "current_value": 1621.743209430327,
-      "unrealized_pnl": -0.8585194332611081,
-      "unrealized_pnl_pct": -0.05291005291004708,
+      "current_value": 1622.601728863588,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
       "catalyst": {
         "category": "Análisis Gemini",
         "headline": "The market is currently pricing Manchester City at 5.5% probability. However, the confluence of severe financial breach findings by the Premier League and subsequent 'fresh blows' ",
@@ -250,6 +250,56 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-15T08:08:05.776486+00:00"
+    },
+    "7849913": {
+      "market_id": "7849913",
+      "question": "Ausar Thompson: Rebounds O/U 7.5",
+      "event_title": "Suns vs. Pistons",
+      "slug": "nba-phx-det-2026-12-16-rebounds-ausar-thompson-7pt5",
+      "url": "https://polymarket.com/market/nba-phx-det-2026-12-16-rebounds-ausar-thompson-7pt5",
+      "outcome": "No",
+      "entry_price": 0.205,
+      "current_price": 0.205,
+      "shares": 9756.09756097561,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Base Rate Mispricing",
+        "headline": "The market is pricing Ausar Thompson at a 79.5% probability to exceed 7.5 rebounds. Historical data for this player shows high volatility in rebounding; while he has occasional dou",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-17T00:27:27.114885+00:00"
+    },
+    "7849919": {
+      "market_id": "7849919",
+      "question": "Ausar Thompson: Assists O/U 5.5",
+      "event_title": "Suns vs. Pistons",
+      "slug": "nba-phx-det-2026-12-16-assists-ausar-thompson-5pt5",
+      "url": "https://polymarket.com/market/nba-phx-det-2026-12-16-assists-ausar-thompson-5pt5",
+      "outcome": "No",
+      "entry_price": 0.25,
+      "current_price": 0.25,
+      "shares": 8000.0,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Base Rate Mispricing",
+        "headline": "The market is pricing Ausar Thompson at a 75% probability to exceed 5.5 assists. Historical data for Thompson indicates his role is primarily defensive and transition-based, with a",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-17T00:27:29.382621+00:00"
     }
   },
   "closed_trades": [
