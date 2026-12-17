@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 1502.9113851214152,
+  "cash_usdc": 0.0,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -259,12 +259,12 @@
       "url": "https://polymarket.com/market/crint-aus-nzl-2026-12-16-nzl",
       "outcome": "No",
       "entry_price": 0.76,
-      "current_price": 0.755,
+      "current_price": 0.765,
       "shares": 2631.578947368421,
       "invested_usd": 2000.0,
-      "current_value": 1986.8421052631577,
-      "unrealized_pnl": -13.157894736842309,
-      "unrealized_pnl_pct": -0.6578947368421059,
+      "current_value": 2013.1578947368419,
+      "unrealized_pnl": 13.157894736841854,
+      "unrealized_pnl_pct": 0.6578947368421059,
       "catalyst": {
         "category": "Anomalía: 3-Way / 1X2 Sports Trap",
         "headline": "The market is suffering from a classic 1X2 sports trap. In Test Cricket, the draw is a statistically significant outcome (often 20-30% in drawn-out matches). By pricing 'YES' at 0.",
@@ -325,6 +325,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-17T08:24:20.878902+00:00"
+    },
+    "7766564": {
+      "market_id": "7766564",
+      "question": "Exact Score: VfL Wolfsburg 0 - 5 DSC Arminia Bielefeld?",
+      "event_title": "VfL Wolfsburg vs. DSC Arminia Bielefeld - Exact Score",
+      "slug": "bl2-wob-bie-2026-12-19-exact-score-0-5",
+      "url": "https://polymarket.com/market/bl2-wob-bie-2026-12-19-exact-score-0-5",
+      "outcome": "No",
+      "entry_price": 0.875,
+      "current_price": 0.875,
+      "shares": 1717.6130115673316,
+      "invested_usd": 1502.9113851214152,
+      "current_value": 1502.9113851214152,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "The market is pricing a 0-5 scoreline at 12.5% probability. Statistically, a 0-5 result in professional football is an extreme outlier, occurring in less than 1.5% of matches. The ",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 10
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-17T08:36:57.547883+00:00"
     }
   },
   "closed_trades": [
