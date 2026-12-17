@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 5502.911385121415,
+  "cash_usdc": 1502.9113851214152,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -259,12 +259,12 @@
       "url": "https://polymarket.com/market/crint-aus-nzl-2026-12-16-nzl",
       "outcome": "No",
       "entry_price": 0.76,
-      "current_price": 0.76,
+      "current_price": 0.755,
       "shares": 2631.578947368421,
       "invested_usd": 2000.0,
-      "current_value": 2000.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pnl_pct": 0.0,
+      "current_value": 1986.8421052631577,
+      "unrealized_pnl": -13.157894736842309,
+      "unrealized_pnl_pct": -0.6578947368421059,
       "catalyst": {
         "category": "Anomalía: 3-Way / 1X2 Sports Trap",
         "headline": "The market is suffering from a classic 1X2 sports trap. In Test Cricket, the draw is a statistically significant outcome (often 20-30% in drawn-out matches). By pricing 'YES' at 0.",
@@ -275,6 +275,56 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-17T08:08:22.968870+00:00"
+    },
+    "7766569": {
+      "market_id": "7766569",
+      "question": "Exact Score: VfL Wolfsburg 5 - 0 DSC Arminia Bielefeld?",
+      "event_title": "VfL Wolfsburg vs. DSC Arminia Bielefeld - Exact Score",
+      "slug": "bl2-wob-bie-2026-12-19-exact-score-5-0",
+      "url": "https://polymarket.com/market/bl2-wob-bie-2026-12-19-exact-score-5-0",
+      "outcome": "No",
+      "entry_price": 0.875,
+      "current_price": 0.875,
+      "shares": 2285.714285714286,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "The market is pricing a specific 5-0 scoreline at 12.5% probability. Historically, in professional football (2. Bundesliga), the probability of a specific 5-0 scoreline is statisti",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 9
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-17T08:23:54.269046+00:00"
+    },
+    "7766570": {
+      "market_id": "7766570",
+      "question": "Exact Score: VfL Wolfsburg 1 - 5 DSC Arminia Bielefeld?",
+      "event_title": "VfL Wolfsburg vs. DSC Arminia Bielefeld - Exact Score",
+      "slug": "bl2-wob-bie-2026-12-19-exact-score-1-5",
+      "url": "https://polymarket.com/market/bl2-wob-bie-2026-12-19-exact-score-1-5",
+      "outcome": "No",
+      "entry_price": 0.875,
+      "current_price": 0.875,
+      "shares": 2285.714285714286,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "The market is pricing a specific exact score (1-5) at 12.5% probability. Statistically, the probability of any specific exact score in a professional football match is typically be",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 10
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-17T08:24:20.878902+00:00"
     }
   },
   "closed_trades": [
