@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 4071.0658465598526,
+  "cash_usdc": 2071.0658465598526,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -259,12 +259,12 @@
       "url": "https://polymarket.com/market/nba-mia-mem-2026-12-16-points-cedric-coward-29pt5",
       "outcome": "Yes",
       "entry_price": 0.155,
-      "current_price": 0.155,
+      "current_price": 0.185,
       "shares": 12903.225806451614,
       "invested_usd": 2000.0,
-      "current_value": 2000.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pnl_pct": 0.0,
+      "current_value": 2387.0967741935483,
+      "unrealized_pnl": 387.0967741935483,
+      "unrealized_pnl_pct": 19.35483870967742,
       "catalyst": {
         "category": "Anomalía: Information Lag",
         "headline": "The market is severely mispricing Cedric Coward's current offensive output. Following a career-high 44-point performance, the player is in a 'hot hand' cycle with high usage rates.",
@@ -284,12 +284,12 @@
       "url": "https://polymarket.com/market/nba-cle-orl-2026-12-16-assists-anthony-black-5pt5",
       "outcome": "No",
       "entry_price": 0.825,
-      "current_price": 0.825,
+      "current_price": 0.795,
       "shares": 2424.2424242424245,
       "invested_usd": 2000.0,
-      "current_value": 2000.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pnl_pct": 0.0,
+      "current_value": 1927.2727272727275,
+      "unrealized_pnl": -72.72727272727252,
+      "unrealized_pnl_pct": -3.6363636363636265,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is pricing Anthony Black's assist over/under at 5.5 with a 17.5% implied probability for 'YES'. Historical data for Anthony Black shows he is a secondary playmaker with ",
@@ -300,6 +300,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-17T01:01:20.914089+00:00"
+    },
+    "7854420": {
+      "market_id": "7854420",
+      "question": "Neemias Queta: Rebounds O/U 7.5",
+      "event_title": "Wizards vs. Celtics",
+      "slug": "nba-was-bos-2026-12-16-rebounds-neemias-queta-7pt5",
+      "url": "https://polymarket.com/market/nba-was-bos-2026-12-16-rebounds-neemias-queta-7pt5",
+      "outcome": "No",
+      "entry_price": 0.305,
+      "current_price": 0.305,
+      "shares": 6557.377049180328,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Base Rate Mispricing",
+        "headline": "The market is overvaluing Queta's recent outlier performance (22 rebounds) which is a statistical anomaly, not his mean output. NBA centers rarely sustain >7.5 rebounds consistentl",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-17T01:12:19.210048+00:00"
     }
   },
   "closed_trades": [
