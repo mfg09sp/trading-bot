@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 4246.634328844359,
+  "cash_usdc": 2246.6343288443586,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -9,12 +9,12 @@
       "url": "https://polymarket.com/market/will-manchester-city-win-the-2026-27-uefa-champions-league-championship-20260701202025553",
       "outcome": "No",
       "entry_price": 0.945,
-      "current_price": 0.9445,
+      "current_price": 0.945,
       "shares": 1717.0388665223154,
       "invested_usd": 1622.601728863588,
-      "current_value": 1621.743209430327,
-      "unrealized_pnl": -0.8585194332611081,
-      "unrealized_pnl_pct": -0.05291005291004708,
+      "current_value": 1622.601728863588,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
       "catalyst": {
         "category": "Análisis Gemini",
         "headline": "The market is currently pricing Manchester City at 5.5% probability. However, the confluence of severe financial breach findings by the Premier League and subsequent 'fresh blows' ",
@@ -259,12 +259,12 @@
       "url": "https://polymarket.com/market/nba-cle-orl-2026-12-16-assists-anthony-black-5pt5",
       "outcome": "No",
       "entry_price": 0.825,
-      "current_price": 0.88,
+      "current_price": 0.905,
       "shares": 2424.2424242424245,
       "invested_usd": 2000.0,
-      "current_value": 2133.3333333333335,
-      "unrealized_pnl": 133.33333333333348,
-      "unrealized_pnl_pct": 6.666666666666673,
+      "current_value": 2193.939393939394,
+      "unrealized_pnl": 193.939393939394,
+      "unrealized_pnl_pct": 9.696969696969706,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is pricing Anthony Black's assist over/under at 5.5 with a 17.5% implied probability for 'YES'. Historical data for Anthony Black shows he is a secondary playmaker with ",
@@ -284,12 +284,12 @@
       "url": "https://polymarket.com/market/nba-sac-okc-2026-12-16-threes-keegan-murray-2pt5",
       "outcome": "No",
       "entry_price": 0.825,
-      "current_price": 0.825,
+      "current_price": 0.835,
       "shares": 2424.2424242424245,
       "invested_usd": 2000.0,
-      "current_value": 2000.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pnl_pct": 0.0,
+      "current_value": 2024.2424242424242,
+      "unrealized_pnl": 24.24242424242425,
+      "unrealized_pnl_pct": 1.2121212121212133,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "Keegan Murray's season-long performance metrics indicate a high variance in 3-point volume. With a threshold of 2.5, the market is overestimating the probability of him hitting 3+ ",
@@ -300,6 +300,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-17T02:10:00.211697+00:00"
+    },
+    "7857148": {
+      "market_id": "7857148",
+      "question": "Stephon Castle: Points O/U 24.5",
+      "event_title": "Spurs vs. Raptors",
+      "slug": "nba-sas-tor-2026-12-16-points-stephon-castle-24pt5",
+      "url": "https://polymarket.com/market/nba-sas-tor-2026-12-16-points-stephon-castle-24pt5",
+      "outcome": "No",
+      "entry_price": 0.84,
+      "current_price": 0.84,
+      "shares": 2380.952380952381,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Information Lag",
+        "headline": "Stephon Castle is currently functioning as a primary playmaker rather than a high-volume scorer. Recent data confirms he tied his career-high with 14 assists while scoring 23 point",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-17T02:21:58.877438+00:00"
     }
   },
   "closed_trades": [
