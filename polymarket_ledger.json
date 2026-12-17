@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 6230.184112394142,
+  "cash_usdc": 7502.911385121415,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -9,12 +9,12 @@
       "url": "https://polymarket.com/market/will-manchester-city-win-the-2026-27-uefa-champions-league-championship-20260701202025553",
       "outcome": "No",
       "entry_price": 0.945,
-      "current_price": 0.945,
+      "current_price": 0.9445,
       "shares": 1717.0388665223154,
       "invested_usd": 1622.601728863588,
-      "current_value": 1622.601728863588,
-      "unrealized_pnl": 0.0,
-      "unrealized_pnl_pct": 0.0,
+      "current_value": 1621.743209430327,
+      "unrealized_pnl": -0.8585194332611081,
+      "unrealized_pnl_pct": -0.05291005291004708,
       "catalyst": {
         "category": "Análisis Gemini",
         "headline": "The market is currently pricing Manchester City at 5.5% probability. However, the confluence of severe financial breach findings by the Premier League and subsequent 'fresh blows' ",
@@ -134,12 +134,12 @@
       "url": "https://polymarket.com/market/will-minnesota-timberwolves-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.9295,
-      "current_price": 0.917,
+      "current_price": 0.9165,
       "shares": 2151.694459386767,
       "invested_usd": 2000.0,
-      "current_value": 1973.1038192576655,
-      "unrealized_pnl": -26.896180742334536,
-      "unrealized_pnl_pct": -1.3448090371167247,
+      "current_value": 1972.0279720279718,
+      "unrealized_pnl": -27.972027972028172,
+      "unrealized_pnl_pct": -1.3986013986013999,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is pricing the Timberwolves at a 7.05% probability to win the 2027 NBA Finals. Historically, even elite NBA contenders rarely exceed a 5-6% true win probability in the p",
@@ -159,12 +159,12 @@
       "url": "https://polymarket.com/market/will-houston-rockets-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.9275,
-      "current_price": 0.94,
+      "current_price": 0.9395,
       "shares": 2156.33423180593,
       "invested_usd": 2000.0,
-      "current_value": 2026.954177897574,
-      "unrealized_pnl": 26.954177897574027,
-      "unrealized_pnl_pct": 1.3477088948787015,
+      "current_value": 2025.876010781671,
+      "unrealized_pnl": 25.876010781671084,
+      "unrealized_pnl_pct": 1.293800539083559,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is pricing the Houston Rockets at a 7.25% implied probability to win the 2027 NBA Finals. Historically, non-contender teams in the NBA have a base rate of winning the ch",
@@ -250,31 +250,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-15T08:08:05.776486+00:00"
-    },
-    "7868235": {
-      "market_id": "7868235",
-      "question": "Keegan Murray: 3-Pointers Made O/U 2.5",
-      "event_title": "Kings vs. Thunder",
-      "slug": "nba-sac-okc-2026-12-16-threes-keegan-murray-2pt5",
-      "url": "https://polymarket.com/market/nba-sac-okc-2026-12-16-threes-keegan-murray-2pt5",
-      "outcome": "No",
-      "entry_price": 0.825,
-      "current_price": 0.87,
-      "shares": 2424.2424242424245,
-      "invested_usd": 2000.0,
-      "current_value": 2109.0909090909095,
-      "unrealized_pnl": 109.09090909090946,
-      "unrealized_pnl_pct": 5.4545454545454595,
-      "catalyst": {
-        "category": "Anomalía: Longshot Bias",
-        "headline": "Keegan Murray's season-long performance metrics indicate a high variance in 3-point volume. With a threshold of 2.5, the market is overestimating the probability of him hitting 3+ ",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 8
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-17T02:10:00.211697+00:00"
     }
   },
   "closed_trades": [
@@ -3914,10 +3889,41 @@
       "realized_pnl_pct": -21.428571428571423,
       "close_reason": "🛑 STOP LOSS (-21.4%)",
       "closed_at": "2026-12-17T02:33:26.998720+00:00"
+    },
+    {
+      "market_id": "7868235",
+      "question": "Keegan Murray: 3-Pointers Made O/U 2.5",
+      "event_title": "Kings vs. Thunder",
+      "slug": "nba-sac-okc-2026-12-16-threes-keegan-murray-2pt5",
+      "url": "https://polymarket.com/market/nba-sac-okc-2026-12-16-threes-keegan-murray-2pt5",
+      "outcome": "No",
+      "entry_price": 0.825,
+      "current_price": 0.525,
+      "shares": 2424.2424242424245,
+      "invested_usd": 2000.0,
+      "current_value": 1272.727272727273,
+      "unrealized_pnl": -727.272727272727,
+      "unrealized_pnl_pct": -36.36363636363636,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "Keegan Murray's season-long performance metrics indicate a high variance in 3-point volume. With a threshold of 2.5, the market is overestimating the probability of him hitting 3+ ",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-17T02:10:00.211697+00:00",
+      "exit_price": 0.525,
+      "final_value": 1272.727272727273,
+      "realized_pnl": -727.272727272727,
+      "realized_pnl_pct": -36.36363636363636,
+      "close_reason": "🛑 STOP LOSS (-36.4%)",
+      "closed_at": "2026-12-17T03:12:02.307721+00:00"
     }
   ],
-  "total_realized_pnl": -3973.639465663787,
+  "total_realized_pnl": -4700.912192936514,
   "win_count": 62,
-  "loss_count": 57,
+  "loss_count": 58,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
