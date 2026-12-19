@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 6394.924674297523,
+  "cash_usdc": 4394.924674297523,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -300,6 +300,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-18T00:14:58.846547+00:00"
+    },
+    "7893689": {
+      "market_id": "7893689",
+      "question": "Luka Dončić: Assists O/U 7.5",
+      "event_title": "Lakers vs. Timberwolves",
+      "slug": "nba-lal-min-2026-12-18-assists-luka-doncic-7pt5",
+      "url": "https://polymarket.com/market/nba-lal-min-2026-12-18-assists-luka-doncic-7pt5",
+      "outcome": "No",
+      "entry_price": 0.155,
+      "current_price": 0.155,
+      "shares": 12903.225806451614,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Base Rate Mispricing",
+        "headline": "Luka Dončić's assist line of 7.5 is set aggressively high. While he is an elite playmaker, his historical median assists per game hover around 8.0-8.5, but the variance in high-sta",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-19T01:44:30.969118+00:00"
     }
   },
   "closed_trades": [
