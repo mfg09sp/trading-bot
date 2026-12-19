@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 3987.029937455418,
+  "cash_usdc": 6394.924674297523,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -250,31 +250,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-15T08:08:05.776486+00:00"
-    },
-    "7805923": {
-      "market_id": "7805923",
-      "question": "Will New Zealand win?",
-      "event_title": "Test Match: Australia vs New Zealand",
-      "slug": "crint-aus-nzl-2026-12-16-nzl",
-      "url": "https://polymarket.com/market/crint-aus-nzl-2026-12-16-nzl",
-      "outcome": "No",
-      "entry_price": 0.76,
-      "current_price": 0.865,
-      "shares": 2631.578947368421,
-      "invested_usd": 2000.0,
-      "current_value": 2276.315789473684,
-      "unrealized_pnl": 276.31578947368416,
-      "unrealized_pnl_pct": 13.815789473684209,
-      "catalyst": {
-        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
-        "headline": "The market is suffering from a classic 1X2 sports trap. In Test Cricket, the draw is a statistically significant outcome (often 20-30% in drawn-out matches). By pricing 'YES' at 0.",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 9
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-17T08:08:22.968870+00:00"
     },
     "4411586": {
       "market_id": "4411586",
@@ -4088,10 +4063,41 @@
       "realized_pnl_pct": 13.885714285714293,
       "close_reason": "🏁 RESOLUCIÓN GANADA ($1.00)",
       "closed_at": "2026-12-18T23:00:49.939772+00:00"
+    },
+    {
+      "market_id": "7805923",
+      "question": "Will New Zealand win?",
+      "event_title": "Test Match: Australia vs New Zealand",
+      "slug": "crint-aus-nzl-2026-12-16-nzl",
+      "url": "https://polymarket.com/market/crint-aus-nzl-2026-12-16-nzl",
+      "outcome": "No",
+      "entry_price": 0.76,
+      "current_price": 0.915,
+      "shares": 2631.578947368421,
+      "invested_usd": 2000.0,
+      "current_value": 2407.894736842105,
+      "unrealized_pnl": 407.894736842105,
+      "unrealized_pnl_pct": 20.394736842105267,
+      "catalyst": {
+        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
+        "headline": "The market is suffering from a classic 1X2 sports trap. In Test Cricket, the draw is a statistically significant outcome (often 20-30% in drawn-out matches). By pricing 'YES' at 0.",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 9
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-17T08:08:22.968870+00:00",
+      "exit_price": 0.915,
+      "final_value": 2407.894736842105,
+      "realized_pnl": 407.894736842105,
+      "realized_pnl_pct": 20.394736842105267,
+      "close_reason": "🎯 TAKE PROFIT (+20.4%)",
+      "closed_at": "2026-12-19T01:08:42.528683+00:00"
     }
   ],
-  "total_realized_pnl": -3942.5079263167972,
-  "win_count": 65,
+  "total_realized_pnl": -3534.6131894746923,
+  "win_count": 66,
   "loss_count": 58,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
