@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 7298.1504807491365,
+  "cash_usdc": 5298.1504807491365,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -300,6 +300,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-18T00:14:58.846547+00:00"
+    },
+    "7893561": {
+      "market_id": "7893561",
+      "question": "Tre Jones: Assists O/U 3.5",
+      "event_title": "Bulls vs. Spurs",
+      "slug": "nba-chi-sas-2026-12-18-assists-tre-jones-3pt5",
+      "url": "https://polymarket.com/market/nba-chi-sas-2026-12-18-assists-tre-jones-3pt5",
+      "outcome": "Yes",
+      "entry_price": 0.205,
+      "current_price": 0.205,
+      "shares": 9756.09756097561,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Information Lag",
+        "headline": "The market is severely mispricing Tre Jones's recent performance. The latest data indicates he recorded 11 assists in just 17 minutes on Dec 17, demonstrating elite playmaking effi",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 9
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-19T02:57:13.080280+00:00"
     }
   },
   "closed_trades": [
