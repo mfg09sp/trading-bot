@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 8176.199261236941,
+  "cash_usdc": 6176.199261236941,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -9,12 +9,12 @@
       "url": "https://polymarket.com/market/will-manchester-city-win-the-2026-27-uefa-champions-league-championship-20260701202025553",
       "outcome": "No",
       "entry_price": 0.945,
-      "current_price": 0.9425,
+      "current_price": 0.942,
       "shares": 1717.0388665223154,
       "invested_usd": 1622.601728863588,
-      "current_value": 1618.3091316972823,
-      "unrealized_pnl": -4.292597166305768,
-      "unrealized_pnl_pct": -0.26455026455025893,
+      "current_value": 1617.450612264021,
+      "unrealized_pnl": -5.1511165995671035,
+      "unrealized_pnl_pct": -0.3174603174603178,
       "catalyst": {
         "category": "Análisis Gemini",
         "headline": "The market is currently pricing Manchester City at 5.5% probability. However, the confluence of severe financial breach findings by the Premier League and subsequent 'fresh blows' ",
@@ -109,12 +109,12 @@
       "url": "https://polymarket.com/market/will-philadelphia-76ers-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.8895,
-      "current_price": 0.92,
+      "current_price": 0.919,
       "shares": 599.5877833989134,
       "invested_usd": 533.3333333333335,
-      "current_value": 551.6207607270004,
-      "unrealized_pnl": 18.287427393666917,
-      "unrealized_pnl_pct": 3.4288926363125443,
+      "current_value": 551.0211729436014,
+      "unrealized_pnl": 17.68783961026793,
+      "unrealized_pnl_pct": 3.3164699269252482,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is overvaluing the Philadelphia 76ers due to the 'LeBron effect' news cycle. Historically, NBA championship odds for teams with new high-profile acquisitions often suffe",
@@ -134,12 +134,12 @@
       "url": "https://polymarket.com/market/will-minnesota-timberwolves-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.9295,
-      "current_price": 0.903,
+      "current_price": 0.902,
       "shares": 2151.694459386767,
       "invested_usd": 2000.0,
-      "current_value": 1942.9800968262507,
-      "unrealized_pnl": -57.0199031737493,
-      "unrealized_pnl_pct": -2.850995158687463,
+      "current_value": 1940.8284023668639,
+      "unrealized_pnl": -59.171597633136116,
+      "unrealized_pnl_pct": -2.9585798816568016,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is pricing the Timberwolves at a 7.05% probability to win the 2027 NBA Finals. Historically, even elite NBA contenders rarely exceed a 5-6% true win probability in the p",
@@ -325,6 +325,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-20T03:14:44.860619+00:00"
+    },
+    "7930148": {
+      "market_id": "7930148",
+      "question": "Exact Score: Any Other Score?",
+      "event_title": "Crystal Palace FC vs. Arsenal FC - Exact Score",
+      "slug": "epl-cry-ars-2026-12-27-exact-score-any-other",
+      "url": "https://polymarket.com/market/epl-cry-ars-2026-12-27-exact-score-any-other",
+      "outcome": "No",
+      "entry_price": 0.9,
+      "current_price": 0.9,
+      "shares": 2222.222222222222,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "The market for 'Any Other Score' is fundamentally mispriced due to the Longshot Bias. In Premier League football, the vast majority of matches conclude with standard scorelines (e.",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 9
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-20T08:51:57.901405+00:00"
     }
   },
   "closed_trades": [
