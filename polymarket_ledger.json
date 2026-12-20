@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 10176.199261236941,
+  "cash_usdc": 8176.199261236941,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -300,6 +300,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-18T00:14:58.846547+00:00"
+    },
+    "7905494": {
+      "market_id": "7905494",
+      "question": "Exact Score: Any Other Score?",
+      "event_title": "Ipswich Town FC vs. Brentford FC - Exact Score",
+      "slug": "epl-ips-bre-2026-12-26-exact-score-any-other",
+      "url": "https://polymarket.com/market/epl-ips-bre-2026-12-26-exact-score-any-other",
+      "outcome": "No",
+      "entry_price": 0.855,
+      "current_price": 0.855,
+      "shares": 2339.1812865497077,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "The 'Any Other Score' market in football covers all outcomes outside a specific set (usually 1-0, 2-0, 2-1, 1-1, 0-0, etc.). Statistically, the most common scores in the Premier Le",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-20T03:14:44.860619+00:00"
     }
   },
   "closed_trades": [
