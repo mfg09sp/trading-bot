@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 6576.199261236941,
+  "cash_usdc": 4576.199261236941,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -350,6 +350,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-20T08:51:57.901405+00:00"
+    },
+    "7949922": {
+      "market_id": "7949922",
+      "question": "Exact Score: Any Other Score?",
+      "event_title": "Gil Vicente FC vs. FC Arouca - Exact Score",
+      "slug": "por-gil-aro-2026-12-28-exact-score-any-other",
+      "url": "https://polymarket.com/market/por-gil-aro-2026-12-28-exact-score-any-other",
+      "outcome": "No",
+      "entry_price": 0.795,
+      "current_price": 0.795,
+      "shares": 2515.7232704402513,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
+        "headline": "The market 'Any Other Score' in football typically covers rare high-scoring draws or blowouts (e.g., 4-2, 3-3, 5-1). Historical data for Primeira Liga matches shows that the vast m",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 9
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-21T22:04:24.961122+00:00"
     }
   },
   "closed_trades": [
