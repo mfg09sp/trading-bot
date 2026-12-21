@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 6176.199261236941,
+  "cash_usdc": 4176.199261236941,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -350,6 +350,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-20T08:51:57.901405+00:00"
+    },
+    "7952822": {
+      "market_id": "7952822",
+      "question": "Exact Score: Any Other Score?",
+      "event_title": "FC Porto vs. CD Nacional - Exact Score",
+      "slug": "por-por-nac-2026-12-28-exact-score-any-other",
+      "url": "https://polymarket.com/market/por-por-nac-2026-12-28-exact-score-any-other",
+      "outcome": "No",
+      "entry_price": 0.75,
+      "current_price": 0.75,
+      "shares": 2666.6666666666665,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "The market for 'Any Other Score' in a standard football match is heavily prone to the Longshot Bias. Statistically, the vast majority of football matches end in common scorelines (",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-21T07:27:18.130021+00:00"
     }
   },
   "closed_trades": [
