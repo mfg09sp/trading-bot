@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 5054.186682620589,
+  "cash_usdc": 3511.3119273176526,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -226,31 +226,6 @@
       "target_exit_date": null,
       "opened_at": "2026-11-15T05:15:25.922736+00:00"
     },
-    "7822100": {
-      "market_id": "7822100",
-      "question": "Exact Score: Any Other Score?",
-      "event_title": "SC Braga vs. Académico de Viseu FC - Exact Score",
-      "slug": "por-scb-acv-2026-12-22-exact-score-any-other",
-      "url": "https://polymarket.com/market/por-scb-acv-2026-12-22-exact-score-any-other",
-      "outcome": "No",
-      "entry_price": 0.77,
-      "current_price": 0.92,
-      "shares": 494.18945372655514,
-      "invested_usd": 380.52587936944747,
-      "current_value": 454.65429742843077,
-      "unrealized_pnl": 74.1284180589833,
-      "unrealized_pnl_pct": 19.480519480519483,
-      "catalyst": {
-        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
-        "headline": "The market for 'Any Other Score' in a Primeira Liga match is fundamentally mispriced due to the 1X2 nature of football. 'Any Other Score' typically covers scores like 3-2, 4-1, 2-3",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 9
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-15T08:08:05.776486+00:00"
-    },
     "4411586": {
       "market_id": "4411586",
       "question": "Will Flamengo win the 2027 Copa Libertadores?",
@@ -375,6 +350,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-22T03:16:01.931275+00:00"
+    },
+    "7357417": {
+      "market_id": "7357417",
+      "question": "Will Aaron Rodgers not sign with a team by January 11, 2027?",
+      "event_title": "Pro Football: Aaron Rodgers Next Team",
+      "slug": "will-aaron-rodgers-not-sign-with-a-team-by-january-11-2027",
+      "url": "https://polymarket.com/market/will-aaron-rodgers-not-sign-with-a-team-by-january-11-2027",
+      "outcome": "No",
+      "entry_price": 0.11,
+      "current_price": 0.11,
+      "shares": 18181.81818181818,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Information Lag",
+        "headline": "The market is currently pricing a 89% probability of Rodgers remaining unsigned (YES). However, the NFL trade/signing window is highly fluid. With the market resolving on Jan 11, 2",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-22T04:20:41.594726+00:00"
     }
   },
   "closed_trades": [
@@ -4293,10 +4293,41 @@
       "realized_pnl_pct": 23.899371069182383,
       "close_reason": "🎯 TAKE PROFIT (+23.9%)",
       "closed_at": "2026-12-22T03:15:51.314269+00:00"
+    },
+    {
+      "market_id": "7822100",
+      "question": "Exact Score: Any Other Score?",
+      "event_title": "SC Braga vs. Académico de Viseu FC - Exact Score",
+      "slug": "por-scb-acv-2026-12-22-exact-score-any-other",
+      "url": "https://polymarket.com/market/por-scb-acv-2026-12-22-exact-score-any-other",
+      "outcome": "No",
+      "entry_price": 0.77,
+      "current_price": 0.925,
+      "shares": 494.18945372655514,
+      "invested_usd": 380.52587936944747,
+      "current_value": 457.1252446970635,
+      "unrealized_pnl": 76.59936532761606,
+      "unrealized_pnl_pct": 20.129870129870135,
+      "catalyst": {
+        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
+        "headline": "The market for 'Any Other Score' in a Primeira Liga match is fundamentally mispriced due to the 1X2 nature of football. 'Any Other Score' typically covers scores like 3-2, 4-1, 2-3",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 9
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-15T08:08:05.776486+00:00",
+      "exit_price": 0.925,
+      "final_value": 457.1252446970635,
+      "realized_pnl": 76.59936532761606,
+      "realized_pnl_pct": 20.129870129870135,
+      "close_reason": "🎯 TAKE PROFIT (+20.1%)",
+      "closed_at": "2026-12-22T04:20:28.307894+00:00"
     }
   ],
-  "total_realized_pnl": 1124.6488188483731,
-  "win_count": 70,
+  "total_realized_pnl": 1201.248184175989,
+  "win_count": 71,
   "loss_count": 58,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
