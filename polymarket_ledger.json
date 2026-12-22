@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 3511.3119273176526,
+  "cash_usdc": 3147.6755636812886,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -351,30 +351,30 @@
       "target_exit_date": null,
       "opened_at": "2026-12-22T03:16:01.931275+00:00"
     },
-    "7357417": {
-      "market_id": "7357417",
-      "question": "Will Aaron Rodgers not sign with a team by January 11, 2027?",
-      "event_title": "Pro Football: Aaron Rodgers Next Team",
-      "slug": "will-aaron-rodgers-not-sign-with-a-team-by-january-11-2027",
-      "url": "https://polymarket.com/market/will-aaron-rodgers-not-sign-with-a-team-by-january-11-2027",
+    "7949838": {
+      "market_id": "7949838",
+      "question": "Exact Score: CS Marítimo 3 - 4 SC Braga?",
+      "event_title": "CS Marítimo vs. SC Braga - Exact Score",
+      "slug": "por-csm-scb-2026-12-28-exact-score-3-4",
+      "url": "https://polymarket.com/market/por-csm-scb-2026-12-28-exact-score-3-4",
       "outcome": "No",
-      "entry_price": 0.11,
-      "current_price": 0.105,
-      "shares": 18181.81818181818,
+      "entry_price": 0.75,
+      "current_price": 0.75,
+      "shares": 2666.6666666666665,
       "invested_usd": 2000.0,
-      "current_value": 1909.0909090909088,
-      "unrealized_pnl": -90.90909090909122,
-      "unrealized_pnl_pct": -4.545454545454549,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
       "catalyst": {
-        "category": "Anomalía: Information Lag",
-        "headline": "The market is currently pricing a 89% probability of Rodgers remaining unsigned (YES). However, the NFL trade/signing window is highly fluid. With the market resolving on Jan 11, 2",
+        "category": "Anomalía: Longshot Bias",
+        "headline": "The market is pricing a specific exact score (3-4) at 25% probability. In professional football, the probability of any specific high-scoring outcome like 3-4 is statistically negl",
         "source": "Google gemini-3.1-flash-lite",
-        "score": 8
+        "score": 9
       },
       "no_stop_loss": false,
       "hold_until_resolution": false,
       "target_exit_date": null,
-      "opened_at": "2026-12-22T04:20:41.594726+00:00"
+      "opened_at": "2026-12-22T04:53:27.080664+00:00"
     }
   },
   "closed_trades": [
@@ -4324,10 +4324,41 @@
       "realized_pnl_pct": 20.129870129870135,
       "close_reason": "🎯 TAKE PROFIT (+20.1%)",
       "closed_at": "2026-12-22T04:20:28.307894+00:00"
+    },
+    {
+      "market_id": "7357417",
+      "question": "Will Aaron Rodgers not sign with a team by January 11, 2027?",
+      "event_title": "Pro Football: Aaron Rodgers Next Team",
+      "slug": "will-aaron-rodgers-not-sign-with-a-team-by-january-11-2027",
+      "url": "https://polymarket.com/market/will-aaron-rodgers-not-sign-with-a-team-by-january-11-2027",
+      "outcome": "No",
+      "entry_price": 0.11,
+      "current_price": 0.09,
+      "shares": 18181.81818181818,
+      "invested_usd": 2000.0,
+      "current_value": 1636.3636363636363,
+      "unrealized_pnl": -363.63636363636374,
+      "unrealized_pnl_pct": -18.181818181818183,
+      "catalyst": {
+        "category": "Anomalía: Information Lag",
+        "headline": "The market is currently pricing a 89% probability of Rodgers remaining unsigned (YES). However, the NFL trade/signing window is highly fluid. With the market resolving on Jan 11, 2",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-22T04:20:41.594726+00:00",
+      "exit_price": 0.09,
+      "final_value": 1636.3636363636363,
+      "realized_pnl": -363.63636363636374,
+      "realized_pnl_pct": -18.181818181818183,
+      "close_reason": "🛑 STOP LOSS (-18.2%)",
+      "closed_at": "2026-12-22T04:53:12.285829+00:00"
     }
   ],
-  "total_realized_pnl": 1201.248184175989,
+  "total_realized_pnl": 837.6118205396253,
   "win_count": 71,
-  "loss_count": 58,
+  "loss_count": 59,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
