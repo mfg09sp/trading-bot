@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 4374.342230347955,
+  "cash_usdc": 6801.008897014621,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -159,12 +159,12 @@
       "url": "https://polymarket.com/market/will-houston-rockets-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.9275,
-      "current_price": 0.937,
+      "current_price": 0.9375,
       "shares": 2156.33423180593,
       "invested_usd": 2000.0,
-      "current_value": 2020.4851752021564,
-      "unrealized_pnl": 20.48517520215637,
-      "unrealized_pnl_pct": 1.0242587601078237,
+      "current_value": 2021.5633423180593,
+      "unrealized_pnl": 21.563342318059313,
+      "unrealized_pnl_pct": 1.078167115902966,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is pricing the Houston Rockets at a 7.25% implied probability to win the 2027 NBA Finals. Historically, non-contender teams in the NBA have a base rate of winning the ch",
@@ -209,12 +209,12 @@
       "url": "https://polymarket.com/market/will-san-antonio-spurs-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.775,
-      "current_price": 0.745,
+      "current_price": 0.735,
       "shares": 2580.6451612903224,
       "invested_usd": 2000.0,
-      "current_value": 1922.5806451612902,
-      "unrealized_pnl": -77.41935483870975,
-      "unrealized_pnl_pct": -3.8709677419354875,
+      "current_value": 1896.774193548387,
+      "unrealized_pnl": -103.22580645161293,
+      "unrealized_pnl_pct": -5.1612903225806495,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "El mercado asigna un 22.5% de probabilidad a que San Antonio Spurs gane el campeonato de la NBA en 2027, lo cual representa una sobrevaloración masiva impulsada por el sesgo minori",
@@ -325,31 +325,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-20T08:51:57.901405+00:00"
-    },
-    "7968455": {
-      "market_id": "7968455",
-      "question": "Exact Score: Any Other Score?",
-      "event_title": "Casa Pia AC vs. FC Famalicão - Exact Score",
-      "slug": "por-cas-fam-2026-12-29-exact-score-any-other",
-      "url": "https://polymarket.com/market/por-cas-fam-2026-12-29-exact-score-any-other",
-      "outcome": "No",
-      "entry_price": 0.75,
-      "current_price": 0.81,
-      "shares": 2666.6666666666665,
-      "invested_usd": 2000.0,
-      "current_value": 2160.0,
-      "unrealized_pnl": 160.0,
-      "unrealized_pnl_pct": 8.000000000000007,
-      "catalyst": {
-        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
-        "headline": "The market 'Any Other Score' covers all outcomes except the specific ones listed in the book. In Primeira Liga, the distribution of scores is highly concentrated in low-scoring out",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 8
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-22T03:16:01.931275+00:00"
     },
     "7971080": {
       "market_id": "7971080",
@@ -4417,10 +4392,41 @@
       "realized_pnl_pct": 30.666666666666664,
       "close_reason": "🎯 TAKE PROFIT (+30.7%)",
       "closed_at": "2026-12-22T05:47:33.149022+00:00"
+    },
+    {
+      "market_id": "7968455",
+      "question": "Exact Score: Any Other Score?",
+      "event_title": "Casa Pia AC vs. FC Famalicão - Exact Score",
+      "slug": "por-cas-fam-2026-12-29-exact-score-any-other",
+      "url": "https://polymarket.com/market/por-cas-fam-2026-12-29-exact-score-any-other",
+      "outcome": "No",
+      "entry_price": 0.75,
+      "current_price": 0.91,
+      "shares": 2666.6666666666665,
+      "invested_usd": 2000.0,
+      "current_value": 2426.6666666666665,
+      "unrealized_pnl": 426.6666666666665,
+      "unrealized_pnl_pct": 21.333333333333336,
+      "catalyst": {
+        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
+        "headline": "The market 'Any Other Score' covers all outcomes except the specific ones listed in the book. In Primeira Liga, the distribution of scores is highly concentrated in low-scoring out",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-22T03:16:01.931275+00:00",
+      "exit_price": 0.91,
+      "final_value": 2426.6666666666665,
+      "realized_pnl": 426.6666666666665,
+      "realized_pnl_pct": 21.333333333333336,
+      "close_reason": "🎯 TAKE PROFIT (+21.3%)",
+      "closed_at": "2026-12-22T10:25:15.136813+00:00"
     }
   ],
-  "total_realized_pnl": 2064.278487206291,
-  "win_count": 73,
+  "total_realized_pnl": 2490.9451538729577,
+  "win_count": 74,
   "loss_count": 59,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
