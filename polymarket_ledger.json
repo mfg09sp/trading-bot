@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 4576.199261236941,
+  "cash_usdc": 5054.186682620589,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -109,12 +109,12 @@
       "url": "https://polymarket.com/market/will-philadelphia-76ers-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.8895,
-      "current_price": 0.924,
+      "current_price": 0.9225,
       "shares": 599.5877833989134,
       "invested_usd": 533.3333333333335,
-      "current_value": 554.019111860596,
-      "unrealized_pnl": 20.685778527262528,
-      "unrealized_pnl_pct": 3.8785834738617297,
+      "current_value": 553.1197301854976,
+      "unrealized_pnl": 19.786396852164103,
+      "unrealized_pnl_pct": 3.7099494097807795,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is overvaluing the Philadelphia 76ers due to the 'LeBron effect' news cycle. Historically, NBA championship odds for teams with new high-profile acquisitions often suffe",
@@ -351,30 +351,30 @@
       "target_exit_date": null,
       "opened_at": "2026-12-20T08:51:57.901405+00:00"
     },
-    "7949922": {
-      "market_id": "7949922",
+    "7968455": {
+      "market_id": "7968455",
       "question": "Exact Score: Any Other Score?",
-      "event_title": "Gil Vicente FC vs. FC Arouca - Exact Score",
-      "slug": "por-gil-aro-2026-12-28-exact-score-any-other",
-      "url": "https://polymarket.com/market/por-gil-aro-2026-12-28-exact-score-any-other",
+      "event_title": "Casa Pia AC vs. FC Famalicão - Exact Score",
+      "slug": "por-cas-fam-2026-12-29-exact-score-any-other",
+      "url": "https://polymarket.com/market/por-cas-fam-2026-12-29-exact-score-any-other",
       "outcome": "No",
-      "entry_price": 0.795,
-      "current_price": 0.9,
-      "shares": 2515.7232704402513,
+      "entry_price": 0.75,
+      "current_price": 0.75,
+      "shares": 2666.6666666666665,
       "invested_usd": 2000.0,
-      "current_value": 2264.1509433962265,
-      "unrealized_pnl": 264.15094339622647,
-      "unrealized_pnl_pct": 13.207547169811317,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
       "catalyst": {
         "category": "Anomalía: 3-Way / 1X2 Sports Trap",
-        "headline": "The market 'Any Other Score' in football typically covers rare high-scoring draws or blowouts (e.g., 4-2, 3-3, 5-1). Historical data for Primeira Liga matches shows that the vast m",
+        "headline": "The market 'Any Other Score' covers all outcomes except the specific ones listed in the book. In Primeira Liga, the distribution of scores is highly concentrated in low-scoring out",
         "source": "Google gemini-3.1-flash-lite",
-        "score": 9
+        "score": 8
       },
       "no_stop_loss": false,
       "hold_until_resolution": false,
       "target_exit_date": null,
-      "opened_at": "2026-12-21T22:04:24.961122+00:00"
+      "opened_at": "2026-12-22T03:16:01.931275+00:00"
     }
   },
   "closed_trades": [
@@ -4262,10 +4262,41 @@
       "realized_pnl_pct": 20.000000000000004,
       "close_reason": "🎯 TAKE PROFIT (+20.0%)",
       "closed_at": "2026-12-21T21:42:17.872462+00:00"
+    },
+    {
+      "market_id": "7949922",
+      "question": "Exact Score: Any Other Score?",
+      "event_title": "Gil Vicente FC vs. FC Arouca - Exact Score",
+      "slug": "por-gil-aro-2026-12-28-exact-score-any-other",
+      "url": "https://polymarket.com/market/por-gil-aro-2026-12-28-exact-score-any-other",
+      "outcome": "No",
+      "entry_price": 0.795,
+      "current_price": 0.985,
+      "shares": 2515.7232704402513,
+      "invested_usd": 2000.0,
+      "current_value": 2477.9874213836474,
+      "unrealized_pnl": 477.9874213836474,
+      "unrealized_pnl_pct": 23.899371069182383,
+      "catalyst": {
+        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
+        "headline": "The market 'Any Other Score' in football typically covers rare high-scoring draws or blowouts (e.g., 4-2, 3-3, 5-1). Historical data for Primeira Liga matches shows that the vast m",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 9
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-21T22:04:24.961122+00:00",
+      "exit_price": 0.985,
+      "final_value": 2477.9874213836474,
+      "realized_pnl": 477.9874213836474,
+      "realized_pnl_pct": 23.899371069182383,
+      "close_reason": "🎯 TAKE PROFIT (+23.9%)",
+      "closed_at": "2026-12-22T03:15:51.314269+00:00"
     }
   ],
-  "total_realized_pnl": 646.6613974647257,
-  "win_count": 69,
+  "total_realized_pnl": 1124.6488188483731,
+  "win_count": 70,
   "loss_count": 58,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
