@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 3761.0088970146217,
+  "cash_usdc": 6374.342230347955,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -350,31 +350,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-22T03:16:01.931275+00:00"
-    },
-    "7949841": {
-      "market_id": "7949841",
-      "question": "Exact Score: CS Marítimo 3 - 5 SC Braga?",
-      "event_title": "CS Marítimo vs. SC Braga - Exact Score",
-      "slug": "por-csm-scb-2026-12-28-exact-score-3-5",
-      "url": "https://polymarket.com/market/por-csm-scb-2026-12-28-exact-score-3-5",
-      "outcome": "No",
-      "entry_price": 0.75,
-      "current_price": 0.75,
-      "shares": 2666.6666666666665,
-      "invested_usd": 2000.0,
-      "current_value": 2000.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pnl_pct": 0.0,
-      "catalyst": {
-        "category": "Anomalía: Longshot Bias",
-        "headline": "The market is pricing a specific exact score (3-5) at 25% probability. In professional football, the probability of any single high-scoring exact score occurring is statistically n",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 10
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-22T05:15:29.209379+00:00"
     }
   },
   "closed_trades": [
@@ -4386,10 +4361,41 @@
       "realized_pnl_pct": 30.666666666666664,
       "close_reason": "🎯 TAKE PROFIT (+30.7%)",
       "closed_at": "2026-12-22T05:14:57.201573+00:00"
+    },
+    {
+      "market_id": "7949841",
+      "question": "Exact Score: CS Marítimo 3 - 5 SC Braga?",
+      "event_title": "CS Marítimo vs. SC Braga - Exact Score",
+      "slug": "por-csm-scb-2026-12-28-exact-score-3-5",
+      "url": "https://polymarket.com/market/por-csm-scb-2026-12-28-exact-score-3-5",
+      "outcome": "No",
+      "entry_price": 0.75,
+      "current_price": 0.98,
+      "shares": 2666.6666666666665,
+      "invested_usd": 2000.0,
+      "current_value": 2613.333333333333,
+      "unrealized_pnl": 613.333333333333,
+      "unrealized_pnl_pct": 30.666666666666664,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "The market is pricing a specific exact score (3-5) at 25% probability. In professional football, the probability of any single high-scoring exact score occurring is statistically n",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 10
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-22T05:15:29.209379+00:00",
+      "exit_price": 0.98,
+      "final_value": 2613.333333333333,
+      "realized_pnl": 613.333333333333,
+      "realized_pnl_pct": 30.666666666666664,
+      "close_reason": "🎯 TAKE PROFIT (+30.7%)",
+      "closed_at": "2026-12-22T05:47:33.149022+00:00"
     }
   ],
-  "total_realized_pnl": 1450.9451538729584,
-  "win_count": 72,
+  "total_realized_pnl": 2064.278487206291,
+  "win_count": 73,
   "loss_count": 59,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
