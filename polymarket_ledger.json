@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 4801.008897014621,
+  "cash_usdc": 5201.008897014621,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -109,12 +109,12 @@
       "url": "https://polymarket.com/market/will-philadelphia-76ers-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.8895,
-      "current_price": 0.9245,
+      "current_price": 0.925,
       "shares": 599.5877833989134,
       "invested_usd": 533.3333333333335,
-      "current_value": 554.3189057522954,
-      "unrealized_pnl": 20.985572418961965,
-      "unrealized_pnl_pct": 3.934794828555372,
+      "current_value": 554.6186996439949,
+      "unrealized_pnl": 21.285366310661402,
+      "unrealized_pnl_pct": 3.9910061832490262,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is overvaluing the Philadelphia 76ers due to the 'LeBron effect' news cycle. Historically, NBA championship odds for teams with new high-profile acquisitions often suffe",
@@ -284,12 +284,12 @@
       "url": "https://polymarket.com/market/epl-ips-bre-2026-12-26-exact-score-any-other",
       "outcome": "No",
       "entry_price": 0.855,
-      "current_price": 0.965,
+      "current_price": 0.966,
       "shares": 2339.1812865497077,
       "invested_usd": 2000.0,
-      "current_value": 2257.309941520468,
-      "unrealized_pnl": 257.3099415204679,
-      "unrealized_pnl_pct": 12.865497076023392,
+      "current_value": 2259.6491228070176,
+      "unrealized_pnl": 259.64912280701765,
+      "unrealized_pnl_pct": 12.982456140350877,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The 'Any Other Score' market in football covers all outcomes outside a specific set (usually 1-0, 2-0, 2-1, 1-1, 0-0, etc.). Statistically, the most common scores in the Premier Le",
@@ -326,31 +326,6 @@
       "target_exit_date": null,
       "opened_at": "2026-12-20T08:51:57.901405+00:00"
     },
-    "7971080": {
-      "market_id": "7971080",
-      "question": "Exact Score: Any Other Score?",
-      "event_title": "Sport Lisboa e Benfica vs. Sporting CP - Exact Score",
-      "slug": "por-ben-spo-2026-12-29-exact-score-any-other",
-      "url": "https://polymarket.com/market/por-ben-spo-2026-12-29-exact-score-any-other",
-      "outcome": "No",
-      "entry_price": 0.75,
-      "current_price": 0.8995,
-      "shares": 2666.6666666666665,
-      "invested_usd": 2000.0,
-      "current_value": 2398.6666666666665,
-      "unrealized_pnl": 398.6666666666665,
-      "unrealized_pnl_pct": 19.933333333333326,
-      "catalyst": {
-        "category": "Anomalía: Longshot Bias",
-        "headline": "The market for 'Any Other Score' in a Primeira Liga match (Benfica vs Sporting) is heavily mispriced. Historically, the most common scores in high-level Portuguese football (1-0, 2",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 9
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-22T10:01:29.800639+00:00"
-    },
     "7971147": {
       "market_id": "7971147",
       "question": "Exact Score: Any Other Score?",
@@ -375,6 +350,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-23T01:37:02.464550+00:00"
+    },
+    "7993733": {
+      "market_id": "7993733",
+      "question": "Exact Score: Any Other Score?",
+      "event_title": "Ipswich Town FC vs. Chelsea FC - Exact Score",
+      "slug": "epl-ips-che-2026-12-30-exact-score-any-other",
+      "url": "https://polymarket.com/market/epl-ips-che-2026-12-30-exact-score-any-other",
+      "outcome": "No",
+      "entry_price": 0.9045,
+      "current_price": 0.9045,
+      "shares": 2211.166390270868,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "In 'Exact Score' markets, the 'Any Other Score' outcome acts as a catch-all for all scorelines not explicitly listed (typically high-scoring draws or lopsided results). Historicall",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-23T16:08:13.855029+00:00"
     }
   },
   "closed_trades": [
@@ -4448,10 +4448,41 @@
       "realized_pnl_pct": 21.333333333333336,
       "close_reason": "🎯 TAKE PROFIT (+21.3%)",
       "closed_at": "2026-12-22T10:25:15.136813+00:00"
+    },
+    {
+      "market_id": "7971080",
+      "question": "Exact Score: Any Other Score?",
+      "event_title": "Sport Lisboa e Benfica vs. Sporting CP - Exact Score",
+      "slug": "por-ben-spo-2026-12-29-exact-score-any-other",
+      "url": "https://polymarket.com/market/por-ben-spo-2026-12-29-exact-score-any-other",
+      "outcome": "No",
+      "entry_price": 0.75,
+      "current_price": 0.9,
+      "shares": 2666.6666666666665,
+      "invested_usd": 2000.0,
+      "current_value": 2400.0,
+      "unrealized_pnl": 400.0,
+      "unrealized_pnl_pct": 20.000000000000004,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "The market for 'Any Other Score' in a Primeira Liga match (Benfica vs Sporting) is heavily mispriced. Historically, the most common scores in high-level Portuguese football (1-0, 2",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 9
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-22T10:01:29.800639+00:00",
+      "exit_price": 0.9,
+      "final_value": 2400.0,
+      "realized_pnl": 400.0,
+      "realized_pnl_pct": 20.000000000000004,
+      "close_reason": "🎯 TAKE PROFIT (+20.0%)",
+      "closed_at": "2026-12-23T16:07:37.950109+00:00"
     }
   ],
-  "total_realized_pnl": 2490.9451538729577,
-  "win_count": 74,
+  "total_realized_pnl": 2890.9451538729577,
+  "win_count": 75,
   "loss_count": 59,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
