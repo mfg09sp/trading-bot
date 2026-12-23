@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 6801.008897014621,
+  "cash_usdc": 4801.008897014621,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -350,6 +350,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-22T10:01:29.800639+00:00"
+    },
+    "7971147": {
+      "market_id": "7971147",
+      "question": "Exact Score: Any Other Score?",
+      "event_title": "Everton FC vs. Manchester City FC - Exact Score",
+      "slug": "epl-eve-mac-2026-12-29-exact-score-any-other",
+      "url": "https://polymarket.com/market/epl-eve-mac-2026-12-29-exact-score-any-other",
+      "outcome": "No",
+      "entry_price": 0.91,
+      "current_price": 0.91,
+      "shares": 2197.802197802198,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "The 'Any Other Score' market in football covers all outcomes not explicitly listed (typically high-scoring draws or lopsided results like 4-2, 5-1, etc.). Historical base rates for",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-23T01:37:02.464550+00:00"
     }
   },
   "closed_trades": [
