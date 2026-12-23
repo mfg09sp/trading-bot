@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 5201.008897014621,
+  "cash_usdc": 5387.822083827808,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -109,12 +109,12 @@
       "url": "https://polymarket.com/market/will-philadelphia-76ers-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.8895,
-      "current_price": 0.9255,
+      "current_price": 0.9245,
       "shares": 599.5877833989134,
       "invested_usd": 533.3333333333335,
-      "current_value": 554.9184935356943,
-      "unrealized_pnl": 21.58516020236084,
-      "unrealized_pnl_pct": 4.047217537942668,
+      "current_value": 554.3189057522954,
+      "unrealized_pnl": 20.985572418961965,
+      "unrealized_pnl_pct": 3.934794828555372,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is overvaluing the Philadelphia 76ers due to the 'LeBron effect' news cycle. Historically, NBA championship odds for teams with new high-profile acquisitions often suffe",
@@ -326,31 +326,6 @@
       "target_exit_date": null,
       "opened_at": "2026-12-20T08:51:57.901405+00:00"
     },
-    "7971147": {
-      "market_id": "7971147",
-      "question": "Exact Score: Any Other Score?",
-      "event_title": "Everton FC vs. Manchester City FC - Exact Score",
-      "slug": "epl-eve-mac-2026-12-29-exact-score-any-other",
-      "url": "https://polymarket.com/market/epl-eve-mac-2026-12-29-exact-score-any-other",
-      "outcome": "No",
-      "entry_price": 0.91,
-      "current_price": 0.91,
-      "shares": 2197.802197802198,
-      "invested_usd": 2000.0,
-      "current_value": 2000.0000000000002,
-      "unrealized_pnl": 2.2737367544323206e-13,
-      "unrealized_pnl_pct": 0.0,
-      "catalyst": {
-        "category": "Anomalía: Longshot Bias",
-        "headline": "The 'Any Other Score' market in football covers all outcomes not explicitly listed (typically high-scoring draws or lopsided results like 4-2, 5-1, etc.). Historical base rates for",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 8
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-23T01:37:02.464550+00:00"
-    },
     "7993733": {
       "market_id": "7993733",
       "question": "Exact Score: Any Other Score?",
@@ -375,6 +350,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-23T16:08:13.855029+00:00"
+    },
+    "7966116": {
+      "market_id": "7966116",
+      "question": "Will Doumbe win by KO/TKO/DQ?",
+      "event_title": "Boxing: Jake Paul vs. Cédric Doumbé",
+      "slug": "boxing-paul-doumbe-2026-12-24-fighter-143377-win-by-ko-tko-dq",
+      "url": "https://polymarket.com/market/boxing-paul-doumbe-2026-12-24-fighter-143377-win-by-ko-tko-dq",
+      "outcome": "Yes",
+      "entry_price": 0.225,
+      "current_price": 0.225,
+      "shares": 8888.888888888889,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Base Rate Mispricing",
+        "headline": "El mercado cotiza 'YES' a $0.225 ignorando la cláusula crítica de resolución al 50-50 si la pelea se cancela o no se celebra antes del 7 de enero de 2027. Al tratarse de un combate",
+        "source": "Google gemini-3.5-flash",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-23T19:01:45.367298+00:00"
     }
   },
   "closed_trades": [
@@ -4479,10 +4479,41 @@
       "realized_pnl_pct": 20.000000000000004,
       "close_reason": "🎯 TAKE PROFIT (+20.0%)",
       "closed_at": "2026-12-23T16:07:37.950109+00:00"
+    },
+    {
+      "market_id": "7971147",
+      "question": "Exact Score: Any Other Score?",
+      "event_title": "Everton FC vs. Manchester City FC - Exact Score",
+      "slug": "epl-eve-mac-2026-12-29-exact-score-any-other",
+      "url": "https://polymarket.com/market/epl-eve-mac-2026-12-29-exact-score-any-other",
+      "outcome": "No",
+      "entry_price": 0.91,
+      "current_price": 0.995,
+      "shares": 2197.802197802198,
+      "invested_usd": 2000.0,
+      "current_value": 2186.813186813187,
+      "unrealized_pnl": 186.8131868131868,
+      "unrealized_pnl_pct": 9.340659340659336,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "The 'Any Other Score' market in football covers all outcomes not explicitly listed (typically high-scoring draws or lopsided results like 4-2, 5-1, etc.). Historical base rates for",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-23T01:37:02.464550+00:00",
+      "exit_price": 0.995,
+      "final_value": 2186.813186813187,
+      "realized_pnl": 186.8131868131868,
+      "realized_pnl_pct": 9.340659340659336,
+      "close_reason": "🏁 RESOLUCIÓN GANADA ($1.00)",
+      "closed_at": "2026-12-23T19:00:29.996652+00:00"
     }
   ],
-  "total_realized_pnl": 2890.9451538729577,
-  "win_count": 75,
+  "total_realized_pnl": 3077.7583406861445,
+  "win_count": 76,
   "loss_count": 59,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
