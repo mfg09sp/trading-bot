@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 5387.822083827808,
+  "cash_usdc": 6454.4887504944745,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -109,12 +109,12 @@
       "url": "https://polymarket.com/market/will-philadelphia-76ers-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.8895,
-      "current_price": 0.9245,
+      "current_price": 0.925,
       "shares": 599.5877833989134,
       "invested_usd": 533.3333333333335,
-      "current_value": 554.3189057522954,
-      "unrealized_pnl": 20.985572418961965,
-      "unrealized_pnl_pct": 3.934794828555372,
+      "current_value": 554.6186996439949,
+      "unrealized_pnl": 21.285366310661402,
+      "unrealized_pnl_pct": 3.9910061832490262,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is overvaluing the Philadelphia 76ers due to the 'LeBron effect' news cycle. Historically, NBA championship odds for teams with new high-profile acquisitions often suffe",
@@ -351,30 +351,30 @@
       "target_exit_date": null,
       "opened_at": "2026-12-23T16:08:13.855029+00:00"
     },
-    "7966116": {
-      "market_id": "7966116",
-      "question": "Will Doumbe win by KO/TKO/DQ?",
+    "7966118": {
+      "market_id": "7966118",
+      "question": "Will Cedric Doumbe win by decision?",
       "event_title": "Boxing: Jake Paul vs. Cédric Doumbé",
-      "slug": "boxing-paul-doumbe-2026-12-24-fighter-143377-win-by-ko-tko-dq",
-      "url": "https://polymarket.com/market/boxing-paul-doumbe-2026-12-24-fighter-143377-win-by-ko-tko-dq",
-      "outcome": "Yes",
-      "entry_price": 0.225,
-      "current_price": 0.23,
-      "shares": 8888.888888888889,
+      "slug": "boxing-paul-doumbe-2026-12-24-fighter-143377-win-by-decision",
+      "url": "https://polymarket.com/market/boxing-paul-doumbe-2026-12-24-fighter-143377-win-by-decision",
+      "outcome": "No",
+      "entry_price": 0.88,
+      "current_price": 0.88,
+      "shares": 2272.7272727272725,
       "invested_usd": 2000.0,
-      "current_value": 2044.4444444444446,
-      "unrealized_pnl": 44.44444444444457,
-      "unrealized_pnl_pct": 2.222222222222224,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
       "catalyst": {
-        "category": "Anomalía: Base Rate Mispricing",
-        "headline": "El mercado cotiza 'YES' a $0.225 ignorando la cláusula crítica de resolución al 50-50 si la pelea se cancela o no se celebra antes del 7 de enero de 2027. Al tratarse de un combate",
-        "source": "Google gemini-3.5-flash",
+        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
+        "headline": "The market is mispricing the 'Decision' outcome by failing to account for the high probability of a KO/TKO finish in a Jake Paul fight, which historically skews heavily toward stop",
+        "source": "Google gemini-3.1-flash-lite",
         "score": 8
       },
       "no_stop_loss": false,
       "hold_until_resolution": false,
       "target_exit_date": null,
-      "opened_at": "2026-12-23T19:01:45.367298+00:00"
+      "opened_at": "2026-12-23T21:22:57.260469+00:00"
     }
   },
   "closed_trades": [
@@ -4510,10 +4510,41 @@
       "realized_pnl_pct": 9.340659340659336,
       "close_reason": "🏁 RESOLUCIÓN GANADA ($1.00)",
       "closed_at": "2026-12-23T19:00:29.996652+00:00"
+    },
+    {
+      "market_id": "7966116",
+      "question": "Will Doumbe win by KO/TKO/DQ?",
+      "event_title": "Boxing: Jake Paul vs. Cédric Doumbé",
+      "slug": "boxing-paul-doumbe-2026-12-24-fighter-143377-win-by-ko-tko-dq",
+      "url": "https://polymarket.com/market/boxing-paul-doumbe-2026-12-24-fighter-143377-win-by-ko-tko-dq",
+      "outcome": "Yes",
+      "entry_price": 0.225,
+      "current_price": 0.345,
+      "shares": 8888.888888888889,
+      "invested_usd": 2000.0,
+      "current_value": 3066.6666666666665,
+      "unrealized_pnl": 1066.6666666666665,
+      "unrealized_pnl_pct": 53.33333333333332,
+      "catalyst": {
+        "category": "Anomalía: Base Rate Mispricing",
+        "headline": "El mercado cotiza 'YES' a $0.225 ignorando la cláusula crítica de resolución al 50-50 si la pelea se cancela o no se celebra antes del 7 de enero de 2027. Al tratarse de un combate",
+        "source": "Google gemini-3.5-flash",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-23T19:01:45.367298+00:00",
+      "exit_price": 0.345,
+      "final_value": 3066.6666666666665,
+      "realized_pnl": 1066.6666666666665,
+      "realized_pnl_pct": 53.33333333333332,
+      "close_reason": "🎯 TAKE PROFIT (+53.3%)",
+      "closed_at": "2026-12-23T21:21:35.790610+00:00"
     }
   ],
-  "total_realized_pnl": 3077.7583406861445,
-  "win_count": 76,
+  "total_realized_pnl": 4144.425007352811,
+  "win_count": 77,
   "loss_count": 59,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
