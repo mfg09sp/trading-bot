@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 6454.4887504944745,
+  "cash_usdc": 5556.7614777672015,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -109,12 +109,12 @@
       "url": "https://polymarket.com/market/will-philadelphia-76ers-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.8895,
-      "current_price": 0.9275,
+      "current_price": 0.9265,
       "shares": 599.5877833989134,
       "invested_usd": 533.3333333333335,
-      "current_value": 556.1176691024922,
-      "unrealized_pnl": 22.7843357691587,
-      "unrealized_pnl_pct": 4.272062956717261,
+      "current_value": 555.5180813190933,
+      "unrealized_pnl": 22.184747985759827,
+      "unrealized_pnl_pct": 4.159640247329965,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is overvaluing the Philadelphia 76ers due to the 'LeBron effect' news cycle. Historically, NBA championship odds for teams with new high-profile acquisitions often suffe",
@@ -351,30 +351,30 @@
       "target_exit_date": null,
       "opened_at": "2026-12-23T16:08:13.855029+00:00"
     },
-    "7966118": {
-      "market_id": "7966118",
-      "question": "Will Cedric Doumbe win by decision?",
+    "7966117": {
+      "market_id": "7966117",
+      "question": "Will Jake Paul win by decision?",
       "event_title": "Boxing: Jake Paul vs. Cédric Doumbé",
-      "slug": "boxing-paul-doumbe-2026-12-24-fighter-143377-win-by-decision",
-      "url": "https://polymarket.com/market/boxing-paul-doumbe-2026-12-24-fighter-143377-win-by-decision",
+      "slug": "boxing-paul-doumbe-2026-12-24-fighter-143376-win-by-decision",
+      "url": "https://polymarket.com/market/boxing-paul-doumbe-2026-12-24-fighter-143376-win-by-decision",
       "outcome": "No",
-      "entry_price": 0.88,
-      "current_price": 0.785,
-      "shares": 2272.7272727272725,
+      "entry_price": 0.845,
+      "current_price": 0.845,
+      "shares": 2366.8639053254437,
       "invested_usd": 2000.0,
-      "current_value": 1784.090909090909,
-      "unrealized_pnl": -215.909090909091,
-      "unrealized_pnl_pct": -10.795454545454543,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
       "catalyst": {
         "category": "Anomalía: 3-Way / 1X2 Sports Trap",
-        "headline": "The market is mispricing the 'Decision' outcome by failing to account for the high probability of a KO/TKO finish in a Jake Paul fight, which historically skews heavily toward stop",
+        "headline": "The market is mispricing the 'Decision' outcome by ignoring the high probability of a KO/TKO finish in a Jake Paul vs. Cedric Doumbe matchup. Given Doumbe's elite kickboxing pedigr",
         "source": "Google gemini-3.1-flash-lite",
-        "score": 8
+        "score": 9
       },
       "no_stop_loss": false,
       "hold_until_resolution": false,
       "target_exit_date": null,
-      "opened_at": "2026-12-23T21:22:57.260469+00:00"
+      "opened_at": "2026-12-24T22:44:07.703873+00:00"
     }
   },
   "closed_trades": [
@@ -4541,10 +4541,41 @@
       "realized_pnl_pct": 53.33333333333332,
       "close_reason": "🎯 TAKE PROFIT (+53.3%)",
       "closed_at": "2026-12-23T21:21:35.790610+00:00"
+    },
+    {
+      "market_id": "7966118",
+      "question": "Will Cedric Doumbe win by decision?",
+      "event_title": "Boxing: Jake Paul vs. Cédric Doumbé",
+      "slug": "boxing-paul-doumbe-2026-12-24-fighter-143377-win-by-decision",
+      "url": "https://polymarket.com/market/boxing-paul-doumbe-2026-12-24-fighter-143377-win-by-decision",
+      "outcome": "No",
+      "entry_price": 0.88,
+      "current_price": 0.485,
+      "shares": 2272.7272727272725,
+      "invested_usd": 2000.0,
+      "current_value": 1102.2727272727273,
+      "unrealized_pnl": -897.7272727272727,
+      "unrealized_pnl_pct": -44.88636363636364,
+      "catalyst": {
+        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
+        "headline": "The market is mispricing the 'Decision' outcome by failing to account for the high probability of a KO/TKO finish in a Jake Paul fight, which historically skews heavily toward stop",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-23T21:22:57.260469+00:00",
+      "exit_price": 0.485,
+      "final_value": 1102.2727272727273,
+      "realized_pnl": -897.7272727272727,
+      "realized_pnl_pct": -44.88636363636364,
+      "close_reason": "🛑 STOP LOSS (-44.9%)",
+      "closed_at": "2026-12-24T22:43:29.782242+00:00"
     }
   ],
-  "total_realized_pnl": 4144.425007352811,
+  "total_realized_pnl": 3246.697734625538,
   "win_count": 77,
-  "loss_count": 59,
+  "loss_count": 60,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
