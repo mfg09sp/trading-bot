@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 7922.441951139983,
+  "cash_usdc": 5922.441951139983,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -350,6 +350,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-23T16:08:13.855029+00:00"
+    },
+    "7991771": {
+      "market_id": "7991771",
+      "question": "Exact Score: Any Other Score?",
+      "event_title": "Newcastle United FC vs. Nottingham Forest FC - Exact Score",
+      "slug": "epl-new-not-2026-12-30-exact-score-any-other",
+      "url": "https://polymarket.com/market/epl-new-not-2026-12-30-exact-score-any-other",
+      "outcome": "No",
+      "entry_price": 0.9075,
+      "current_price": 0.9075,
+      "shares": 2203.8567493112946,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "The 'Any Other Score' market in football typically covers rare high-scoring draws (e.g., 3-3, 4-4) or lopsided blowouts (e.g., 4-0, 5-1). Historical data for Premier League matches",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-25T00:20:25.448516+00:00"
     }
   },
   "closed_trades": [
