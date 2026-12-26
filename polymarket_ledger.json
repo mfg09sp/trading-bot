@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 5922.441951139983,
+  "cash_usdc": 8260.453647046415,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -109,12 +109,12 @@
       "url": "https://polymarket.com/market/will-philadelphia-76ers-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.8895,
-      "current_price": 0.933,
+      "current_price": 0.9325,
       "shares": 599.5877833989134,
       "invested_usd": 533.3333333333335,
-      "current_value": 559.4154019111862,
-      "unrealized_pnl": 26.082068577852738,
-      "unrealized_pnl_pct": 4.890387858347397,
+      "current_value": 559.1156080194868,
+      "unrealized_pnl": 25.7822746861533,
+      "unrealized_pnl_pct": 4.834176503653743,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is overvaluing the Philadelphia 76ers due to the 'LeBron effect' news cycle. Historically, NBA championship odds for teams with new high-profile acquisitions often suffe",
@@ -209,12 +209,12 @@
       "url": "https://polymarket.com/market/will-san-antonio-spurs-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.775,
-      "current_price": 0.735,
+      "current_price": 0.74,
       "shares": 2580.6451612903224,
       "invested_usd": 2000.0,
-      "current_value": 1896.774193548387,
-      "unrealized_pnl": -103.22580645161293,
-      "unrealized_pnl_pct": -5.1612903225806495,
+      "current_value": 1909.6774193548385,
+      "unrealized_pnl": -90.32258064516145,
+      "unrealized_pnl_pct": -4.5161290322580685,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "El mercado asigna un 22.5% de probabilidad a que San Antonio Spurs gane el campeonato de la NBA en 2027, lo cual representa una sobrevaloración masiva impulsada por el sesgo minori",
@@ -276,31 +276,6 @@
       "target_exit_date": null,
       "opened_at": "2026-12-18T00:14:58.846547+00:00"
     },
-    "7905494": {
-      "market_id": "7905494",
-      "question": "Exact Score: Any Other Score?",
-      "event_title": "Ipswich Town FC vs. Brentford FC - Exact Score",
-      "slug": "epl-ips-bre-2026-12-26-exact-score-any-other",
-      "url": "https://polymarket.com/market/epl-ips-bre-2026-12-26-exact-score-any-other",
-      "outcome": "No",
-      "entry_price": 0.855,
-      "current_price": 0.941,
-      "shares": 2339.1812865497077,
-      "invested_usd": 2000.0,
-      "current_value": 2201.1695906432747,
-      "unrealized_pnl": 201.16959064327466,
-      "unrealized_pnl_pct": 10.058479532163739,
-      "catalyst": {
-        "category": "Anomalía: Longshot Bias",
-        "headline": "The 'Any Other Score' market in football covers all outcomes outside a specific set (usually 1-0, 2-0, 2-1, 1-1, 0-0, etc.). Statistically, the most common scores in the Premier Le",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 8
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-20T03:14:44.860619+00:00"
-    },
     "7930148": {
       "market_id": "7930148",
       "question": "Exact Score: Any Other Score?",
@@ -334,12 +309,12 @@
       "url": "https://polymarket.com/market/epl-ips-che-2026-12-30-exact-score-any-other",
       "outcome": "No",
       "entry_price": 0.9045,
-      "current_price": 0.9275,
+      "current_price": 0.928,
       "shares": 2211.166390270868,
       "invested_usd": 2000.0,
-      "current_value": 2050.85682697623,
-      "unrealized_pnl": 50.85682697622997,
-      "unrealized_pnl_pct": 2.5428413488115003,
+      "current_value": 2051.9624101713653,
+      "unrealized_pnl": 51.96241017136526,
+      "unrealized_pnl_pct": 2.5981205085682784,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "In 'Exact Score' markets, the 'Any Other Score' outcome acts as a catch-all for all scorelines not explicitly listed (typically high-scoring draws or lopsided results). Historicall",
@@ -4603,10 +4578,41 @@
       "realized_pnl_pct": 18.284023668639062,
       "close_reason": "🏁 RESOLUCIÓN GANADA ($1.00)",
       "closed_at": "2026-12-24T22:54:59.881991+00:00"
+    },
+    {
+      "market_id": "7905494",
+      "question": "Exact Score: Any Other Score?",
+      "event_title": "Ipswich Town FC vs. Brentford FC - Exact Score",
+      "slug": "epl-ips-bre-2026-12-26-exact-score-any-other",
+      "url": "https://polymarket.com/market/epl-ips-bre-2026-12-26-exact-score-any-other",
+      "outcome": "No",
+      "entry_price": 0.855,
+      "current_price": 0.9995,
+      "shares": 2339.1812865497077,
+      "invested_usd": 2000.0,
+      "current_value": 2338.011695906433,
+      "unrealized_pnl": 338.01169590643303,
+      "unrealized_pnl_pct": 16.900584795321645,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "The 'Any Other Score' market in football covers all outcomes outside a specific set (usually 1-0, 2-0, 2-1, 1-1, 0-0, etc.). Statistically, the most common scores in the Premier Le",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-20T03:14:44.860619+00:00",
+      "exit_price": 0.9995,
+      "final_value": 2338.011695906433,
+      "realized_pnl": 338.01169590643303,
+      "realized_pnl_pct": 16.900584795321645,
+      "close_reason": "🏁 RESOLUCIÓN GANADA ($1.00)",
+      "closed_at": "2026-12-26T17:09:53.549164+00:00"
     }
   ],
-  "total_realized_pnl": 3612.3782079983193,
-  "win_count": 78,
+  "total_realized_pnl": 3950.3899039047524,
+  "win_count": 79,
   "loss_count": 60,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
