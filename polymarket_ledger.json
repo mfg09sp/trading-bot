@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 5673.7869803797485,
+  "cash_usdc": 8285.357228313633,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -284,12 +284,12 @@
       "url": "https://polymarket.com/market/epl-cry-ars-2026-12-27-exact-score-any-other",
       "outcome": "No",
       "entry_price": 0.9,
-      "current_price": 0.92,
+      "current_price": 0.9205,
       "shares": 2222.222222222222,
       "invested_usd": 2000.0,
-      "current_value": 2044.4444444444446,
-      "unrealized_pnl": 44.44444444444457,
-      "unrealized_pnl_pct": 2.222222222222224,
+      "current_value": 2045.5555555555554,
+      "unrealized_pnl": 45.55555555555543,
+      "unrealized_pnl_pct": 2.2777777777777737,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market for 'Any Other Score' is fundamentally mispriced due to the Longshot Bias. In Premier League football, the vast majority of matches conclude with standard scorelines (e.",
@@ -350,31 +350,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-25T00:20:25.448516+00:00"
-    },
-    "8046272": {
-      "market_id": "8046272",
-      "question": "Cooper Flagg: Points O/U 29.5",
-      "event_title": "Suns vs. Mavericks",
-      "slug": "nba-phx-dal-2026-12-26-points-cooper-flagg-29pt5",
-      "url": "https://polymarket.com/market/nba-phx-dal-2026-12-26-points-cooper-flagg-29pt5",
-      "outcome": "Yes",
-      "entry_price": 0.605,
-      "current_price": 0.705,
-      "shares": 3305.785123966942,
-      "invested_usd": 2000.0,
-      "current_value": 2330.578512396694,
-      "unrealized_pnl": 330.5785123966939,
-      "unrealized_pnl_pct": 16.52892561983471,
-      "catalyst": {
-        "category": "Anomalía: Information Lag",
-        "headline": "Cooper Flagg is currently in a historic form cycle, evidenced by his recent 39-point performance. The market is underpricing his scoring ceiling given his high usage rate and recen",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 8
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-27T01:15:13.904681+00:00"
     }
   },
   "closed_trades": [
@@ -4665,10 +4640,41 @@
       "realized_pnl_pct": -29.33333333333333,
       "close_reason": "🛑 STOP LOSS (-29.3%)",
       "closed_at": "2026-12-27T00:41:42.372525+00:00"
+    },
+    {
+      "market_id": "8046272",
+      "question": "Cooper Flagg: Points O/U 29.5",
+      "event_title": "Suns vs. Mavericks",
+      "slug": "nba-phx-dal-2026-12-26-points-cooper-flagg-29pt5",
+      "url": "https://polymarket.com/market/nba-phx-dal-2026-12-26-points-cooper-flagg-29pt5",
+      "outcome": "Yes",
+      "entry_price": 0.605,
+      "current_price": 0.79,
+      "shares": 3305.785123966942,
+      "invested_usd": 2000.0,
+      "current_value": 2611.5702479338843,
+      "unrealized_pnl": 611.5702479338843,
+      "unrealized_pnl_pct": 30.578512396694222,
+      "catalyst": {
+        "category": "Anomalía: Information Lag",
+        "headline": "Cooper Flagg is currently in a historic form cycle, evidenced by his recent 39-point performance. The market is underpricing his scoring ceiling given his high usage rate and recen",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-27T01:15:13.904681+00:00",
+      "exit_price": 0.79,
+      "final_value": 2611.5702479338843,
+      "realized_pnl": 611.5702479338843,
+      "realized_pnl_pct": 30.578512396694222,
+      "close_reason": "🎯 TAKE PROFIT (+30.6%)",
+      "closed_at": "2026-12-27T01:57:58.292902+00:00"
     }
   ],
-  "total_realized_pnl": 3363.723237238086,
-  "win_count": 79,
+  "total_realized_pnl": 3975.29348517197,
+  "win_count": 80,
   "loss_count": 61,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
