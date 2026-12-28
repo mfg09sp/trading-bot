@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 5640.912783869188,
+  "cash_usdc": 5173.076526559247,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -334,12 +334,12 @@
       "url": "https://polymarket.com/market/por-gui-rio-2027-01-03-exact-score-any-other",
       "outcome": "No",
       "entry_price": 0.75,
-      "current_price": 0.76,
+      "current_price": 0.85,
       "shares": 2666.6666666666665,
       "invested_usd": 2000.0,
-      "current_value": 2026.6666666666665,
-      "unrealized_pnl": 26.666666666666515,
-      "unrealized_pnl_pct": 1.3333333333333344,
+      "current_value": 2266.6666666666665,
+      "unrealized_pnl": 266.6666666666665,
+      "unrealized_pnl_pct": 13.33333333333333,
       "catalyst": {
         "category": "Anomalía: 3-Way / 1X2 Sports Trap",
         "headline": "The market for 'Any Other Score' in a Primeira Liga match is fundamentally mispriced due to the 1X2 nature of football. 'Any Other Score' typically covers high-scoring draws (e.g.,",
@@ -351,30 +351,30 @@
       "target_exit_date": null,
       "opened_at": "2026-12-27T03:29:20.537773+00:00"
     },
-    "8065804": {
-      "market_id": "8065804",
-      "question": "Kingston Flemings: Points O/U 19.5",
-      "event_title": "Hawks vs. Spurs",
-      "slug": "nba-atl-sas-2026-12-27-points-kingston-flemings-19pt5",
-      "url": "https://polymarket.com/market/nba-atl-sas-2026-12-27-points-kingston-flemings-19pt5",
+    "8043345": {
+      "market_id": "8043345",
+      "question": "Exact Score: Any Other Score?",
+      "event_title": "Sporting CP vs. CD Santa Clara - Exact Score",
+      "slug": "por-spo-cds-2027-01-02-exact-score-any-other",
+      "url": "https://polymarket.com/market/por-spo-cds-2027-01-02-exact-score-any-other",
       "outcome": "No",
-      "entry_price": 0.855,
-      "current_price": 0.88,
-      "shares": 2339.1812865497077,
+      "entry_price": 0.78,
+      "current_price": 0.78,
+      "shares": 2564.102564102564,
       "invested_usd": 2000.0,
-      "current_value": 2058.479532163743,
-      "unrealized_pnl": 58.47953216374299,
-      "unrealized_pnl_pct": 2.9239766081871372,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
       "catalyst": {
-        "category": "Anomalía: Information Lag",
-        "headline": "The market is currently pricing a 14.5% probability for Kingston Flemings to score over 19.5 points. However, official box score data from NBC Sports confirms he recorded exactly 1",
+        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
+        "headline": "The market for 'Any Other Score' in a football match is structurally mispriced by retail participants who fail to account for the high frequency of common scorelines (1-0, 1-1, 2-0",
         "source": "Google gemini-3.1-flash-lite",
-        "score": 9
+        "score": 8
       },
       "no_stop_loss": false,
       "hold_until_resolution": false,
       "target_exit_date": null,
-      "opened_at": "2026-12-27T22:47:42.263117+00:00"
+      "opened_at": "2026-12-28T00:14:56.396742+00:00"
     }
   },
   "closed_trades": [
@@ -4727,10 +4727,41 @@
       "realized_pnl_pct": -32.22222222222222,
       "close_reason": "🛑 STOP LOSS (-32.2%)",
       "closed_at": "2026-12-27T19:03:32.250772+00:00"
+    },
+    {
+      "market_id": "8065804",
+      "question": "Kingston Flemings: Points O/U 19.5",
+      "event_title": "Hawks vs. Spurs",
+      "slug": "nba-atl-sas-2026-12-27-points-kingston-flemings-19pt5",
+      "url": "https://polymarket.com/market/nba-atl-sas-2026-12-27-points-kingston-flemings-19pt5",
+      "outcome": "No",
+      "entry_price": 0.855,
+      "current_price": 0.655,
+      "shares": 2339.1812865497077,
+      "invested_usd": 2000.0,
+      "current_value": 1532.1637426900586,
+      "unrealized_pnl": -467.8362573099414,
+      "unrealized_pnl_pct": -23.391812865497073,
+      "catalyst": {
+        "category": "Anomalía: Information Lag",
+        "headline": "The market is currently pricing a 14.5% probability for Kingston Flemings to score over 19.5 points. However, official box score data from NBC Sports confirms he recorded exactly 1",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 9
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-27T22:47:42.263117+00:00",
+      "exit_price": 0.655,
+      "final_value": 1532.1637426900586,
+      "realized_pnl": -467.8362573099414,
+      "realized_pnl_pct": -23.391812865497073,
+      "close_reason": "🛑 STOP LOSS (-23.4%)",
+      "closed_at": "2026-12-28T00:14:43.886048+00:00"
     }
   ],
-  "total_realized_pnl": 3330.849040727526,
+  "total_realized_pnl": 2863.0127834175846,
   "win_count": 80,
-  "loss_count": 62,
+  "loss_count": 63,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
