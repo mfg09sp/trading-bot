@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 5245.803799286519,
+  "cash_usdc": 7707.34226082498,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -300,31 +300,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-23T16:08:13.855029+00:00"
-    },
-    "8043345": {
-      "market_id": "8043345",
-      "question": "Exact Score: Any Other Score?",
-      "event_title": "Sporting CP vs. CD Santa Clara - Exact Score",
-      "slug": "por-spo-cds-2027-01-02-exact-score-any-other",
-      "url": "https://polymarket.com/market/por-spo-cds-2027-01-02-exact-score-any-other",
-      "outcome": "No",
-      "entry_price": 0.78,
-      "current_price": 0.935,
-      "shares": 2564.102564102564,
-      "invested_usd": 2000.0,
-      "current_value": 2397.4358974358975,
-      "unrealized_pnl": 397.43589743589746,
-      "unrealized_pnl_pct": 19.871794871794872,
-      "catalyst": {
-        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
-        "headline": "The market for 'Any Other Score' in a football match is structurally mispriced by retail participants who fail to account for the high frequency of common scorelines (1-0, 1-1, 2-0",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 8
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-28T00:14:56.396742+00:00"
     },
     "8081755": {
       "market_id": "8081755",
@@ -4820,10 +4795,41 @@
       "realized_pnl_pct": -16.36363636363636,
       "close_reason": "🛑 STOP LOSS (-16.4%)",
       "closed_at": "2026-12-30T20:07:27.076718+00:00"
+    },
+    {
+      "market_id": "8043345",
+      "question": "Exact Score: Any Other Score?",
+      "event_title": "Sporting CP vs. CD Santa Clara - Exact Score",
+      "slug": "por-spo-cds-2027-01-02-exact-score-any-other",
+      "url": "https://polymarket.com/market/por-spo-cds-2027-01-02-exact-score-any-other",
+      "outcome": "No",
+      "entry_price": 0.78,
+      "current_price": 0.96,
+      "shares": 2564.102564102564,
+      "invested_usd": 2000.0,
+      "current_value": 2461.5384615384614,
+      "unrealized_pnl": 461.53846153846143,
+      "unrealized_pnl_pct": 23.076923076923066,
+      "catalyst": {
+        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
+        "headline": "The market for 'Any Other Score' in a football match is structurally mispriced by retail participants who fail to account for the high frequency of common scorelines (1-0, 1-1, 2-0",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-28T00:14:56.396742+00:00",
+      "exit_price": 0.96,
+      "final_value": 2461.5384615384614,
+      "realized_pnl": 461.53846153846143,
+      "realized_pnl_pct": 23.076923076923066,
+      "close_reason": "🎯 TAKE PROFIT (+23.1%)",
+      "closed_at": "2026-12-30T20:41:21.443580+00:00"
     }
   ],
-  "total_realized_pnl": 2935.740056144857,
-  "win_count": 81,
+  "total_realized_pnl": 3397.2785176833186,
+  "win_count": 82,
   "loss_count": 64,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
