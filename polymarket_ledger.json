@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 11038.615189112836,
+  "cash_usdc": 12628.01916262277,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -9,12 +9,12 @@
       "url": "https://polymarket.com/market/will-manchester-city-win-the-2026-27-uefa-champions-league-championship-20260701202025553",
       "outcome": "No",
       "entry_price": 0.945,
-      "current_price": 0.945,
+      "current_price": 0.947,
       "shares": 1717.0388665223154,
       "invested_usd": 1622.601728863588,
-      "current_value": 1622.601728863588,
-      "unrealized_pnl": 0.0,
-      "unrealized_pnl_pct": 0.0,
+      "current_value": 1626.0358065966327,
+      "unrealized_pnl": 3.43407773304466,
+      "unrealized_pnl_pct": 0.21164021164021182,
       "catalyst": {
         "category": "Análisis Gemini",
         "headline": "The market is currently pricing Manchester City at 5.5% probability. However, the confluence of severe financial breach findings by the Premier League and subsequent 'fresh blows' ",
@@ -300,31 +300,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-30T23:07:15.922767+00:00"
-    },
-    "8136358": {
-      "market_id": "8136358",
-      "question": "Marcus Smart: Points O/U 9.5",
-      "event_title": "Rockets vs. Warriors",
-      "slug": "nba-hou-gsw-2026-12-30-points-marcus-smart-9pt5",
-      "url": "https://polymarket.com/market/nba-hou-gsw-2026-12-30-points-marcus-smart-9pt5",
-      "outcome": "No",
-      "entry_price": 0.755,
-      "current_price": 0.645,
-      "shares": 2649.0066225165565,
-      "invested_usd": 2000.0,
-      "current_value": 1708.609271523179,
-      "unrealized_pnl": -291.3907284768211,
-      "unrealized_pnl_pct": -14.56953642384106,
-      "catalyst": {
-        "category": "Anomalía: Information Lag",
-        "headline": "Marcus Smart has been relegated to the second unit (CBS Sports, Dec 27) and recorded only 6 points in his most recent game (Dec 29). The market's 24.5% 'YES' probability significan",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 9
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-30T23:18:26.782675+00:00"
     }
   },
   "closed_trades": [
@@ -4894,10 +4869,41 @@
       "realized_pnl_pct": 10.503040353786632,
       "close_reason": "🏁 RESOLUCIÓN GANADA ($1.00)",
       "closed_at": "2026-12-30T22:11:13.253224+00:00"
+    },
+    {
+      "market_id": "8136358",
+      "question": "Marcus Smart: Points O/U 9.5",
+      "event_title": "Rockets vs. Warriors",
+      "slug": "nba-hou-gsw-2026-12-30-points-marcus-smart-9pt5",
+      "url": "https://polymarket.com/market/nba-hou-gsw-2026-12-30-points-marcus-smart-9pt5",
+      "outcome": "No",
+      "entry_price": 0.755,
+      "current_price": 0.6,
+      "shares": 2649.0066225165565,
+      "invested_usd": 2000.0,
+      "current_value": 1589.4039735099338,
+      "unrealized_pnl": -410.59602649006615,
+      "unrealized_pnl_pct": -20.529801324503314,
+      "catalyst": {
+        "category": "Anomalía: Information Lag",
+        "headline": "Marcus Smart has been relegated to the second unit (CBS Sports, Dec 27) and recorded only 6 points in his most recent game (Dec 29). The market's 24.5% 'YES' probability significan",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 9
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-30T23:18:26.782675+00:00",
+      "exit_price": 0.6,
+      "final_value": 1589.4039735099338,
+      "realized_pnl": -410.59602649006615,
+      "realized_pnl_pct": -20.529801324503314,
+      "close_reason": "🛑 STOP LOSS (-20.5%)",
+      "closed_at": "2026-12-30T23:40:14.082417+00:00"
     }
   ],
-  "total_realized_pnl": 4728.551445971173,
+  "total_realized_pnl": 4317.955419481107,
   "win_count": 84,
-  "loss_count": 65,
+  "loss_count": 66,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
