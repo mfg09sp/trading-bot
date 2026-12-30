@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 12828.554382037102,
+  "cash_usdc": 15038.615189112836,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -109,12 +109,12 @@
       "url": "https://polymarket.com/market/will-philadelphia-76ers-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.8895,
-      "current_price": 0.9235,
+      "current_price": 0.924,
       "shares": 599.5877833989134,
       "invested_usd": 533.3333333333335,
-      "current_value": 553.7193179688966,
-      "unrealized_pnl": 20.38598463556309,
-      "unrealized_pnl_pct": 3.8223721191680755,
+      "current_value": 554.019111860596,
+      "unrealized_pnl": 20.685778527262528,
+      "unrealized_pnl_pct": 3.8785834738617297,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is overvaluing the Philadelphia 76ers due to the 'LeBron effect' news cycle. Historically, NBA championship odds for teams with new high-profile acquisitions often suffe",
@@ -250,31 +250,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-18T00:14:58.846547+00:00"
-    },
-    "7993733": {
-      "market_id": "7993733",
-      "question": "Exact Score: Any Other Score?",
-      "event_title": "Ipswich Town FC vs. Chelsea FC - Exact Score",
-      "slug": "epl-ips-che-2026-12-30-exact-score-any-other",
-      "url": "https://polymarket.com/market/epl-ips-che-2026-12-30-exact-score-any-other",
-      "outcome": "No",
-      "entry_price": 0.9045,
-      "current_price": 0.902,
-      "shares": 2211.166390270868,
-      "invested_usd": 2000.0,
-      "current_value": 1994.4720840243228,
-      "unrealized_pnl": -5.5279159756771605,
-      "unrealized_pnl_pct": -0.27639579878385256,
-      "catalyst": {
-        "category": "Anomalía: Longshot Bias",
-        "headline": "In 'Exact Score' markets, the 'Any Other Score' outcome acts as a catch-all for all scorelines not explicitly listed (typically high-scoring draws or lopsided results). Historicall",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 8
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-23T16:08:13.855029+00:00"
     },
     "8081755": {
       "market_id": "8081755",
@@ -4838,10 +4813,41 @@
       "realized_pnl_pct": -33.93939393939393,
       "close_reason": "🛑 STOP LOSS (-33.9%)",
       "closed_at": "2026-12-30T21:37:02.562747+00:00"
+    },
+    {
+      "market_id": "7993733",
+      "question": "Exact Score: Any Other Score?",
+      "event_title": "Ipswich Town FC vs. Chelsea FC - Exact Score",
+      "slug": "epl-ips-che-2026-12-30-exact-score-any-other",
+      "url": "https://polymarket.com/market/epl-ips-che-2026-12-30-exact-score-any-other",
+      "outcome": "No",
+      "entry_price": 0.9045,
+      "current_price": 0.9995,
+      "shares": 2211.166390270868,
+      "invested_usd": 2000.0,
+      "current_value": 2210.0608070757326,
+      "unrealized_pnl": 210.06080707573255,
+      "unrealized_pnl_pct": 10.503040353786632,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "In 'Exact Score' markets, the 'Any Other Score' outcome acts as a catch-all for all scorelines not explicitly listed (typically high-scoring draws or lopsided results). Historicall",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-23T16:08:13.855029+00:00",
+      "exit_price": 0.9995,
+      "final_value": 2210.0608070757326,
+      "realized_pnl": 210.06080707573255,
+      "realized_pnl_pct": 10.503040353786632,
+      "close_reason": "🏁 RESOLUCIÓN GANADA ($1.00)",
+      "closed_at": "2026-12-30T22:11:13.253224+00:00"
     }
   ],
-  "total_realized_pnl": 4518.4906388954405,
-  "win_count": 83,
+  "total_realized_pnl": 4728.551445971173,
+  "win_count": 84,
   "loss_count": 65,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
