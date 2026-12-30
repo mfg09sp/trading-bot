@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 7245.803799286519,
+  "cash_usdc": 5245.803799286519,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -284,12 +284,12 @@
       "url": "https://polymarket.com/market/epl-ips-che-2026-12-30-exact-score-any-other",
       "outcome": "No",
       "entry_price": 0.9045,
-      "current_price": 0.968,
+      "current_price": 0.799,
       "shares": 2211.166390270868,
       "invested_usd": 2000.0,
-      "current_value": 2140.4090657822,
-      "unrealized_pnl": 140.40906578219983,
-      "unrealized_pnl_pct": 7.020453289110005,
+      "current_value": 1766.7219458264235,
+      "unrealized_pnl": -233.2780541735765,
+      "unrealized_pnl_pct": -11.66390270867882,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "In 'Exact Score' markets, the 'Any Other Score' outcome acts as a catch-all for all scorelines not explicitly listed (typically high-scoring draws or lopsided results). Historicall",
@@ -350,6 +350,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-29T00:39:26.790533+00:00"
+    },
+    "8133107": {
+      "market_id": "8133107",
+      "question": "Kyshawn George: Rebounds O/U 4.5",
+      "event_title": "Wizards vs. Raptors",
+      "slug": "nba-was-tor-2026-12-30-rebounds-kyshawn-george-4pt5",
+      "url": "https://polymarket.com/market/nba-was-tor-2026-12-30-rebounds-kyshawn-george-4pt5",
+      "outcome": "Yes",
+      "entry_price": 0.13,
+      "current_price": 0.13,
+      "shares": 15384.615384615385,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Information Lag",
+        "headline": "The market is pricing Kyshawn George at a 13% implied probability (YES) for >4.5 rebounds. Historical data for a high-usage wing player like George, who averages significant minute",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 7
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-30T20:30:39.064971+00:00"
     }
   },
   "closed_trades": [
