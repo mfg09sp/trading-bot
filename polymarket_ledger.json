@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 7707.34226082498,
+  "cash_usdc": 11507.34226082498,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -109,12 +109,12 @@
       "url": "https://polymarket.com/market/will-philadelphia-76ers-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.8895,
-      "current_price": 0.925,
+      "current_price": 0.9245,
       "shares": 599.5877833989134,
       "invested_usd": 533.3333333333335,
-      "current_value": 554.6186996439949,
-      "unrealized_pnl": 21.285366310661402,
-      "unrealized_pnl_pct": 3.9910061832490262,
+      "current_value": 554.3189057522954,
+      "unrealized_pnl": 20.985572418961965,
+      "unrealized_pnl_pct": 3.934794828555372,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is overvaluing the Philadelphia 76ers due to the 'LeBron effect' news cycle. Historically, NBA championship odds for teams with new high-profile acquisitions often suffe",
@@ -284,12 +284,12 @@
       "url": "https://polymarket.com/market/epl-ips-che-2026-12-30-exact-score-any-other",
       "outcome": "No",
       "entry_price": 0.9045,
-      "current_price": 0.808,
+      "current_price": 0.8455,
       "shares": 2211.166390270868,
       "invested_usd": 2000.0,
-      "current_value": 1786.6224433388613,
-      "unrealized_pnl": -213.37755666113867,
-      "unrealized_pnl_pct": -10.668877833056928,
+      "current_value": 1869.5411829740187,
+      "unrealized_pnl": -130.45881702598126,
+      "unrealized_pnl_pct": -6.5229408512990545,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "In 'Exact Score' markets, the 'Any Other Score' outcome acts as a catch-all for all scorelines not explicitly listed (typically high-scoring draws or lopsided results). Historicall",
@@ -325,31 +325,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-29T00:39:26.790533+00:00"
-    },
-    "8133107": {
-      "market_id": "8133107",
-      "question": "Kyshawn George: Rebounds O/U 4.5",
-      "event_title": "Wizards vs. Raptors",
-      "slug": "nba-was-tor-2026-12-30-rebounds-kyshawn-george-4pt5",
-      "url": "https://polymarket.com/market/nba-was-tor-2026-12-30-rebounds-kyshawn-george-4pt5",
-      "outcome": "Yes",
-      "entry_price": 0.13,
-      "current_price": 0.13,
-      "shares": 15384.615384615385,
-      "invested_usd": 2000.0,
-      "current_value": 2000.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pnl_pct": 0.0,
-      "catalyst": {
-        "category": "Anomalía: Information Lag",
-        "headline": "The market is pricing Kyshawn George at a 13% implied probability (YES) for >4.5 rebounds. Historical data for a high-usage wing player like George, who averages significant minute",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 7
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-30T20:30:39.064971+00:00"
     }
   },
   "closed_trades": [
@@ -4826,10 +4801,41 @@
       "realized_pnl_pct": 23.076923076923066,
       "close_reason": "🎯 TAKE PROFIT (+23.1%)",
       "closed_at": "2026-12-30T20:41:21.443580+00:00"
+    },
+    {
+      "market_id": "8133107",
+      "question": "Kyshawn George: Rebounds O/U 4.5",
+      "event_title": "Wizards vs. Raptors",
+      "slug": "nba-was-tor-2026-12-30-rebounds-kyshawn-george-4pt5",
+      "url": "https://polymarket.com/market/nba-was-tor-2026-12-30-rebounds-kyshawn-george-4pt5",
+      "outcome": "Yes",
+      "entry_price": 0.13,
+      "current_price": 0.247,
+      "shares": 15384.615384615385,
+      "invested_usd": 2000.0,
+      "current_value": 3800.0,
+      "unrealized_pnl": 1800.0,
+      "unrealized_pnl_pct": 89.99999999999999,
+      "catalyst": {
+        "category": "Anomalía: Information Lag",
+        "headline": "The market is pricing Kyshawn George at a 13% implied probability (YES) for >4.5 rebounds. Historical data for a high-usage wing player like George, who averages significant minute",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 7
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-30T20:30:39.064971+00:00",
+      "exit_price": 0.247,
+      "final_value": 3800.0,
+      "realized_pnl": 1800.0,
+      "realized_pnl_pct": 89.99999999999999,
+      "close_reason": "🎯 TAKE PROFIT (+90.0%)",
+      "closed_at": "2026-12-30T21:15:15.408430+00:00"
     }
   ],
-  "total_realized_pnl": 3397.2785176833186,
-  "win_count": 82,
+  "total_realized_pnl": 5197.278517683319,
+  "win_count": 83,
   "loss_count": 64,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
