@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 11507.34226082498,
+  "cash_usdc": 12828.554382037102,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -109,12 +109,12 @@
       "url": "https://polymarket.com/market/will-philadelphia-76ers-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.8895,
-      "current_price": 0.925,
+      "current_price": 0.924,
       "shares": 599.5877833989134,
       "invested_usd": 533.3333333333335,
-      "current_value": 554.6186996439949,
-      "unrealized_pnl": 21.285366310661402,
-      "unrealized_pnl_pct": 3.9910061832490262,
+      "current_value": 554.019111860596,
+      "unrealized_pnl": 20.685778527262528,
+      "unrealized_pnl_pct": 3.8785834738617297,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is overvaluing the Philadelphia 76ers due to the 'LeBron effect' news cycle. Historically, NBA championship odds for teams with new high-profile acquisitions often suffe",
@@ -226,31 +226,6 @@
       "target_exit_date": null,
       "opened_at": "2026-11-15T05:15:25.922736+00:00"
     },
-    "4411586": {
-      "market_id": "4411586",
-      "question": "Will Flamengo win the 2027 Copa Libertadores?",
-      "event_title": "Copa Libertadores 2027 Winner",
-      "slug": "will-flamengo-win-the-2027-copa-libertadores",
-      "url": "https://polymarket.com/market/will-flamengo-win-the-2027-copa-libertadores",
-      "outcome": "No",
-      "entry_price": 0.825,
-      "current_price": 0.825,
-      "shares": 2424.2424242424245,
-      "invested_usd": 2000.0,
-      "current_value": 2000.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pnl_pct": 0.0,
-      "catalyst": {
-        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
-        "headline": "The market price of 0.175 (17.5%) for a single team to win a tournament with 35+ qualified clubs is statistically inflated. In a knockout format, even the strongest favorites rarel",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 9
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-18T00:14:56.914764+00:00"
-    },
     "4411588": {
       "market_id": "4411588",
       "question": "Will Palmeiras win the 2027 Copa Libertadores?",
@@ -284,12 +259,12 @@
       "url": "https://polymarket.com/market/epl-ips-che-2026-12-30-exact-score-any-other",
       "outcome": "No",
       "entry_price": 0.9045,
-      "current_price": 0.852,
+      "current_price": 0.8545,
       "shares": 2211.166390270868,
       "invested_usd": 2000.0,
-      "current_value": 1883.9137645107794,
-      "unrealized_pnl": -116.0862354892206,
-      "unrealized_pnl_pct": -5.804311774461027,
+      "current_value": 1889.4416804864566,
+      "unrealized_pnl": -110.55831951354344,
+      "unrealized_pnl_pct": -5.527915975677162,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "In 'Exact Score' markets, the 'Any Other Score' outcome acts as a catch-all for all scorelines not explicitly listed (typically high-scoring draws or lopsided results). Historicall",
@@ -4832,10 +4807,41 @@
       "realized_pnl_pct": 89.99999999999999,
       "close_reason": "🎯 TAKE PROFIT (+90.0%)",
       "closed_at": "2026-12-30T21:15:15.408430+00:00"
+    },
+    {
+      "market_id": "4411586",
+      "question": "Will Flamengo win the 2027 Copa Libertadores?",
+      "event_title": "Copa Libertadores 2027 Winner",
+      "slug": "will-flamengo-win-the-2027-copa-libertadores",
+      "url": "https://polymarket.com/market/will-flamengo-win-the-2027-copa-libertadores",
+      "outcome": "No",
+      "entry_price": 0.825,
+      "current_price": 0.545,
+      "shares": 2424.2424242424245,
+      "invested_usd": 2000.0,
+      "current_value": 1321.2121212121215,
+      "unrealized_pnl": -678.7878787878785,
+      "unrealized_pnl_pct": -33.93939393939393,
+      "catalyst": {
+        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
+        "headline": "The market price of 0.175 (17.5%) for a single team to win a tournament with 35+ qualified clubs is statistically inflated. In a knockout format, even the strongest favorites rarel",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 9
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-18T00:14:56.914764+00:00",
+      "exit_price": 0.545,
+      "final_value": 1321.2121212121215,
+      "realized_pnl": -678.7878787878785,
+      "realized_pnl_pct": -33.93939393939393,
+      "close_reason": "🛑 STOP LOSS (-33.9%)",
+      "closed_at": "2026-12-30T21:37:02.562747+00:00"
     }
   ],
-  "total_realized_pnl": 5197.278517683319,
+  "total_realized_pnl": 4518.4906388954405,
   "win_count": 83,
-  "loss_count": 64,
+  "loss_count": 65,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
