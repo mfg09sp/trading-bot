@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 10628.01916262277,
+  "cash_usdc": 12101.703373149085,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -109,12 +109,12 @@
       "url": "https://polymarket.com/market/will-philadelphia-76ers-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.8895,
-      "current_price": 0.9235,
+      "current_price": 0.923,
       "shares": 599.5877833989134,
       "invested_usd": 533.3333333333335,
-      "current_value": 553.7193179688966,
-      "unrealized_pnl": 20.38598463556309,
-      "unrealized_pnl_pct": 3.8223721191680755,
+      "current_value": 553.4195240771971,
+      "unrealized_pnl": 20.086190743863654,
+      "unrealized_pnl_pct": 3.7661607644744333,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is overvaluing the Philadelphia 76ers due to the 'LeBron effect' news cycle. Historically, NBA championship odds for teams with new high-profile acquisitions often suffe",
@@ -300,31 +300,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-30T23:07:15.922767+00:00"
-    },
-    "8142477": {
-      "market_id": "8142477",
-      "question": "AJ Dybantsa: Points O/U 20.5",
-      "event_title": "Wizards vs. Raptors",
-      "slug": "nba-was-tor-2026-12-30-points-aj-dybantsa-20pt5",
-      "url": "https://polymarket.com/market/nba-was-tor-2026-12-30-points-aj-dybantsa-20pt5",
-      "outcome": "No",
-      "entry_price": 0.76,
-      "current_price": 0.75,
-      "shares": 2631.578947368421,
-      "invested_usd": 2000.0,
-      "current_value": 1973.6842105263156,
-      "unrealized_pnl": -26.31578947368439,
-      "unrealized_pnl_pct": -1.3157894736842117,
-      "catalyst": {
-        "category": "Anomalía: Information Lag",
-        "headline": "The market is currently pricing AJ Dybantsa at a 24% probability to exceed 20.5 points. Recent performance data shows a clear downward trend: he scored 12 points in his last two ou",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 8
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-30T23:52:53.175511+00:00"
     }
   },
   "closed_trades": [
@@ -4925,10 +4900,41 @@
       "realized_pnl_pct": -20.529801324503314,
       "close_reason": "🛑 STOP LOSS (-20.5%)",
       "closed_at": "2026-12-30T23:40:14.082417+00:00"
+    },
+    {
+      "market_id": "8142477",
+      "question": "AJ Dybantsa: Points O/U 20.5",
+      "event_title": "Wizards vs. Raptors",
+      "slug": "nba-was-tor-2026-12-30-points-aj-dybantsa-20pt5",
+      "url": "https://polymarket.com/market/nba-was-tor-2026-12-30-points-aj-dybantsa-20pt5",
+      "outcome": "No",
+      "entry_price": 0.76,
+      "current_price": 0.56,
+      "shares": 2631.578947368421,
+      "invested_usd": 2000.0,
+      "current_value": 1473.6842105263158,
+      "unrealized_pnl": -526.3157894736842,
+      "unrealized_pnl_pct": -26.315789473684205,
+      "catalyst": {
+        "category": "Anomalía: Information Lag",
+        "headline": "The market is currently pricing AJ Dybantsa at a 24% probability to exceed 20.5 points. Recent performance data shows a clear downward trend: he scored 12 points in his last two ou",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-30T23:52:53.175511+00:00",
+      "exit_price": 0.56,
+      "final_value": 1473.6842105263158,
+      "realized_pnl": -526.3157894736842,
+      "realized_pnl_pct": -26.315789473684205,
+      "close_reason": "🛑 STOP LOSS (-26.3%)",
+      "closed_at": "2026-12-31T00:15:03.174489+00:00"
     }
   ],
-  "total_realized_pnl": 4317.955419481107,
+  "total_realized_pnl": 3791.639630007423,
   "win_count": 84,
-  "loss_count": 66,
+  "loss_count": 67,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
