@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 9784.256564638446,
+  "cash_usdc": 7784.256564638446,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -259,12 +259,12 @@
       "url": "https://polymarket.com/market/lal-bet-ala-2027-01-04-exact-score-any-other",
       "outcome": "No",
       "entry_price": 0.915,
-      "current_price": 0.925,
+      "current_price": 0.93,
       "shares": 2185.7923497267757,
       "invested_usd": 2000.0,
-      "current_value": 2021.8579234972676,
-      "unrealized_pnl": 21.85792349726762,
-      "unrealized_pnl_pct": 1.0928961748633887,
+      "current_value": 2032.7868852459014,
+      "unrealized_pnl": 32.78688524590143,
+      "unrealized_pnl_pct": 1.6393442622950833,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market 'Any Other Score' represents a catch-all for rare, high-scoring, or non-standard outcomes in a football match. Historically, the probability of a match ending in a score",
@@ -350,6 +350,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-31T10:32:53.485554+00:00"
+    },
+    "8078459": {
+      "market_id": "8078459",
+      "question": "Exact Score: Al Ittihad Saudi Club 1 - 1 Al Taawoun Saudi Club?",
+      "event_title": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club - Exact Score",
+      "slug": "spl-ith-taa-2026-12-31-exact-score-1-1",
+      "url": "https://polymarket.com/market/spl-ith-taa-2026-12-31-exact-score-1-1",
+      "outcome": "No",
+      "entry_price": 0.895,
+      "current_price": 0.895,
+      "shares": 2234.63687150838,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
+        "headline": "The market price of 0.105 for a specific 1-1 scoreline implies a probability of 10.5%. In the Saudi Pro League, the historical frequency of a 1-1 draw is typically between 7% and 9",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-31T17:50:49.695084+00:00"
     }
   },
   "closed_trades": [
