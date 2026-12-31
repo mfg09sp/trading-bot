@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 10101.703373149085,
+  "cash_usdc": 11741.703373149085,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -284,12 +284,12 @@
       "url": "https://polymarket.com/market/epl-lee-mac-2027-01-06-exact-score-any-other",
       "outcome": "No",
       "entry_price": 0.88,
-      "current_price": 0.89,
+      "current_price": 0.895,
       "shares": 2272.7272727272725,
       "invested_usd": 2000.0,
-      "current_value": 2022.7272727272725,
-      "unrealized_pnl": 22.72727272727252,
-      "unrealized_pnl_pct": 1.1363636363636374,
+      "current_value": 2034.090909090909,
+      "unrealized_pnl": 34.09090909090901,
+      "unrealized_pnl_pct": 1.7045454545454561,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The 'Any Other Score' market in football typically covers rare, high-scoring draws (e.g., 3-3, 4-4) or extreme blowout wins (e.g., 5-0, 6-1). Historical data for Premier League mat",
@@ -300,31 +300,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-30T23:07:15.922767+00:00"
-    },
-    "8133083": {
-      "market_id": "8133083",
-      "question": "AJ Dybantsa: Points O/U 19.5",
-      "event_title": "Wizards vs. Raptors",
-      "slug": "nba-was-tor-2026-12-30-points-aj-dybantsa-19pt5",
-      "url": "https://polymarket.com/market/nba-was-tor-2026-12-30-points-aj-dybantsa-19pt5",
-      "outcome": "No",
-      "entry_price": 0.75,
-      "current_price": 0.64,
-      "shares": 2666.6666666666665,
-      "invested_usd": 2000.0,
-      "current_value": 1706.6666666666665,
-      "unrealized_pnl": -293.3333333333335,
-      "unrealized_pnl_pct": -14.666666666666664,
-      "catalyst": {
-        "category": "Anomalía: Information Lag",
-        "headline": "The market is currently pricing the 'YES' outcome at 25% (implied probability). However, recent performance data shows AJ Dybantsa has regressed, scoring only 12 points in his most",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 8
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-31T00:37:09.343298+00:00"
     }
   },
   "closed_trades": [
@@ -4956,10 +4931,41 @@
       "realized_pnl_pct": -26.315789473684205,
       "close_reason": "🛑 STOP LOSS (-26.3%)",
       "closed_at": "2026-12-31T00:15:03.174489+00:00"
+    },
+    {
+      "market_id": "8133083",
+      "question": "AJ Dybantsa: Points O/U 19.5",
+      "event_title": "Wizards vs. Raptors",
+      "slug": "nba-was-tor-2026-12-30-points-aj-dybantsa-19pt5",
+      "url": "https://polymarket.com/market/nba-was-tor-2026-12-30-points-aj-dybantsa-19pt5",
+      "outcome": "No",
+      "entry_price": 0.75,
+      "current_price": 0.615,
+      "shares": 2666.6666666666665,
+      "invested_usd": 2000.0,
+      "current_value": 1639.9999999999998,
+      "unrealized_pnl": -360.0000000000002,
+      "unrealized_pnl_pct": -18.000000000000004,
+      "catalyst": {
+        "category": "Anomalía: Information Lag",
+        "headline": "The market is currently pricing the 'YES' outcome at 25% (implied probability). However, recent performance data shows AJ Dybantsa has regressed, scoring only 12 points in his most",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-31T00:37:09.343298+00:00",
+      "exit_price": 0.615,
+      "final_value": 1639.9999999999998,
+      "realized_pnl": -360.0000000000002,
+      "realized_pnl_pct": -18.000000000000004,
+      "close_reason": "🛑 STOP LOSS (-18.0%)",
+      "closed_at": "2026-12-31T00:59:33.014266+00:00"
     }
   ],
-  "total_realized_pnl": 3791.639630007423,
+  "total_realized_pnl": 3431.639630007423,
   "win_count": 84,
-  "loss_count": 67,
+  "loss_count": 68,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
