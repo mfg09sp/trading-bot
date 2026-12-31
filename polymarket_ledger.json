@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 13784.256564638446,
+  "cash_usdc": 9784.256564638446,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -300,6 +300,56 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-30T23:07:15.922767+00:00"
+    },
+    "2849011": {
+      "market_id": "2849011",
+      "question": "Will Bayer Leverkusen be the 2026-27 Bundesliga champion?",
+      "event_title": "Bundesliga: 2027 Champion",
+      "slug": "will-bayer-leverkusen-be-the-2026-27-bundesliga-champion-20260708164840306",
+      "url": "https://polymarket.com/market/will-bayer-leverkusen-be-the-2026-27-bundesliga-champion-20260708164840306",
+      "outcome": "No",
+      "entry_price": 0.776,
+      "current_price": 0.776,
+      "shares": 2577.319587628866,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Base Rate Mispricing",
+        "headline": "El mercado asigna a Bayer Leverkusen un 22.4% de probabilidad implícita para coronarse campeón de la Bundesliga 2026-27, lo que refleja un claro sesgo de reciente éxito y sobrevalo",
+        "source": "Google gemini-3.5-flash",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-31T10:31:46.331267+00:00"
+    },
+    "2849009": {
+      "market_id": "2849009",
+      "question": "Will Bayern Munich be the 2026-27 Bundesliga champion?",
+      "event_title": "Bundesliga: 2027 Champion",
+      "slug": "will-bayern-munich-be-the-2026-27-bundesliga-champion-20260708164840304",
+      "url": "https://polymarket.com/market/will-bayern-munich-be-the-2026-27-bundesliga-champion-20260708164840304",
+      "outcome": "No",
+      "entry_price": 0.345,
+      "current_price": 0.345,
+      "shares": 5797.101449275363,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
+        "headline": "The market is suffering from a classic '1X2 Sports Trap' bias. Retail participants are pricing Bayern Munich as a binary outcome (Win/Loss), ignoring the inherent 3-way nature of l",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-31T10:32:53.485554+00:00"
     }
   },
   "closed_trades": [
