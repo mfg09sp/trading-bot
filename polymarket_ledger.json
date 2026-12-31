@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 7519.150817301474,
+  "cash_usdc": 7066.769864920521,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -259,12 +259,12 @@
       "url": "https://polymarket.com/market/lal-bet-ala-2027-01-04-exact-score-any-other",
       "outcome": "No",
       "entry_price": 0.915,
-      "current_price": 0.93,
+      "current_price": 0.925,
       "shares": 2185.7923497267757,
       "invested_usd": 2000.0,
-      "current_value": 2032.7868852459014,
-      "unrealized_pnl": 32.78688524590143,
-      "unrealized_pnl_pct": 1.6393442622950833,
+      "current_value": 2021.8579234972676,
+      "unrealized_pnl": 21.85792349726762,
+      "unrealized_pnl_pct": 1.0928961748633887,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market 'Any Other Score' represents a catch-all for rare, high-scoring, or non-standard outcomes in a football match. Historically, the probability of a match ending in a score",
@@ -351,30 +351,30 @@
       "target_exit_date": null,
       "opened_at": "2026-12-31T10:32:53.485554+00:00"
     },
-    "8152679": {
-      "market_id": "8152679",
-      "question": "Walker Kessler: Points O/U 11.5",
+    "8152808": {
+      "market_id": "8152808",
+      "question": "Zion Williamson: Rebounds O/U 3.5",
       "event_title": "Lakers vs. Pelicans",
-      "slug": "nba-lal-nop-2026-12-31-points-walker-kessler-11pt5",
-      "url": "https://polymarket.com/market/nba-lal-nop-2026-12-31-points-walker-kessler-11pt5",
+      "slug": "nba-lal-nop-2026-12-31-rebounds-zion-williamson-3pt5",
+      "url": "https://polymarket.com/market/nba-lal-nop-2026-12-31-rebounds-zion-williamson-3pt5",
       "outcome": "No",
-      "entry_price": 0.84,
-      "current_price": 0.735,
-      "shares": 2380.952380952381,
+      "entry_price": 0.32,
+      "current_price": 0.32,
+      "shares": 6250.0,
       "invested_usd": 2000.0,
-      "current_value": 1750.0000000000002,
-      "unrealized_pnl": -249.99999999999977,
-      "unrealized_pnl_pct": -12.499999999999998,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
       "catalyst": {
-        "category": "Anomalía: Base Rate Mispricing",
-        "headline": "Walker Kessler is a defensive-oriented center whose offensive production is highly volatile and dependent on put-backs and lobs. His recent performance shows a focus on rebounding ",
+        "category": "Anomalía: Information Lag",
+        "headline": "The market is overestimating Zion Williamson's rebounding output based on historical averages, ignoring recent performance trends. Zion's recent box scores (e.g., 17 points, high t",
         "source": "Google gemini-3.1-flash-lite",
         "score": 8
       },
       "no_stop_loss": false,
       "hold_until_resolution": false,
       "target_exit_date": null,
-      "opened_at": "2026-12-31T19:17:03.199512+00:00"
+      "opened_at": "2026-12-31T20:42:42.616753+00:00"
     }
   },
   "closed_trades": [
@@ -5130,10 +5130,41 @@
       "realized_pnl_pct": 13.0016958733748,
       "close_reason": "🏁 RESOLUCIÓN GANADA ($1.00)",
       "closed_at": "2026-12-31T19:05:51.569261+00:00"
+    },
+    {
+      "market_id": "8152679",
+      "question": "Walker Kessler: Points O/U 11.5",
+      "event_title": "Lakers vs. Pelicans",
+      "slug": "nba-lal-nop-2026-12-31-points-walker-kessler-11pt5",
+      "url": "https://polymarket.com/market/nba-lal-nop-2026-12-31-points-walker-kessler-11pt5",
+      "outcome": "No",
+      "entry_price": 0.84,
+      "current_price": 0.65,
+      "shares": 2380.952380952381,
+      "invested_usd": 2000.0,
+      "current_value": 1547.619047619048,
+      "unrealized_pnl": -452.38095238095207,
+      "unrealized_pnl_pct": -22.619047619047613,
+      "catalyst": {
+        "category": "Anomalía: Base Rate Mispricing",
+        "headline": "Walker Kessler is a defensive-oriented center whose offensive production is highly volatile and dependent on put-backs and lobs. His recent performance shows a focus on rebounding ",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-31T19:17:03.199512+00:00",
+      "exit_price": 0.65,
+      "final_value": 1547.619047619048,
+      "realized_pnl": -452.38095238095207,
+      "realized_pnl_pct": -22.619047619047613,
+      "close_reason": "🛑 STOP LOSS (-22.6%)",
+      "closed_at": "2026-12-31T20:42:32.989259+00:00"
     }
   ],
-  "total_realized_pnl": 5209.087074159812,
+  "total_realized_pnl": 4756.70612177886,
   "win_count": 86,
-  "loss_count": 69,
+  "loss_count": 70,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
