@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 9519.150817301474,
+  "cash_usdc": 7519.150817301474,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -350,6 +350,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-31T10:32:53.485554+00:00"
+    },
+    "8152679": {
+      "market_id": "8152679",
+      "question": "Walker Kessler: Points O/U 11.5",
+      "event_title": "Lakers vs. Pelicans",
+      "slug": "nba-lal-nop-2026-12-31-points-walker-kessler-11pt5",
+      "url": "https://polymarket.com/market/nba-lal-nop-2026-12-31-points-walker-kessler-11pt5",
+      "outcome": "No",
+      "entry_price": 0.84,
+      "current_price": 0.84,
+      "shares": 2380.952380952381,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Base Rate Mispricing",
+        "headline": "Walker Kessler is a defensive-oriented center whose offensive production is highly volatile and dependent on put-backs and lobs. His recent performance shows a focus on rebounding ",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-31T19:17:03.199512+00:00"
     }
   },
   "closed_trades": [
