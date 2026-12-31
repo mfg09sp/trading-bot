@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 7259.116899833978,
+  "cash_usdc": 9519.150817301474,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -350,31 +350,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-31T10:32:53.485554+00:00"
-    },
-    "8078462": {
-      "market_id": "8078462",
-      "question": "Exact Score: Al Ittihad Saudi Club 1 - 2 Al Taawoun Saudi Club?",
-      "event_title": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club - Exact Score",
-      "slug": "spl-ith-taa-2026-12-31-exact-score-1-2",
-      "url": "https://polymarket.com/market/spl-ith-taa-2026-12-31-exact-score-1-2",
-      "outcome": "No",
-      "entry_price": 0.8845,
-      "current_price": 0.92,
-      "shares": 2261.1644997173544,
-      "invested_usd": 2000.0,
-      "current_value": 2080.271339739966,
-      "unrealized_pnl": 80.27133973996615,
-      "unrealized_pnl_pct": 4.013566986998314,
-      "catalyst": {
-        "category": "Anomalía: Longshot Bias",
-        "headline": "The market price of 0.1155 (11.55%) for a specific exact score (1-2) in a Saudi Pro League match is significantly inflated due to the longshot bias. Historically, the probability o",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 8
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-31T18:33:50.501234+00:00"
     }
   },
   "closed_trades": [
@@ -5099,10 +5074,41 @@
       "realized_pnl_pct": -26.256983240223462,
       "close_reason": "🛑 STOP LOSS (-26.3%)",
       "closed_at": "2026-12-31T18:33:36.673934+00:00"
+    },
+    {
+      "market_id": "8078462",
+      "question": "Exact Score: Al Ittihad Saudi Club 1 - 2 Al Taawoun Saudi Club?",
+      "event_title": "Al Ittihad Saudi Club vs. Al Taawoun Saudi Club - Exact Score",
+      "slug": "spl-ith-taa-2026-12-31-exact-score-1-2",
+      "url": "https://polymarket.com/market/spl-ith-taa-2026-12-31-exact-score-1-2",
+      "outcome": "No",
+      "entry_price": 0.8845,
+      "current_price": 0.9995,
+      "shares": 2261.1644997173544,
+      "invested_usd": 2000.0,
+      "current_value": 2260.033917467496,
+      "unrealized_pnl": 260.03391746749594,
+      "unrealized_pnl_pct": 13.0016958733748,
+      "catalyst": {
+        "category": "Anomalía: Longshot Bias",
+        "headline": "The market price of 0.1155 (11.55%) for a specific exact score (1-2) in a Saudi Pro League match is significantly inflated due to the longshot bias. Historically, the probability o",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-31T18:33:50.501234+00:00",
+      "exit_price": 0.9995,
+      "final_value": 2260.033917467496,
+      "realized_pnl": 260.03391746749594,
+      "realized_pnl_pct": 13.0016958733748,
+      "close_reason": "🏁 RESOLUCIÓN GANADA ($1.00)",
+      "closed_at": "2026-12-31T19:05:51.569261+00:00"
     }
   ],
-  "total_realized_pnl": 4949.0531566923155,
-  "win_count": 85,
+  "total_realized_pnl": 5209.087074159812,
+  "win_count": 86,
   "loss_count": 69,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
