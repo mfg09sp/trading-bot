@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 6723.019864920521,
+  "cash_usdc": 6223.019864920521,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -351,30 +351,30 @@
       "target_exit_date": null,
       "opened_at": "2026-12-31T10:32:53.485554+00:00"
     },
-    "8152807": {
-      "market_id": "8152807",
-      "question": "Zion Williamson: Rebounds O/U 1.5",
+    "8152827": {
+      "market_id": "8152827",
+      "question": "Zion Williamson: Assists O/U 1.5",
       "event_title": "Lakers vs. Pelicans",
-      "slug": "nba-lal-nop-2026-12-31-rebounds-zion-williamson-1pt5",
-      "url": "https://polymarket.com/market/nba-lal-nop-2026-12-31-rebounds-zion-williamson-1pt5",
+      "slug": "nba-lal-nop-2026-12-31-assists-zion-williamson-1pt5",
+      "url": "https://polymarket.com/market/nba-lal-nop-2026-12-31-assists-zion-williamson-1pt5",
       "outcome": "No",
-      "entry_price": 0.38,
-      "current_price": 0.38,
-      "shares": 5263.157894736842,
+      "entry_price": 0.19,
+      "current_price": 0.19,
+      "shares": 10526.315789473683,
       "invested_usd": 2000.0,
       "current_value": 2000.0,
       "unrealized_pnl": 0.0,
       "unrealized_pnl_pct": 0.0,
       "catalyst": {
         "category": "Anomalía: Base Rate Mispricing",
-        "headline": "Zion Williamson's rebounding floor is historically high, but the market is overestimating the probability of him clearing 1.5 rebounds given his recent performance volatility and t",
+        "headline": "Zion Williamson's career average for assists is approximately 3.5, but his usage rate and playmaking role fluctuate significantly. The market price of 0.81 (81% implied probability",
         "source": "Google gemini-3.1-flash-lite",
         "score": 8
       },
       "no_stop_loss": false,
       "hold_until_resolution": false,
       "target_exit_date": null,
-      "opened_at": "2026-12-31T21:26:57.390254+00:00"
+      "opened_at": "2026-12-31T21:37:44.938849+00:00"
     }
   },
   "closed_trades": [
@@ -5192,10 +5192,41 @@
       "realized_pnl_pct": -17.187499999999996,
       "close_reason": "🛑 STOP LOSS (-17.2%)",
       "closed_at": "2026-12-31T21:26:45.390951+00:00"
+    },
+    {
+      "market_id": "8152807",
+      "question": "Zion Williamson: Rebounds O/U 1.5",
+      "event_title": "Lakers vs. Pelicans",
+      "slug": "nba-lal-nop-2026-12-31-rebounds-zion-williamson-1pt5",
+      "url": "https://polymarket.com/market/nba-lal-nop-2026-12-31-rebounds-zion-williamson-1pt5",
+      "outcome": "No",
+      "entry_price": 0.38,
+      "current_price": 0.285,
+      "shares": 5263.157894736842,
+      "invested_usd": 2000.0,
+      "current_value": 1499.9999999999998,
+      "unrealized_pnl": -500.0000000000002,
+      "unrealized_pnl_pct": -25.000000000000007,
+      "catalyst": {
+        "category": "Anomalía: Base Rate Mispricing",
+        "headline": "Zion Williamson's rebounding floor is historically high, but the market is overestimating the probability of him clearing 1.5 rebounds given his recent performance volatility and t",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-31T21:26:57.390254+00:00",
+      "exit_price": 0.285,
+      "final_value": 1499.9999999999998,
+      "realized_pnl": -500.0000000000002,
+      "realized_pnl_pct": -25.000000000000007,
+      "close_reason": "🛑 STOP LOSS (-25.0%)",
+      "closed_at": "2026-12-31T21:37:27.757950+00:00"
     }
   ],
-  "total_realized_pnl": 4412.95612177886,
+  "total_realized_pnl": 3912.9561217788596,
   "win_count": 86,
-  "loss_count": 71,
+  "loss_count": 72,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
