@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 9741.703373149085,
+  "cash_usdc": 13784.256564638446,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -9,12 +9,12 @@
       "url": "https://polymarket.com/market/will-manchester-city-win-the-2026-27-uefa-champions-league-championship-20260701202025553",
       "outcome": "No",
       "entry_price": 0.945,
-      "current_price": 0.947,
+      "current_price": 0.9465,
       "shares": 1717.0388665223154,
       "invested_usd": 1622.601728863588,
-      "current_value": 1626.0358065966327,
-      "unrealized_pnl": 3.43407773304466,
-      "unrealized_pnl_pct": 0.21164021164021182,
+      "current_value": 1625.1772871633716,
+      "unrealized_pnl": 2.5755582997835518,
+      "unrealized_pnl_pct": 0.15873015873016477,
       "catalyst": {
         "category": "Análisis Gemini",
         "headline": "The market is currently pricing Manchester City at 5.5% probability. However, the confluence of severe financial breach findings by the Premier League and subsequent 'fresh blows' ",
@@ -300,31 +300,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-30T23:07:15.922767+00:00"
-    },
-    "8136198": {
-      "market_id": "8136198",
-      "question": "Jaxson Hayes: Blocks O/U 0.5",
-      "event_title": "Knicks vs. Jazz",
-      "slug": "nba-nyk-uta-2026-12-30-blocks-jaxson-hayes-0pt5",
-      "url": "https://polymarket.com/market/nba-nyk-uta-2026-12-30-blocks-jaxson-hayes-0pt5",
-      "outcome": "Yes",
-      "entry_price": 0.235,
-      "current_price": 0.235,
-      "shares": 8510.638297872341,
-      "invested_usd": 2000.0,
-      "current_value": 2000.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pnl_pct": 0.0,
-      "catalyst": {
-        "category": "Anomalía: Information Lag",
-        "headline": "The market is significantly underpricing the 'YES' outcome. Jaxson Hayes has demonstrated recent defensive volatility and production, specifically recording three blocks in a recen",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 8
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2026-12-31T01:47:31.051805+00:00"
     }
   },
   "closed_trades": [
@@ -4987,10 +4962,41 @@
       "realized_pnl_pct": -18.000000000000004,
       "close_reason": "🛑 STOP LOSS (-18.0%)",
       "closed_at": "2026-12-31T00:59:33.014266+00:00"
+    },
+    {
+      "market_id": "8136198",
+      "question": "Jaxson Hayes: Blocks O/U 0.5",
+      "event_title": "Knicks vs. Jazz",
+      "slug": "nba-nyk-uta-2026-12-30-blocks-jaxson-hayes-0pt5",
+      "url": "https://polymarket.com/market/nba-nyk-uta-2026-12-30-blocks-jaxson-hayes-0pt5",
+      "outcome": "Yes",
+      "entry_price": 0.235,
+      "current_price": 0.475,
+      "shares": 8510.638297872341,
+      "invested_usd": 2000.0,
+      "current_value": 4042.553191489362,
+      "unrealized_pnl": 2042.5531914893618,
+      "unrealized_pnl_pct": 102.12765957446808,
+      "catalyst": {
+        "category": "Anomalía: Information Lag",
+        "headline": "The market is significantly underpricing the 'YES' outcome. Jaxson Hayes has demonstrated recent defensive volatility and production, specifically recording three blocks in a recen",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-31T01:47:31.051805+00:00",
+      "exit_price": 0.475,
+      "final_value": 4042.553191489362,
+      "realized_pnl": 2042.5531914893618,
+      "realized_pnl_pct": 102.12765957446808,
+      "close_reason": "🎯 TAKE PROFIT (+102.1%)",
+      "closed_at": "2026-12-31T02:09:15.680669+00:00"
     }
   ],
-  "total_realized_pnl": 3431.639630007423,
-  "win_count": 84,
+  "total_realized_pnl": 5474.192821496785,
+  "win_count": 85,
   "loss_count": 68,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
