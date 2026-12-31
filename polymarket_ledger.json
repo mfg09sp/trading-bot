@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 7066.769864920521,
+  "cash_usdc": 6723.019864920521,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -259,12 +259,12 @@
       "url": "https://polymarket.com/market/lal-bet-ala-2027-01-04-exact-score-any-other",
       "outcome": "No",
       "entry_price": 0.915,
-      "current_price": 0.93,
+      "current_price": 0.935,
       "shares": 2185.7923497267757,
       "invested_usd": 2000.0,
-      "current_value": 2032.7868852459014,
-      "unrealized_pnl": 32.78688524590143,
-      "unrealized_pnl_pct": 1.6393442622950833,
+      "current_value": 2043.7158469945355,
+      "unrealized_pnl": 43.71584699453547,
+      "unrealized_pnl_pct": 2.1857923497267775,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market 'Any Other Score' represents a catch-all for rare, high-scoring, or non-standard outcomes in a football match. Historically, the probability of a match ending in a score",
@@ -351,30 +351,30 @@
       "target_exit_date": null,
       "opened_at": "2026-12-31T10:32:53.485554+00:00"
     },
-    "8152808": {
-      "market_id": "8152808",
-      "question": "Zion Williamson: Rebounds O/U 3.5",
+    "8152807": {
+      "market_id": "8152807",
+      "question": "Zion Williamson: Rebounds O/U 1.5",
       "event_title": "Lakers vs. Pelicans",
-      "slug": "nba-lal-nop-2026-12-31-rebounds-zion-williamson-3pt5",
-      "url": "https://polymarket.com/market/nba-lal-nop-2026-12-31-rebounds-zion-williamson-3pt5",
+      "slug": "nba-lal-nop-2026-12-31-rebounds-zion-williamson-1pt5",
+      "url": "https://polymarket.com/market/nba-lal-nop-2026-12-31-rebounds-zion-williamson-1pt5",
       "outcome": "No",
-      "entry_price": 0.32,
-      "current_price": 0.305,
-      "shares": 6250.0,
+      "entry_price": 0.38,
+      "current_price": 0.38,
+      "shares": 5263.157894736842,
       "invested_usd": 2000.0,
-      "current_value": 1906.25,
-      "unrealized_pnl": -93.75,
-      "unrealized_pnl_pct": -4.687500000000004,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
       "catalyst": {
-        "category": "Anomalía: Information Lag",
-        "headline": "The market is overestimating Zion Williamson's rebounding output based on historical averages, ignoring recent performance trends. Zion's recent box scores (e.g., 17 points, high t",
+        "category": "Anomalía: Base Rate Mispricing",
+        "headline": "Zion Williamson's rebounding floor is historically high, but the market is overestimating the probability of him clearing 1.5 rebounds given his recent performance volatility and t",
         "source": "Google gemini-3.1-flash-lite",
         "score": 8
       },
       "no_stop_loss": false,
       "hold_until_resolution": false,
       "target_exit_date": null,
-      "opened_at": "2026-12-31T20:42:42.616753+00:00"
+      "opened_at": "2026-12-31T21:26:57.390254+00:00"
     }
   },
   "closed_trades": [
@@ -5161,10 +5161,41 @@
       "realized_pnl_pct": -22.619047619047613,
       "close_reason": "🛑 STOP LOSS (-22.6%)",
       "closed_at": "2026-12-31T20:42:32.989259+00:00"
+    },
+    {
+      "market_id": "8152808",
+      "question": "Zion Williamson: Rebounds O/U 3.5",
+      "event_title": "Lakers vs. Pelicans",
+      "slug": "nba-lal-nop-2026-12-31-rebounds-zion-williamson-3pt5",
+      "url": "https://polymarket.com/market/nba-lal-nop-2026-12-31-rebounds-zion-williamson-3pt5",
+      "outcome": "No",
+      "entry_price": 0.32,
+      "current_price": 0.265,
+      "shares": 6250.0,
+      "invested_usd": 2000.0,
+      "current_value": 1656.25,
+      "unrealized_pnl": -343.75,
+      "unrealized_pnl_pct": -17.187499999999996,
+      "catalyst": {
+        "category": "Anomalía: Information Lag",
+        "headline": "The market is overestimating Zion Williamson's rebounding output based on historical averages, ignoring recent performance trends. Zion's recent box scores (e.g., 17 points, high t",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-31T20:42:42.616753+00:00",
+      "exit_price": 0.265,
+      "final_value": 1656.25,
+      "realized_pnl": -343.75,
+      "realized_pnl_pct": -17.187499999999996,
+      "close_reason": "🛑 STOP LOSS (-17.2%)",
+      "closed_at": "2026-12-31T21:26:45.390951+00:00"
     }
   ],
-  "total_realized_pnl": 4756.70612177886,
+  "total_realized_pnl": 4412.95612177886,
   "win_count": 86,
-  "loss_count": 70,
+  "loss_count": 71,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
