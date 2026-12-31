@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 11741.703373149085,
+  "cash_usdc": 9741.703373149085,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -300,6 +300,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-30T23:07:15.922767+00:00"
+    },
+    "8136198": {
+      "market_id": "8136198",
+      "question": "Jaxson Hayes: Blocks O/U 0.5",
+      "event_title": "Knicks vs. Jazz",
+      "slug": "nba-nyk-uta-2026-12-30-blocks-jaxson-hayes-0pt5",
+      "url": "https://polymarket.com/market/nba-nyk-uta-2026-12-30-blocks-jaxson-hayes-0pt5",
+      "outcome": "Yes",
+      "entry_price": 0.235,
+      "current_price": 0.235,
+      "shares": 8510.638297872341,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Information Lag",
+        "headline": "The market is significantly underpricing the 'YES' outcome. Jaxson Hayes has demonstrated recent defensive volatility and production, specifically recording three blocks in a recen",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2026-12-31T01:47:31.051805+00:00"
     }
   },
   "closed_trades": [
