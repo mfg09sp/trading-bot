@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 10036.059927764198,
+  "cash_usdc": 8036.059927764198,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -350,6 +350,31 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-31T10:32:53.485554+00:00"
+    },
+    "8169458": {
+      "market_id": "8169458",
+      "question": "Darius Garland: Points O/U 9.5",
+      "event_title": "Clippers vs. Raptors",
+      "slug": "nba-lac-tor-2027-01-01-points-darius-garland-9pt5",
+      "url": "https://polymarket.com/market/nba-lac-tor-2027-01-01-points-darius-garland-9pt5",
+      "outcome": "No",
+      "entry_price": 0.175,
+      "current_price": 0.175,
+      "shares": 11428.57142857143,
+      "invested_usd": 2000.0,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
+      "catalyst": {
+        "category": "Anomalía: Information Lag",
+        "headline": "The market is currently pricing a 17.5% probability for 'YES' despite official confirmation from CBS Sports that Darius Garland will not play in the game. According to the market r",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 10
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2027-01-01T18:26:41.585440+00:00"
     }
   },
   "closed_trades": [
