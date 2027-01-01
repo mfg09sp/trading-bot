@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 7170.388285973153,
+  "cash_usdc": 10036.059927764198,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -350,31 +350,6 @@
       "hold_until_resolution": false,
       "target_exit_date": null,
       "opened_at": "2026-12-31T10:32:53.485554+00:00"
-    },
-    "8152707": {
-      "market_id": "8152707",
-      "question": "Walker Kessler: Assists O/U 1.5",
-      "event_title": "Lakers vs. Pelicans",
-      "slug": "nba-lal-nop-2026-12-31-assists-walker-kessler-1pt5",
-      "url": "https://polymarket.com/market/nba-lal-nop-2026-12-31-assists-walker-kessler-1pt5",
-      "outcome": "No",
-      "entry_price": 0.335,
-      "current_price": 0.315,
-      "shares": 5970.149253731343,
-      "invested_usd": 2000.0,
-      "current_value": 1880.5970149253733,
-      "unrealized_pnl": -119.40298507462671,
-      "unrealized_pnl_pct": -5.970149253731348,
-      "catalyst": {
-        "category": "Anomalía: Base Rate Mispricing",
-        "headline": "Walker Kessler is a traditional rim-protecting center with a career assist average significantly below 1.5 per game. While he recorded 6 assists in a single outlier game on Dec 7, ",
-        "source": "Google gemini-3.1-flash-lite",
-        "score": 8
-      },
-      "no_stop_loss": false,
-      "hold_until_resolution": false,
-      "target_exit_date": null,
-      "opened_at": "2027-01-01T01:23:20.168956+00:00"
     }
   },
   "closed_trades": [
@@ -5254,10 +5229,41 @@
       "realized_pnl_pct": 47.36842105263159,
       "close_reason": "🎯 TAKE PROFIT (+47.4%)",
       "closed_at": "2027-01-01T01:23:07.500007+00:00"
+    },
+    {
+      "market_id": "8152707",
+      "question": "Walker Kessler: Assists O/U 1.5",
+      "event_title": "Lakers vs. Pelicans",
+      "slug": "nba-lal-nop-2026-12-31-assists-walker-kessler-1pt5",
+      "url": "https://polymarket.com/market/nba-lal-nop-2026-12-31-assists-walker-kessler-1pt5",
+      "outcome": "No",
+      "entry_price": 0.335,
+      "current_price": 0.48,
+      "shares": 5970.149253731343,
+      "invested_usd": 2000.0,
+      "current_value": 2865.6716417910447,
+      "unrealized_pnl": 865.6716417910447,
+      "unrealized_pnl_pct": 43.283582089552226,
+      "catalyst": {
+        "category": "Anomalía: Base Rate Mispricing",
+        "headline": "Walker Kessler is a traditional rim-protecting center with a career assist average significantly below 1.5 per game. While he recorded 6 assists in a single outlier game on Dec 7, ",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 8
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2027-01-01T01:23:20.168956+00:00",
+      "exit_price": 0.48,
+      "final_value": 2865.6716417910447,
+      "realized_pnl": 865.6716417910447,
+      "realized_pnl_pct": 43.283582089552226,
+      "close_reason": "❌ RESOLUCIÓN PERDIDA ($0.00)",
+      "closed_at": "2027-01-01T14:54:19.936002+00:00"
     }
   ],
-  "total_realized_pnl": 4860.324542831491,
-  "win_count": 87,
+  "total_realized_pnl": 5725.996184622536,
+  "win_count": 88,
   "loss_count": 72,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
