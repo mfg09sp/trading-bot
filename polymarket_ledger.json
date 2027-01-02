@@ -1,5 +1,5 @@
 {
-  "cash_usdc": 8036.059927764198,
+  "cash_usdc": 7636.059927764198,
   "active_positions": {
     "2772169": {
       "market_id": "2772169",
@@ -109,12 +109,12 @@
       "url": "https://polymarket.com/market/will-philadelphia-76ers-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.8895,
-      "current_price": 0.9235,
+      "current_price": 0.9245,
       "shares": 599.5877833989134,
       "invested_usd": 533.3333333333335,
-      "current_value": 553.7193179688966,
-      "unrealized_pnl": 20.38598463556309,
-      "unrealized_pnl_pct": 3.8223721191680755,
+      "current_value": 554.3189057522954,
+      "unrealized_pnl": 20.985572418961965,
+      "unrealized_pnl_pct": 3.934794828555372,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is overvaluing the Philadelphia 76ers due to the 'LeBron effect' news cycle. Historically, NBA championship odds for teams with new high-profile acquisitions often suffe",
@@ -159,12 +159,12 @@
       "url": "https://polymarket.com/market/will-houston-rockets-win-the-2027-nba-finals",
       "outcome": "No",
       "entry_price": 0.9275,
-      "current_price": 0.952,
+      "current_price": 0.9525,
       "shares": 2156.33423180593,
       "invested_usd": 2000.0,
-      "current_value": 2052.830188679245,
-      "unrealized_pnl": 52.83018867924511,
-      "unrealized_pnl_pct": 2.6415094339622605,
+      "current_value": 2053.908355795148,
+      "unrealized_pnl": 53.908355795148054,
+      "unrealized_pnl_pct": 2.695417789757415,
       "catalyst": {
         "category": "Anomalía: Longshot Bias",
         "headline": "The market is pricing the Houston Rockets at a 7.25% implied probability to win the 2027 NBA Finals. Historically, non-contender teams in the NBA have a base rate of winning the ch",
@@ -309,12 +309,12 @@
       "url": "https://polymarket.com/market/will-bayer-leverkusen-be-the-2026-27-bundesliga-champion-20260708164840306",
       "outcome": "No",
       "entry_price": 0.776,
-      "current_price": 0.7995,
+      "current_price": 0.7985,
       "shares": 2577.319587628866,
       "invested_usd": 2000.0,
-      "current_value": 2060.5670103092784,
-      "unrealized_pnl": 60.56701030927843,
-      "unrealized_pnl_pct": 3.028350515463913,
+      "current_value": 2057.9896907216494,
+      "unrealized_pnl": 57.98969072164937,
+      "unrealized_pnl_pct": 2.8994845360824693,
       "catalyst": {
         "category": "Anomalía: Base Rate Mispricing",
         "headline": "El mercado asigna a Bayer Leverkusen un 22.4% de probabilidad implícita para coronarse campeón de la Bundesliga 2026-27, lo que refleja un claro sesgo de reciente éxito y sobrevalo",
@@ -351,30 +351,30 @@
       "target_exit_date": null,
       "opened_at": "2026-12-31T10:32:53.485554+00:00"
     },
-    "8169458": {
-      "market_id": "8169458",
-      "question": "Darius Garland: Points O/U 9.5",
-      "event_title": "Clippers vs. Raptors",
-      "slug": "nba-lac-tor-2027-01-01-points-darius-garland-9pt5",
-      "url": "https://polymarket.com/market/nba-lac-tor-2027-01-01-points-darius-garland-9pt5",
+    "3074712": {
+      "market_id": "3074712",
+      "question": "Will Jaxon Smith-Njigba win the 2026 NFL Offensive Player of the Year award for the 2026-27 NFL season?",
+      "event_title": "Pro Football: 2026-27 AP Offensive Player of the Year Winner",
+      "slug": "will-jaxon-smith-njigba-win-the-2026-nfl-offensive-player-of-the-year-award-for-the-2026-27-nfl-season-20260716005216294",
+      "url": "https://polymarket.com/market/will-jaxon-smith-njigba-win-the-2026-nfl-offensive-player-of-the-year-award-for-the-2026-27-nfl-season-20260716005216294",
       "outcome": "No",
-      "entry_price": 0.175,
-      "current_price": 0.165,
-      "shares": 11428.57142857143,
+      "entry_price": 0.315,
+      "current_price": 0.315,
+      "shares": 6349.206349206349,
       "invested_usd": 2000.0,
-      "current_value": 1885.714285714286,
-      "unrealized_pnl": -114.285714285714,
-      "unrealized_pnl_pct": -5.714285714285704,
+      "current_value": 2000.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_pct": 0.0,
       "catalyst": {
-        "category": "Anomalía: Information Lag",
-        "headline": "The market is currently pricing a 17.5% probability for 'YES' despite official confirmation from CBS Sports that Darius Garland will not play in the game. According to the market r",
+        "category": "Anomalía: 3-Way / 1X2 Sports Trap",
+        "headline": "The market is suffering from a massive 'fan-bias' inflation. Jaxon Smith-Njigba is a high-performing WR, but the NFL Offensive Player of the Year (OPOY) is historically dominated b",
         "source": "Google gemini-3.1-flash-lite",
-        "score": 10
+        "score": 9
       },
       "no_stop_loss": false,
       "hold_until_resolution": false,
       "target_exit_date": null,
-      "opened_at": "2027-01-01T18:26:41.585440+00:00"
+      "opened_at": "2027-01-02T03:26:34.953385+00:00"
     }
   },
   "closed_trades": [
@@ -5285,10 +5285,41 @@
       "realized_pnl_pct": 43.283582089552226,
       "close_reason": "❌ RESOLUCIÓN PERDIDA ($0.00)",
       "closed_at": "2027-01-01T14:54:19.936002+00:00"
+    },
+    {
+      "market_id": "8169458",
+      "question": "Darius Garland: Points O/U 9.5",
+      "event_title": "Clippers vs. Raptors",
+      "slug": "nba-lac-tor-2027-01-01-points-darius-garland-9pt5",
+      "url": "https://polymarket.com/market/nba-lac-tor-2027-01-01-points-darius-garland-9pt5",
+      "outcome": "No",
+      "entry_price": 0.175,
+      "current_price": 0.14,
+      "shares": 11428.57142857143,
+      "invested_usd": 2000.0,
+      "current_value": 1600.0000000000002,
+      "unrealized_pnl": -399.9999999999998,
+      "unrealized_pnl_pct": -19.999999999999986,
+      "catalyst": {
+        "category": "Anomalía: Information Lag",
+        "headline": "The market is currently pricing a 17.5% probability for 'YES' despite official confirmation from CBS Sports that Darius Garland will not play in the game. According to the market r",
+        "source": "Google gemini-3.1-flash-lite",
+        "score": 10
+      },
+      "no_stop_loss": false,
+      "hold_until_resolution": false,
+      "target_exit_date": null,
+      "opened_at": "2027-01-01T18:26:41.585440+00:00",
+      "exit_price": 0.14,
+      "final_value": 1600.0000000000002,
+      "realized_pnl": -399.9999999999998,
+      "realized_pnl_pct": -19.999999999999986,
+      "close_reason": "🛑 STOP LOSS (-20.0%)",
+      "closed_at": "2027-01-02T03:26:25.131300+00:00"
     }
   ],
-  "total_realized_pnl": 5725.996184622536,
+  "total_realized_pnl": 5325.996184622536,
   "win_count": 88,
-  "loss_count": 72,
+  "loss_count": 73,
   "created_at": "2026-10-04T17:36:00.000000+00:00"
 }
